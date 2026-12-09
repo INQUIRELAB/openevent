@@ -1,0 +1,28 @@
+[package]
+name = "unievent-backend-replay"
+description = "Replay source for EVT RAW recordings and MCAP archives in sensor or free-running time"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "replay", "prophesee"]
+categories = ["computer-vision"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-raw = { workspace = true }
+unievent-contract = { path = "../unievent-contract" }
+unievent-backend = { path = "../unievent-backend" }
+unievent-record = { path = "../unievent-record" }
+
+[dev-dependencies]
+unievent-record = { path = "../unievent-record", features = ["seam"] }
+unievent-stream = { workspace = true }
+unievent-session = { path = "../unievent-session", features = ["seam"] }
+
+[package.metadata.release]
+publish = true

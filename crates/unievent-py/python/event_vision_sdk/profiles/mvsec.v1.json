@@ -1,0 +1,122 @@
+{
+ "name": "mvsec",
+ "version": "v1",
+ "task": "pose",
+ "loader": "poses",
+ "status": "ok",
+ "blocker": null,
+ "registry": "mvsec",
+ "splits": {
+  "outdoor_night1": {
+   "registry": [
+    "outdoor_night1"
+   ],
+   "labels_registry": "outdoor_night1_gt"
+  },
+  "outdoor_night2": {
+   "registry": [
+    "outdoor_night2"
+   ],
+   "labels_registry": "outdoor_night2_gt"
+  },
+  "outdoor_night3": {
+   "registry": [
+    "outdoor_night3"
+   ],
+   "labels_registry": "outdoor_night3_gt"
+  },
+  "motorcycle": {
+   "registry": [
+    "motorcycle"
+   ],
+   "labels_registry": "motorcycle_gt"
+  },
+  "indoor_flying1": {
+   "registry": [
+    "indoor_flying1"
+   ],
+   "labels_registry": "indoor_flying1_gt"
+  },
+  "indoor_flying2": {
+   "registry": [
+    "indoor_flying2"
+   ],
+   "labels_registry": "indoor_flying2_gt"
+  },
+  "indoor_flying3": {
+   "registry": [
+    "indoor_flying3"
+   ],
+   "labels_registry": "indoor_flying3_gt"
+  },
+  "indoor_flying4": {
+   "registry": [
+    "indoor_flying4"
+   ],
+   "labels_registry": "indoor_flying4_gt"
+  },
+  "outdoor_day1": {
+   "registry": [
+    "outdoor_day1"
+   ],
+   "labels_registry": "outdoor_day1_gt"
+  },
+  "outdoor_day2": {
+   "registry": [
+    "outdoor_day2"
+   ],
+   "labels_registry": "outdoor_day2_gt"
+  }
+ },
+ "decode": {
+  "timestamp_unit": "ns",
+  "stream": "/davis/left/events"
+ },
+ "clock": {
+  "time_unit": "ns",
+  "evidence": {
+   "source": "verified against reference reader suite",
+   "quote": "ref t = ts.sec*1e9+ts.nanosec (ns)"
+  }
+ },
+ "geometry": {
+  "value": [
+   346,
+   260
+  ],
+  "evidence": {
+   "source": "https://daniilidis-group.github.io/mvsec/",
+   "quote": "346x260"
+  }
+ },
+ "polarity": {
+  "stored": "ROS dvs_msgs polarity bool as 0/1",
+  "evidence": null
+ },
+ "labels": {
+  "source": "ROS topic in the <sequence>_gt.bag",
+  "topic": "/davis/left/pose",
+  "fields": [
+   "position xyz",
+   "orientation xyzw"
+  ],
+  "classes": []
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://daniilidis-group.github.io/mvsec/",
+  "citation": "Zhu, Thakur, Ozaslan, Pfrommer, Kumar, Daniilidis. The Multivehicle Stereo Event Camera Dataset. IEEE RA-L 3(3):2032-2039, 2018.",
+  "reader_reference": "verified against reference reader suite"
+ },
+ "unverified": [
+  "pose topic name and frame (read from the gt bag, not the MVSEC page)",
+  "polarity coding"
+ ],
+ "window": {
+  "value": 50000000,
+  "unit": "ns"
+ }
+}

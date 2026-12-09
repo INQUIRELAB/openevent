@@ -1,0 +1,17 @@
+    <div id="vbar" class="vbar">
+      <div class="seg" id="modeSeg" role="group" aria-label="Render mode">
+        <button data-mode="polarity" aria-pressed="true">Polarity<kbd>1</kbd></button>
+        <button data-mode="surface">Time surface<kbd>2</kbd></button>
+        <button data-mode="count">Event count<kbd>3</kbd></button>
+        <button data-mode="on">ON only<kbd>4</kbd></button>
+        <button data-mode="off">OFF only<kbd>5</kbd></button>
+      </div>
+      <button id="xmodeBtn" class="btn sm" aria-haspopup="menu" aria-pressed="false" title="More views: Motion, Rhythm, Space-time, Voxel slices, or all views at once (V)" aria-label="More views"><span class="xi"><i data-ic="views"></i></span><span id="xmodeTxt">More views</span><span class="xc"><i data-ic="chev"></i></span></button>
+      <button id="modeBtn" class="btn sm" aria-haspopup="menu" aria-expanded="false" title="Choose how the events are drawn (keys 1 to 5, V for all views)"><span class="lab vlab">View</span><span id="modeBtnTxt">Polarity</span><i data-ic="chev"></i></button>
+      <button id="noiseBtn" class="btn sm" aria-haspopup="dialog" aria-expanded="false" title="Noise: hide stray dots, or learn this scene's noise (N)"><span class="lab vlab">Noise</span><span id="noiseBtnTxt">Clean</span><i data-ic="chev"></i></button>
+      <button id="themeBtn" class="btn sm" aria-haspopup="menu" title="Colours"><span class="sw" id="swOn"></span><span class="sw" id="swOff"></span><span id="themeName">Blue and orange</span><i data-ic="chev"></i></button>
+      <button id="isoBtn" class="btn sm" aria-pressed="false" title="Hide events with no neighbour. Display only, nothing is deleted (N)">Hide specks</button>
+      <button id="presetBtn" class="btn sm" aria-haspopup="menu" title="Camera setup: load, save or revert"><span class="lab plab" style="letter-spacing:.04em">Setup</span><span class="pn" id="presetName">Hallway</span><span class="pmod" id="presetMod" style="color:var(--warn)"></span><i data-ic="chev"></i></button>
+      <span class="spacer"></span>
+      <div class="slw" id="wWrap" title="How much recent time the picture shows. Shorter shows only the newest events, longer shows a trail."><span class="lab" id="wLab">Time shown</span><div class="sl" id="wSl"><div class="trk"><i class="fill"></i><i class="thumb"></i></div><input type="range" min="0" max="1000" step="1" aria-label="Accumulation window"></div><span class="num val" id="wVal">10 ms</span></div>
+    </div>

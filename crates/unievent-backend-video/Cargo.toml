@@ -1,0 +1,26 @@
+[package]
+name = "unievent-backend-video"
+description = "Event source simulated from a video file or an image sequence (ESIM and v2e pixel model)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "simulator", "video"]
+categories = ["computer-vision", "simulation"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-stream = { workspace = true }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-contract = { path = "../unievent-contract" }
+unievent-backend = { path = "../unievent-backend" }
+unievent-evidence = { path = "../unievent-evidence" }
+unievent-session = { path = "../unievent-session" }
+png = "0.18"
+rayon-core = "1.13"
+
+[package.metadata.release]
+publish = true

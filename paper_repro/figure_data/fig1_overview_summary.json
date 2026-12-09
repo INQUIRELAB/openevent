@@ -1,0 +1,44 @@
+{
+  "figure": "Fig. 1",
+  "title": "OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment",
+  "panel_a": [
+    {
+      "label": "18 file layouts",
+      "value": 18,
+      "source": "Supplementary Table S19"
+    },
+    {
+      "label": ">10x faster offline build",
+      "value": 10.3,
+      "source": "Supplementary Table S16 (streaming 10.30x Gen1, 18.88x 1 Mpx; batched 15.2x-20.6x)"
+    },
+    {
+      "label": "50 ms deadline",
+      "value": 50,
+      "source": "Fig. 5d / Supplementary Table S14"
+    },
+    {
+      "label": "25 W 9-cam fleet",
+      "value": 25,
+      "source": "Jetson Orin Nano Super 25 W, clock-locked 918 MHz"
+    }
+  ],
+  "panel_b": {
+    "recording": "17-04-13_15-05-43_1708500000_1768500000",
+    "checkpoint": "s5vit-s-gen1 (untouched released weights, 50 ms clock)",
+    "display_conf_threshold": 0.35,
+    "early_t_s": 5.5,
+    "early_detected": "4/4",
+    "late_t_s": 56.5,
+    "late_no_reset_detected": "0/5",
+    "late_0p5s_cap_detected": "5/5",
+    "late_norm_ratio_vs_capped": 8.2,
+    "gen1_470_released_periodic_resets_AP": 46.551,
+    "gen1_470_released_no_reset_AP": 14.651,
+    "gen1_470_released_0p5s_cap_AP": 47.191,
+    "state_norm_curve_points": 120,
+    "state_norm_final_no_reset": 639.43,
+    "state_norm_final_0p5s_cap": 71.554
+  },
+  "release": "1.0.0"
+}

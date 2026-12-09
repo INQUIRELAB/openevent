@@ -1,0 +1,2 @@
+# Names the stubs declare only for the type checker, or that the extension module does not export at runtime.
+event_vision_sdk._native.__all__

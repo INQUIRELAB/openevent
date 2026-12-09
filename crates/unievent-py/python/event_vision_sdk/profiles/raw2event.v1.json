@@ -1,0 +1,59 @@
+{
+ "name": "raw2event",
+ "version": "v1",
+ "task": "classification",
+ "loader": "classification",
+ "status": "ok",
+ "blocker": null,
+ "registry": "raw2event",
+ "splits": {
+  "all": {
+   "registry": [
+    "10000_automobile_5_1087"
+   ]
+  }
+ },
+ "decode": {},
+ "clock": {
+  "time_unit": "us",
+  "evidence": null
+ },
+ "geometry": {
+  "value": null,
+  "note": "read from the AEDAT4 header"
+ },
+ "polarity": {
+  "stored": "AEDAT4 polarity bool",
+  "evidence": null
+ },
+ "labels": {
+  "source": "file name",
+  "member": "(?P<index>\\d+)_(?P<label>[a-z]+)_\\d+_\\d+_\\d+_\\d+\\.aedat4",
+  "classes": [
+   "airplane",
+   "automobile",
+   "bird",
+   "cat",
+   "deer",
+   "dog",
+   "frog",
+   "horse",
+   "ship",
+   "truck"
+  ]
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "unverified",
+  "citation": "Raw2Event (2025), unverified"
+ },
+ "unverified": [
+  "class list (CIFAR-10 names inferred from the file name)",
+  "file name fields",
+  "citation",
+  "geometry"
+ ]
+}

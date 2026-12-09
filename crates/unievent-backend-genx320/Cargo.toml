@@ -1,0 +1,36 @@
+[package]
+name = "unievent-backend-genx320"
+description = "Prophesee GenX320 source for Linux: V4L2 DMA-BUF capture and the sensor's I2C registers"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "genx320", "v4l2", "prophesee"]
+categories = ["computer-vision", "hardware-support", "os::linux-apis"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-contract = { path = "../unievent-contract" }
+unievent-backend = { path = "../unievent-backend" }
+unievent-capture = { path = "../unievent-capture" }
+unievent-evidence = { path = "../unievent-evidence" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+
+[features]
+# The test seam (`seam::set`): for the conformance tests only.
+seam = []
+
+[dev-dependencies]
+unievent-backend-genx320 = { path = ".", features = ["seam"] }
+unievent-backend = { path = "../unievent-backend", features = ["seam"] }
+unievent-raw = { workspace = true }
+unievent-session = { path = "../unievent-session", features = ["seam"] }
+
+[package.metadata.release]
+publish = true

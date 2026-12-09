@@ -1,0 +1,317 @@
+{
+  "building": [],
+  "fps": 0,
+  "ledger": {
+    "before_base": 5,
+    "decoder": {
+      "before_base": 5,
+      "holes": 0,
+      "out_of_range": 0,
+      "reserved": 0
+    },
+    "display_line": "Filtered for display only: 6 events by the noise filter (Clean); recordings keep every event the sensor sent.",
+    "events_lost": 5,
+    "events_lost_hi": null,
+    "filter_label": "Clean",
+    "filter_masked": 0,
+    "filter_unsupported": 6,
+    "filtered_display": 6,
+    "holes": 0,
+    "last_loss_utc": null,
+    "lost_frames": 0,
+    "out_of_range": 0,
+    "oversize": 0,
+    "rec_unwritten": 0,
+    "rec_written": 0,
+    "replay_filtered": 6,
+    "replay_label": "Clean",
+    "replay_line": "Hidden in the replayed picture so far: 6 events, by the noise filter (Clean). The file on disk keeps every event.",
+    "reserved": 0,
+    "sdk": {
+      "anomalies": [],
+      "overlaps": [
+        [
+          "9223372036854775809.0.1",
+          "9223372036854775809.0.2"
+        ]
+      ],
+      "records": [
+        {
+          "bytes": 0,
+          "cause": "BeforeTimeBase",
+          "events": 5,
+          "events_hi": 5,
+          "events_kind": "exact",
+          "first_offset": null,
+          "frames": 0,
+          "packets": 0,
+          "stage": "Decode",
+          "words": 5
+        },
+        {
+          "bytes": 0,
+          "cause": "Unknown",
+          "events": 0,
+          "events_hi": null,
+          "events_kind": "at_least",
+          "first_offset": null,
+          "frames": 0,
+          "packets": 0,
+          "stage": "Io",
+          "words": 0
+        }
+      ]
+    },
+    "source_lost": 0,
+    "starved": 0,
+    "state": "lossy",
+    "summary": "The file marks at least 5 lost events in the SDK ledger; the total is unknown (including its end).",
+    "time_breaks": 0,
+    "uncertain": 0,
+    "view_thinned": 0,
+    "view_thinned_packets": 0
+  },
+  "lists_rev": 1,
+  "live": false,
+  "mono_us": 100661,
+  "noise": {
+    "afk": {
+      "band_stop": true,
+      "duty_pct": 50.0,
+      "high_hz": 520,
+      "low_hz": 50,
+      "on": false,
+      "start": 6,
+      "stop": 4
+    },
+    "afk_state": {
+      "state": "none"
+    },
+    "label": "Clean",
+    "learn": null,
+    "learn_rate_ev_s": 50.0,
+    "learn_s": 10,
+    "mask": null,
+    "mode": "clean",
+    "modes": [
+      {
+        "id": "clean",
+        "label": "Clean"
+      },
+      {
+        "id": "max",
+        "label": "Max clean"
+      },
+      {
+        "id": "all",
+        "label": "Show everything"
+      }
+    ],
+    "mute": true,
+    "result": null,
+    "sensor": {
+      "held": null,
+      "state": "none"
+    },
+    "undo": false,
+    "view": {
+      "dt_ms": 50.0,
+      "hidden_share": 1.0,
+      "mode": "clean",
+      "sensor_ev_s": 10,
+      "shown_ev_s": 0
+    }
+  },
+  "process": {
+    "cores": 48,
+    "cpu_pct_all": null,
+    "cpu_pct_core": null,
+    "rss_mb": 9.875456,
+    "rss_trend": "warming"
+  },
+  "rec": [],
+  "ring": {
+    "bytes": 0,
+    "evicted_bytes": 0,
+    "lost_seqs": 0,
+    "max_bytes": 256000000,
+    "max_s": 30.0,
+    "seconds": 0.0,
+    "segments": 0,
+    "t0_us": null,
+    "t1_us": null,
+    "uncertain": 0
+  },
+  "sensor_rev": 3539874048956797,
+  "source": {
+    "geometry": [
+      320,
+      320
+    ],
+    "kind": "file",
+    "message": null,
+    "name": "hand_wave2_slice.raw",
+    "path": "/recordings/hand_wave2_slice.raw",
+    "restarts": 0,
+    "state": "playing"
+  },
+  "stats": {
+    "bw_mbps": 0.0,
+    "delay_ms": 0.0,
+    "ev_s": 0,
+    "events_total": 0,
+    "on_s": 0,
+    "packets": 0,
+    "render_fps": 0,
+    "shown_s": 0,
+    "shown_total": 0,
+    "t_display_us": 0,
+    "t_newest_us": 0
+  },
+  "storage": {
+    "building": [],
+    "bytes_per_event": null,
+    "cap_bytes": 42949672960,
+    "clips_bytes": 425,
+    "floor_bytes": 5368709120,
+    "free_bytes": 1093809319936,
+    "lossless_ev_s": null,
+    "total_bytes": 7704557105152,
+    "write": null
+  },
+  "t": "meters",
+  "transport": {
+    "bw_mbps": 47.15538104350709,
+    "capped": false,
+    "clip": {
+      "dur_us": 16219,
+      "events": 11269,
+      "geometry": [
+        320,
+        320
+      ],
+      "holes": 0,
+      "id": "f_c137a87b1313954d",
+      "kind": "file",
+      "ledger": {
+        "before_base": 5,
+        "decoder": {
+          "before_base": 5,
+          "holes": 0,
+          "out_of_range": 0,
+          "reserved": 0
+        },
+        "display_line": "Nothing is filtered for display (Show everything).",
+        "events_lost": 5,
+        "events_lost_hi": null,
+        "filter_label": "",
+        "filter_masked": 0,
+        "filter_unsupported": 0,
+        "filtered_display": 0,
+        "holes": 0,
+        "last_loss_utc": null,
+        "lost_frames": 0,
+        "out_of_range": 0,
+        "oversize": 0,
+        "rec_unwritten": 0,
+        "rec_written": 0,
+        "replay_filtered": 0,
+        "replay_label": "",
+        "replay_line": "Nothing is filtered in the replayed picture (Show everything).",
+        "reserved": 0,
+        "sdk": {
+          "anomalies": [],
+          "overlaps": [
+            [
+              "9223372036854775809.0.1",
+              "9223372036854775809.0.2"
+            ]
+          ],
+          "records": [
+            {
+              "bytes": 0,
+              "cause": "BeforeTimeBase",
+              "events": 5,
+              "events_hi": 5,
+              "events_kind": "exact",
+              "first_offset": null,
+              "frames": 0,
+              "packets": 0,
+              "stage": "Decode",
+              "words": 5
+            },
+            {
+              "bytes": 0,
+              "cause": "Unknown",
+              "events": 0,
+              "events_hi": null,
+              "events_kind": "at_least",
+              "first_offset": null,
+              "frames": 0,
+              "packets": 0,
+              "stage": "Io",
+              "words": 0
+            }
+          ]
+        },
+        "source_lost": 0,
+        "starved": 0,
+        "state": "lossy",
+        "summary": "The file marks at least 5 lost events in the SDK ledger; the total is unknown (including its end).",
+        "time_breaks": 0,
+        "uncertain": 0,
+        "view_thinned": 0,
+        "view_thinned_packets": 0
+      },
+      "name": "hand_wave2_slice.raw",
+      "path": "/recordings/hand_wave2_slice.raw",
+      "t0_us": 2686400
+    },
+    "decimated": false,
+    "ended": false,
+    "ev_s": 10,
+    "gen": 1,
+    "geometry": [
+      320,
+      320
+    ],
+    "indexed": 1.0,
+    "loop_ab": null,
+    "looping": false,
+    "message": null,
+    "mode": "file",
+    "on_s": 0,
+    "playing": true,
+    "shown_s": 0,
+    "shrink_factor": 1,
+    "speed": 1.0,
+    "speed_eff": 0.999312821033591,
+    "t0_us": 2686400,
+    "t1_us": 2702619,
+    "t_us": 2686400,
+    "truncated": false,
+    "unreadable": []
+  },
+  "trigger": {
+    "background_ev_s": 0.0,
+    "cfg": {
+      "area": null,
+      "cooldown_s": 8.0,
+      "enabled": false,
+      "learn_s": 10.0,
+      "post_s": 5.0,
+      "pre_s": 3.0,
+      "thr_kev_s": 150.0
+    },
+    "clip": null,
+    "fire_level_ev_s": 0.0,
+    "fired": 0,
+    "last_fire_utc": null,
+    "learn_left_s": 0.0,
+    "message": null,
+    "rate_ev_s": 0.0,
+    "state": "off"
+  },
+  "utc": "2026-10-21T17:05:33.737Z",
+  "views_clients": 0
+}

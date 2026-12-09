@@ -1,0 +1,71 @@
+{
+ "name": "m3ed",
+ "version": "v1",
+ "task": "pose",
+ "loader": "poses",
+ "status": "ok",
+ "blocker": null,
+ "registry": "m3ed",
+ "splits": {
+  "car_urban_night_penno_small_loop_darker": {
+   "registry": [
+    "car_urban_night_penno_small_loop_darker"
+   ],
+   "labels_registry": "car_urban_night_penno_small_loop_darker_pose_gt"
+  }
+ },
+ "decode": {
+  "stream": "/prophesee/left"
+ },
+ "clock": {
+  "time_unit": "us",
+  "evidence": {
+   "source": "car_urban_night_penno_small_loop_darker_pose_gt.h5",
+   "quote": "ts_map_prophesee_left indexes /prophesee/left/t at each ts"
+  }
+ },
+ "geometry": {
+  "value": [
+   1280,
+   720
+  ],
+  "evidence": {
+   "source": "car_urban_night_penno_small_loop_darker_data.h5 /prophesee/left/calib as read by the SDK",
+   "quote": "(1280, 720)"
+  }
+ },
+ "polarity": {
+  "stored": "0/1",
+  "evidence": null
+ },
+ "labels": {
+  "format": "hdf5",
+  "source": "<sequence>_pose_gt.h5 beside <sequence>_data.h5",
+  "t": "ts",
+  "fields": [
+   "Cn_T_C0"
+  ],
+  "classes": [],
+  "evidence": {
+   "source": "https://github.com/daniilidis-group/m3ed/blob/main/build_system/lidar_depth/fasterlio_gt.py#L127-L135",
+   "quote": "Cn_T_C0"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://m3ed.io/",
+  "citation": "Chaney et al. M3ED: Multi-Robot, Multi-Sensor, Multi-Environment Event Dataset. CVPRW 2023, pp. 4015-4022 (from memory: unverified).",
+  "sequences": "https://m3ed.io/sequences/"
+ },
+ "unverified": [
+  "citation authors",
+  "Cn_T_C0 is passed through as stored; its direction is the publisher's and is not converted to a position or quaternion"
+ ],
+ "window": {
+  "value": 50000,
+  "unit": "us"
+ }
+}

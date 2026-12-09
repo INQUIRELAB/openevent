@@ -1,0 +1,186 @@
+{
+ "name": "ecd",
+ "version": "v1",
+ "task": "pose",
+ "loader": "poses",
+ "status": "ok",
+ "blocker": null,
+ "registry": "ecd",
+ "splits": {
+  "boxes_6dof": {
+   "registry": [
+    "boxes_6dof"
+   ]
+  },
+  "boxes_rotation": {
+   "registry": [
+    "boxes_rotation"
+   ]
+  },
+  "boxes_translation": {
+   "registry": [
+    "boxes_translation"
+   ]
+  },
+  "dynamic_6dof": {
+   "registry": [
+    "dynamic_6dof"
+   ]
+  },
+  "dynamic_rotation": {
+   "registry": [
+    "dynamic_rotation"
+   ]
+  },
+  "dynamic_translation": {
+   "registry": [
+    "dynamic_translation"
+   ]
+  },
+  "hdr_boxes": {
+   "registry": [
+    "hdr_boxes"
+   ]
+  },
+  "hdr_poster": {
+   "registry": [
+    "hdr_poster"
+   ]
+  },
+  "office_spiral": {
+   "registry": [
+    "office_spiral"
+   ]
+  },
+  "office_zigzag": {
+   "registry": [
+    "office_zigzag"
+   ]
+  },
+  "outdoors_running": {
+   "registry": [
+    "outdoors_running"
+   ]
+  },
+  "outdoors_walking": {
+   "registry": [
+    "outdoors_walking"
+   ]
+  },
+  "poster_6dof": {
+   "registry": [
+    "poster_6dof"
+   ]
+  },
+  "poster_rotation": {
+   "registry": [
+    "poster_rotation"
+   ]
+  },
+  "poster_translation": {
+   "registry": [
+    "poster_translation"
+   ]
+  },
+  "shapes_6dof": {
+   "registry": [
+    "shapes_6dof"
+   ]
+  },
+  "shapes_rotation": {
+   "registry": [
+    "shapes_rotation"
+   ]
+  },
+  "shapes_translation": {
+   "registry": [
+    "shapes_translation"
+   ]
+  },
+  "slider_close": {
+   "registry": [
+    "slider_close"
+   ]
+  },
+  "slider_depth": {
+   "registry": [
+    "slider_depth"
+   ]
+  },
+  "slider_far": {
+   "registry": [
+    "slider_far"
+   ]
+  },
+  "slider_hdr_close": {
+   "registry": [
+    "slider_hdr_close"
+   ]
+  },
+  "slider_hdr_far": {
+   "registry": [
+    "slider_hdr_far"
+   ]
+  },
+  "urban": {
+   "registry": [
+    "urban"
+   ]
+  }
+ },
+ "decode": {
+  "timestamp_unit": "ns"
+ },
+ "clock": {
+  "time_unit": "ns",
+  "labels": "PoseStamped header stamps, ns",
+  "evidence": {
+   "source": "verified against reference reader suite",
+   "quote": "ref t = ts.sec*1e9+ts.nanosec (ns)"
+  }
+ },
+ "geometry": {
+  "value": [
+   240,
+   180
+  ],
+  "evidence": {
+   "source": "https://rpg.ifi.uzh.ch/davis_data.html ; https://arxiv.org/abs/1610.08336",
+   "quote": "240x180"
+  }
+ },
+ "polarity": {
+  "stored": "ROS dvs_msgs polarity bool as 0/1",
+  "evidence": null
+ },
+ "labels": {
+  "source": "ROS topic in the same bag",
+  "topic": "/optitrack/davis",
+  "fields": [
+   "position xyz",
+   "orientation xyzw"
+  ],
+  "classes": [],
+  "evidence": {
+   "source": "https://rpg.ifi.uzh.ch/davis_data.html",
+   "quote": "One ground truth measurements per line (timestamp px py pz qx qy qz qw)"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://rpg.ifi.uzh.ch/davis_data.html",
+  "citation": "Mueggler, Rebecq, Gallego, Delbruck, Scaramuzza. The Event-Camera Dataset and Simulator. IJRR 36(2):142-149, 2017.",
+  "reader_reference": "verified against reference reader suite"
+ },
+ "unverified": [
+  "which sequences carry /optitrack/davis (checked: slider_depth has 339 poses)",
+  "polarity coding"
+ ],
+ "window": {
+  "value": 50000000,
+  "unit": "ns"
+ }
+}

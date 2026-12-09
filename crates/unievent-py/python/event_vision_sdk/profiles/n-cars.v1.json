@@ -1,0 +1,67 @@
+{
+ "name": "n-cars",
+ "version": "v1",
+ "task": "classification",
+ "loader": "classification",
+ "status": "ok",
+ "blocker": null,
+ "registry": "n-cars",
+ "splits": {
+  "train": {
+   "registry": [
+    "all"
+   ],
+   "count": 15422,
+   "member": "Prophesee_Dataset_n_cars/n-cars_train/(?P<label>background|cars)/obj_\\d+_td\\.dat"
+  },
+  "test": {
+   "registry": [
+    "all"
+   ],
+   "count": 8607,
+   "member": "Prophesee_Dataset_n_cars/n-cars_test/(?P<label>background|cars)/obj_\\d+_td\\.dat"
+  }
+ },
+ "decode": {},
+ "clock": {},
+ "geometry": {
+  "value": [
+   120,
+   100
+  ],
+  "evidence": {
+   "source": "https://github.com/neuromorphs/tonic/blob/v1.4.3/tonic/prototype/datasets/ncars.py",
+   "quote": "sensor_size = dict(x=120, y=100, p=2)"
+  }
+ },
+ "polarity": {},
+ "labels": {
+  "source": "class folder in the publisher archive",
+  "classes": [
+   "background",
+   "cars"
+  ],
+  "evidence": {
+   "source": "https://github.com/neuromorphs/tonic/blob/v1.4.3/tonic/prototype/datasets/ncars.py",
+   "quote": "return 0 if folder_name == \"background\" else 1"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://www.prophesee.ai/2018/03/13/dataset-n-cars/",
+  "citation": "Sironi, Brambilla, Bourdis, Lagorce, Benosman. HATS: Histograms of Averaged Time Surfaces for Robust Event-based Object Classification. CVPR 2018.",
+  "archive": {
+   "page": "https://www.prophesee.ai/dataset-n-cars-download/",
+   "share": "https://kdrive.infomaniak.com/app/share/975517/eb418265-0d5a-43a7-b87e-b3d785f17292/files/147",
+   "file": "Prophesee_Dataset_n_cars.7z",
+   "bytes": 299228901
+  }
+ },
+ "unverified": [
+  "time unit: the DAT header names none; the SDK DAT reader reads microseconds",
+  "geometry: 120x100 is Tonic's sensor_size, not a publisher statement"
+ ]
+}

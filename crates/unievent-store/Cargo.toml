@@ -1,0 +1,15 @@
+[package]
+name = "unievent-store"
+description = "OES1: block-independent bit-packed event store with a time directory, parallel CPU and GPU decode"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+
+[dependencies]
+rayon = "1.12"
+
+[build-dependencies]
+cc = "1"

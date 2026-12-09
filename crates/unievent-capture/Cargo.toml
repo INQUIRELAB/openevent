@@ -1,0 +1,26 @@
+[package]
+name = "unievent-capture"
+description = "Frame capture with loss accounting: frame leases, CSI-2 receiver counters, file replay and fault injection"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "capture", "csi-2", "camera"]
+categories = ["computer-vision", "hardware-support"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-stream = { workspace = true }
+unievent-evidence = { path = "../unievent-evidence" }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-contract = { path = "../unievent-contract" }
+
+
+[dev-dependencies]
+unievent-raw = { workspace = true }
+
+[package.metadata.release]
+publish = true

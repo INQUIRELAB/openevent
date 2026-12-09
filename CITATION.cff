@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use OpenEvent, please cite it using these metadata."
+type: software
+title: "OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment"
+abstract: "OpenEvent is an open event-camera suite that reads 18 event-camera format and layout variants through one call, hands events to PyTorch, NumPy and JAX through zero-copy DLPack, runs a pinned model zoo with saved input descriptions, and serves detectors on files, live sensors and ROS 2 topics against a physical-time deadline."
+authors:
+  - family-names: Sadoun
+    given-names: Mohamad Yazan
+    affiliation: "INQUIRE Lab, School of Electrical and Computer Engineering, University of Oklahoma, Norman, OK, USA"
+  - family-names: Sharif
+    given-names: Sarah
+    affiliation: "INQUIRE Lab, School of Electrical and Computer Engineering, University of Oklahoma, Norman, OK, USA"
+  - family-names: Banad
+    given-names: Yaser Mike
+    affiliation: "INQUIRE Lab, School of Electrical and Computer Engineering, University of Oklahoma, Norman, OK, USA"
+version: "1.0.0"
+license: Apache-2.0
+repository-code: "https://github.com/INQUIRELAB/openevent"
+url: "https://github.com/INQUIRELAB/openevent"
+keywords:
+  - event camera
+  - neuromorphic vision
+  - object detection
+  - state-space models
+  - streaming perception
+  - DLPack
+  - ROS 2

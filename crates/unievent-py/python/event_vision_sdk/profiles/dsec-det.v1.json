@@ -1,0 +1,82 @@
+{
+ "name": "dsec-det",
+ "version": "v1",
+ "task": "detection",
+ "loader": "detection",
+ "status": "ok",
+ "blocker": null,
+ "registry": "dsec-det",
+ "splits": {
+  "zurich_city_00_a": {
+   "registry": [
+    "zurich_city_00_a",
+    "labels"
+   ]
+  }
+ },
+ "decode": {},
+ "clock": {
+  "time_unit": "us",
+  "labels": "tracks.npy t in microseconds on the events' clock (t_offset applied)",
+  "evidence": {
+   "source": "first label 54718007586 us, first event 54718007193 us in zurich_city_00_a (read 2026-11-03)",
+   "quote": null
+  }
+ },
+ "geometry": {
+  "value": [
+   640,
+   480
+  ],
+  "evidence": null
+ },
+ "polarity": {
+  "stored": "as decoded from the DSEC HDF5",
+  "evidence": null
+ },
+ "detection": {
+  "window_us": 50000,
+  "bins": 10,
+  "preset": "rvt",
+  "downsample": 1,
+  "every": 1,
+  "filter": "rvt",
+  "layout": "prophesee",
+  "key": "archive",
+  "nested": "(train|test)_object_detections\\.zip",
+  "events_member": "(?P<rec>[a-z_]+_\\d+_[a-z])_events_left\\.zip/events\\.h5",
+  "labels_member": "(train|test)_object_detections\\.zip/(train|test)/(?P<rec>[a-z_]+_\\d+_[a-z])/object_detections/left/tracks\\.npy"
+ },
+ "labels": {
+  "source": "object_detections/left/tracks.npy per sequence: t, x, y, w, h, class_id, class_confidence, track_id; boxes in the distorted event view",
+  "classes": [
+   "pedestrian",
+   "rider",
+   "car",
+   "bus",
+   "truck",
+   "bicycle",
+   "motorcycle",
+   "train"
+  ],
+  "evidence": {
+   "source": "https://github.com/uzh-rpg/dsec-det (readme.md; src/dsec_det/label.py)",
+   "quote": "labels are in the distorted event view"
+  }
+ },
+ "representation": {
+  "kind": "stacked_histogram",
+  "params": {
+   "bins": 10,
+   "window_us": 50000,
+   "downsample": 1
+  }
+ },
+ "source": {
+  "page": "https://github.com/uzh-rpg/dsec-det",
+  "citation": "Gehrig, Scaramuzza. Low-latency automotive vision with event cameras. Nature 2024."
+ },
+ "unverified": [
+  "only zurich_city_00_a is registered; the other 59 sequences follow the same pattern"
+ ]
+}

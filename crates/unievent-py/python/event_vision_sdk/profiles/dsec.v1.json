@@ -1,0 +1,83 @@
+{
+ "name": "dsec",
+ "version": "v1",
+ "task": "disparity",
+ "loader": "disparity",
+ "status": "ok",
+ "blocker": null,
+ "registry": "dsec",
+ "splits": {
+  "thun_00_a": {
+   "registry": [
+    "thun_00_a"
+   ],
+   "labels_registry": "thun_00_a_disparity",
+   "timestamps_registry": "thun_00_a_disparity_timestamps"
+  }
+ },
+ "decode": {
+  "stream": "/events",
+  "geometry": [
+   640,
+   480
+  ]
+ },
+ "clock": {
+  "time_unit": "us",
+  "note": "the SDK reader adds /t_offset to event t, which puts events on the clock of the disparity timestamps; each target window is the 50 ms of events ending at its timestamp",
+  "evidence": {
+   "source": "https://dsec.ifi.uzh.ch/data-format/",
+   "quote": "The time is in microseconds."
+  }
+ },
+ "geometry": {
+  "value": [
+   640,
+   480
+  ],
+  "evidence": {
+   "source": "https://dsec.ifi.uzh.ch/data-format/",
+   "quote": "Event data is stored at VGA resolution (640x480)"
+  }
+ },
+ "polarity": {
+  "stored": "0/1",
+  "evidence": null
+ },
+ "labels": {
+  "format": "png16",
+  "source": "<sequence>_disparity_event.zip (maps in the rectified left event frame) and <sequence>_disparity_timestamps.txt, one line per map in file order",
+  "events_member": "events.h5",
+  "rectify_member": "rectify_map.h5",
+  "scale": 256.0,
+  "invalid": 0,
+  "classes": [],
+  "evidence": {
+   "source": "https://dsec.ifi.uzh.ch/data-format/",
+   "quote": "disp[y,x] = ((float)I[y,x])/256.0 valid[y,x] = I[y,x]>0"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://dsec.ifi.uzh.ch",
+  "citation": "Gehrig, Aarents, Gehrig, Scaramuzza. DSEC: A Stereo Event Camera Dataset for Driving Scenarios. IEEE RA-L 2021 (authors from memory: unverified).",
+  "split_evidence": {
+   "source": "https://dsec.ifi.uzh.ch/dsec-datasets/download/",
+   "quote": "with the exception of the semantic segmentation masks"
+  }
+ },
+ "unverified": [
+  "the 50 ms window is the SDK's choice, not a publisher protocol"
+ ],
+ "rectify": {
+  "value": true,
+  "meaning": "event x, y are looked up in rectify_map.h5, rounded to the nearest pixel, and events that land outside 640x480 are dropped, so events and disparity share the rectified frame; rectify=False keeps the stored sensor coordinates and the map is ds.rectify_map"
+ },
+ "window": {
+  "value": 50000,
+  "unit": "us"
+ }
+}

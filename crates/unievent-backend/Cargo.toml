@@ -1,0 +1,22 @@
+[package]
+name = "unievent-backend"
+description = "Event-source backend interface, its counting hook and a certification harness for sources"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "camera", "driver", "harness"]
+categories = ["computer-vision", "hardware-support"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-contract = { path = "../unievent-contract" }
+
+[features]
+seam = []
+
+[package.metadata.release]
+publish = true

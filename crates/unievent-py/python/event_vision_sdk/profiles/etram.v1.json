@@ -1,0 +1,91 @@
+{
+ "name": "etram",
+ "version": "v1",
+ "task": "detection",
+ "loader": "detection",
+ "status": "ok",
+ "blocker": null,
+ "registry": "etram",
+ "splits": {
+  "train": {
+   "registry": [
+    "raw-train"
+   ]
+  },
+  "val": {
+   "registry": [
+    "raw-val"
+   ]
+  },
+  "test": {
+   "registry": [
+    "raw-test"
+   ]
+  }
+ },
+ "decode": {},
+ "clock": {
+  "time_unit": "us",
+  "labels": "bbox t is the annotated frame time in the RAW reader's time base",
+  "evidence": {
+   "source": "recipes lane check: mean events per pixel 24.8 inside val boxes vs 0.46 outside (STAGE1.md)"
+  }
+ },
+ "geometry": {
+  "value": [
+   1280,
+   720
+  ],
+  "evidence": {
+   "source": "https://eventbasedvision.github.io/eTraM/docs/eTraM%20Dataset%20Documentation.pdf",
+   "quote": "Prophesee EVK4 HD camera with a resolution of 1280x720"
+  }
+ },
+ "polarity": {
+  "stored": "EVT 2.0 CD polarity 0/1",
+  "evidence": null
+ },
+ "labels": {
+  "source": "<recording>_bbox.npy beside each .raw in the Static/Raw zips (grouped annotations)",
+  "classes": [
+   "pedestrian",
+   "vehicle",
+   "micro-mobility"
+  ],
+  "evidence": {
+   "source": "eTraM README.pdf (registry 'readme' file)",
+   "quote": "Contains grouped annotations used in eTraM baselines"
+  }
+ },
+ "representation": {
+  "kind": "stacked_histogram",
+  "params": {
+   "bins": 10,
+   "window_us": 50000,
+   "downsample": 2
+  }
+ },
+ "source": {
+  "page": "https://eventbasedvision.github.io/eTraM/",
+  "citation": "Verma et al. eTraM: Event-based Traffic Monitoring Dataset. CVPR 2024 (arXiv:2403.19976).",
+  "split_evidence": {
+   "source": "https://arxiv.org/abs/2403.19976",
+   "quote": "70% training, 15% validation, and 15% testing"
+  }
+ },
+ "unverified": [
+  "class_id to name order: README lists Pedestrian, Vehicle, Micro-mobility without ids",
+  "polarity coding"
+ ],
+ "detection": {
+  "window_us": 50000,
+  "bins": 10,
+  "preset": "rvt",
+  "downsample": 2,
+  "every": 5,
+  "filter": "rvt",
+  "layout": "prophesee",
+  "events_member": "(?P<rec>(?:train|val|test)_(?:day|night)_\\d+)\\.raw",
+  "labels_member": "(?P<rec>(?:train|val|test)_(?:day|night)_\\d+)_bbox\\.npy"
+ }
+}

@@ -1,0 +1,9 @@
+prefix=@PREFIX@
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: event_vision_sdk
+Description: Event-camera SDK, C interface (event_vision_sdk.h, ABI @ABI@)
+Version: @VERSION@
+Libs: -L${libdir} -levent_vision_sdk
+Cflags: -I${includedir}

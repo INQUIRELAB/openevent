@@ -1,0 +1,18 @@
+[package]
+name = "unievent-core"
+description = "Event-camera core types: events, the Sink trait, counts and ids (no_std)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "neuromorphic", "dvs", "no-std"]
+categories = ["computer-vision", "no-std"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+unievent-clock = { path = "../unievent-clock" }
+
+[package.metadata.release]
+publish = true

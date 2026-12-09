@@ -1,0 +1,87 @@
+{
+ "name": "tum-vie",
+ "version": "v1",
+ "task": "pose",
+ "loader": "poses",
+ "status": "ok",
+ "blocker": null,
+ "registry": "tum-vie",
+ "splits": {
+  "mocap-6dof": {
+   "registry": [
+    "mocap-6dof"
+   ],
+   "labels_registry": "mocap-6dof_gt"
+  }
+ },
+ "decode": {
+  "stream": "/events",
+  "geometry": [
+   1280,
+   720
+  ]
+ },
+ "clock": {
+  "time_unit": "us",
+  "evidence": {
+   "source": "https://cvg.cit.tum.de/data/datasets/visual-inertial-event-dataset",
+   "quote": "Timestamps between all sensors are synchronized in hardware."
+  },
+  "pose_times": "mocap_data.txt stores float microseconds; every one of the 2338 mocap-6dof times ends in .97299957 us; the SDK floors them, which keeps the same events in each window because event times are whole microseconds"
+ },
+ "geometry": {
+  "value": [
+   1280,
+   720
+  ],
+  "evidence": {
+   "source": "https://cvg.cit.tum.de/data/datasets/visual-inertial-event-dataset",
+   "quote": "Stereo event data Prophesee Gen4 HD (1280x720 pixels)"
+  }
+ },
+ "polarity": {
+  "stored": "0/1",
+  "evidence": null
+ },
+ "labels": {
+  "format": "text",
+  "member": "mocap_data.txt",
+  "source": "mocap_data.txt in <sequence>-vi_gt_data.tar.gz",
+  "t_column": 0,
+  "fields": {
+   "position": [
+    1,
+    2,
+    3
+   ],
+   "orientation": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "classes": [],
+  "evidence": {
+   "source": "mocap_data.txt header in mocap-6dof-vi_gt_data.tar.gz",
+   "quote": "# mocap poses: time(us) px py pz qx qy qz qw"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://cvg.cit.tum.de/data/datasets/visual-inertial-event-dataset",
+  "citation": "Klenk et al., TUM-VIE, IROS 2021 (unverified)"
+ },
+ "unverified": [
+  "citation",
+  "the mocap pose frame (marker body in the mocap world) is passed through as stored; mocap-imu-calibrationB.json holds T_imu_marker, T_mocap_world and a mocap_time_offset_ns of -9879790 that the SDK does not apply",
+  "the events are the right camera; the poses are not moved into its frame"
+ ],
+ "window": {
+  "value": 50000,
+  "unit": "us"
+ }
+}

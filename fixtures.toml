@@ -1,0 +1,71 @@
+# Test fixtures checked by `cargo xtask ci`.
+# required: repo-relative files; a missing one fails the gate.
+# external: reference data enabled only with `cargo xtask ci --data-root <dir>`;
+# every listed file must exist when a root is supplied. Without one, comparisons are NOT RUN.
+
+required = [
+    # Studio file replay, declared-end ledger, and optional browser file suites.
+    "apps/studio/tests/fixtures/hand_wave2_6chunks.raw",
+    "crates/unievent-aedat/fixtures/sample_small.aedat4",
+    "crates/unievent-hdf5/fixtures/tiny_1.hdf5",
+    "crates/unievent-raw/fixtures/fault_detect_evt3_control.raw",
+    "crates/unievent-raw/fixtures/fault_detect_evt3_duplicate_chunk.raw",
+    # unievent-contract tests/fixtures.rs: the contract's binary fixtures
+    "crates/unievent-contract/fixtures/auxiliary.bin",
+    "crates/unievent-contract/fixtures/clock.bin",
+    "crates/unievent-contract/fixtures/config.bin",
+    "crates/unievent-contract/fixtures/decoded.bin",
+    "crates/unievent-contract/fixtures/end.bin",
+    "crates/unievent-contract/fixtures/extension.bin",
+    "crates/unievent-contract/fixtures/progress.bin",
+    "crates/unievent-contract/fixtures/raw.bin",
+    "crates/unievent-contract/fixtures/trigger.bin",
+    # source_harness.rs, inv_i5.rs, inv_i7.rs (B5): 96 KiB of a GenX320 recording (hand_wave2.raw, sha256
+    # 0ad9e9b6f0e4fdd8500d8f744e0c37ff264cc5f37c1de20fa406485077f638f5, payload bytes 16 MiB to 16 MiB + 96 KiB)
+    "crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw",
+    # docs/src/simulate.md example simulate_1: 1 s of Big Buck Bunny (CC BY 3.0, Blender Foundation), README.md beside it
+    "crates/unievent-backend-video/fixtures/big_buck_bunny_1s_320x180.mp4",
+]
+
+[external]
+files = [
+    # RAW inputs used by the Rust real-file sink tests and the wheel's reference comparisons.
+    "data/200_jets_at_200hz.raw", "data/80_balls.raw", "data/hand_spinner.raw",
+    "data/laser.raw", "data/pedestrians.raw", "data/sparklers.raw",
+    # OpenEB decodes of the Prophesee RAW samples (shared by the dat, aedat4 and hdf5 checks)
+    "out/200_jets_at_200hz.evcd", "out/80_balls.evcd", "out/hand_spinner.evcd",
+    "out/laser.evcd", "out/pedestrians.evcd", "out/sparklers.evcd",
+
+    # aedat4_vs_dv.rs, unievent-aedat regressions*.rs: iniVation samples and dv-processing references
+    "data_extra/aedat4/sample_data.aedat4", "out_extra/aedat4/sample_data.dv.evcd",
+    "data_extra/aedat4/test-minimal.aedat4", "out_extra/aedat4/test-minimal.dv.evcd",
+    "data_extra/aedat4/py_sample_data.aedat4", "out_extra/aedat4/py_sample_data.dv.evcd",
+    "data_extra/aedat4/sparklers_NONE.aedat4", "data_extra/aedat4/sparklers_LZ4.aedat4",
+    "data_extra/aedat4/sparklers_LZ4_HIGH.aedat4", "data_extra/aedat4/sparklers_ZSTD.aedat4",
+    "data_extra/aedat4/sparklers_ZSTD_HIGH.aedat4",
+    "data_extra/aedat4/80_balls_LZ4.aedat4", "data_extra/aedat4/80_balls_ZSTD.aedat4",
+    "data_extra/aedat4/sparklers_LZ4_unclosed.aedat4", "out_extra/aedat4/sparklers_LZ4_unclosed.dv.evcd",
+    "data_extra/aedat4/sparklers_ZSTD_unclosed.aedat4", "out_extra/aedat4/sparklers_ZSTD_unclosed.dv.evcd",
+
+    # dat_vs_openeb.rs: OpenEB DAT writer output and references
+    "data_extra/spinner.dat", "out_extra/spinner.evcd",
+    "out_extra/dat/200_jets_at_200hz_cd.dat", "out_extra/dat/200_jets_at_200hz_trigger.dat", "out_extra/dat/200_jets_at_200hz_trigger.ref",
+    "out_extra/dat/80_balls_cd.dat", "out_extra/dat/80_balls_trigger.dat", "out_extra/dat/80_balls_trigger.ref",
+    "out_extra/dat/hand_spinner_cd.dat", "out_extra/dat/hand_spinner_trigger.dat", "out_extra/dat/hand_spinner_trigger.ref",
+    "out_extra/dat/laser_cd.dat", "out_extra/dat/laser_trigger.dat", "out_extra/dat/laser_trigger.ref",
+    "out_extra/dat/pedestrians_cd.dat", "out_extra/dat/pedestrians_trigger.dat", "out_extra/dat/pedestrians_trigger.ref",
+    "out_extra/dat/sparklers_cd.dat", "out_extra/dat/sparklers_trigger.dat", "out_extra/dat/sparklers_trigger.ref",
+
+    # hdf5_vs_libhdf5.rs, unievent-hdf5 regressions.rs: Prophesee samples and ECF-encoder synthetic files
+    "data_extra/hdf5/sparklers.hdf5", "data_extra/hdf5/200_jets_at_200hz.hdf5",
+    "data_extra/hdf5/80_balls.hdf5", "data_extra/hdf5/hand_spinner.hdf5",
+    "data_extra/hdf5_synth/random_100k.hdf5", "data_extra/hdf5_synth/random_100k.ref.evcd", "data_extra/hdf5_synth/random_100k.src.evcd",
+    "data_extra/hdf5_synth/rows_70k.hdf5", "data_extra/hdf5_synth/rows_70k.ref.evcd", "data_extra/hdf5_synth/rows_70k.src.evcd",
+    "data_extra/hdf5_synth/gaps_50k.hdf5", "data_extra/hdf5_synth/gaps_50k.ref.evcd", "data_extra/hdf5_synth/gaps_50k.src.evcd",
+    "data_extra/hdf5_synth/same_40k.hdf5", "data_extra/hdf5_synth/same_40k.ref.evcd", "data_extra/hdf5_synth/same_40k.src.evcd",
+    "data_extra/hdf5_synth/tiny_1.hdf5", "data_extra/hdf5_synth/tiny_1.ref.evcd", "data_extra/hdf5_synth/tiny_1.src.evcd",
+    "data_extra/hdf5_synth/tiny_3.hdf5", "data_extra/hdf5_synth/tiny_3.ref.evcd", "data_extra/hdf5_synth/tiny_3.src.evcd",
+    "data_extra/hdf5_synth/tiny_5.hdf5", "data_extra/hdf5_synth/tiny_5.ref.evcd", "data_extra/hdf5_synth/tiny_5.src.evcd",
+    "data_extra/hdf5_synth/exact_chunk.hdf5", "data_extra/hdf5_synth/exact_chunk.ref.evcd", "data_extra/hdf5_synth/exact_chunk.src.evcd",
+    "data_extra/hdf5_synth/chunk_plus_1.hdf5", "data_extra/hdf5_synth/chunk_plus_1.ref.evcd", "data_extra/hdf5_synth/chunk_plus_1.src.evcd",
+]

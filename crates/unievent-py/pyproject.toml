@@ -1,0 +1,86 @@
+[build-system]
+requires = ["maturin>=1.9,<2"]
+build-backend = "maturin"
+
+[project]
+name = "event-vision-sdk"
+dynamic = ["version"]
+description = "OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "INQUIRE Lab, University of Oklahoma" }]
+keywords = ["event-camera", "neuromorphic", "dvs", "prophesee", "event-based-vision"]
+dependencies = ["numpy>=1.23"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Multimedia :: Video",
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Typing :: Typed",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+]
+
+[project.urls]
+Homepage = "https://github.com/INQUIRELAB/openevent"
+Repository = "https://github.com/INQUIRELAB/openevent"
+Issues = "https://github.com/INQUIRELAB/openevent/issues"
+
+[project.scripts]
+event-vision-sdk = "event_vision_sdk.__main__:main"
+openevent = "event_vision_sdk.__main__:main"
+event-vision-sdk-mcp = "event_vision_sdk.mcp_server:main"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+torch = ["torch>=2.4.1"]
+train = ["torch>=2.4.1", "torchvision>=0.19.1", "torchmetrics>=1.0", "pycocotools>=2.0.7", "h5py>=3", "hdf5plugin>=4"]
+lightning = ["torch>=2.4.1", "lightning>=2.0"]
+hf = ["datasets>=3", "pyarrow>=14"]
+tonic = ["tonic>=1.7"]
+datasets = ["torch>=2.4.1", "h5py>=3", "hdf5plugin>=4", "py7zr>=0.20", "pillow>=9"]
+rvt = ["torch>=2.4.1", "torchvision>=0.19.1", "hydra-core>=1.3", "einops>=0.6", "StrEnum>=0.4; python_version < '3.11'"]
+s5 = ["torch>=2.4.1", "torchvision>=0.19.1", "hydra-core>=1.3", "einops>=0.6", "scipy>=1.10", "StrEnum>=0.4; python_version < '3.11'"]
+evrt = ["torch>=2.4.1", "torchvision>=0.19.1", "psutil>=5.9", "scipy>=1.10", "pycocotools>=2.0"]
+zoo = ["torch>=2.4.1", "torchvision>=0.19.1", "hydra-core>=1.3", "einops>=0.6", "scipy>=1.10", "psutil>=5.9", "pycocotools>=2.0", "h5py>=3", "hdf5plugin>=4", "StrEnum>=0.4; python_version < '3.11'"]
+polars = ["polars>=1.0"]
+duckdb = ["duckdb>=1.0"]
+pyarrow = ["pyarrow>=14"]
+
+[tool.maturin]
+module-name = "event_vision_sdk._native"
+python-source = "python"
+python-packages = ["openevent"]
+strip = true
+exclude = ["**/__pycache__/**", "**/*.pyc"]
+include = [
+    { path = "python/event_vision_sdk/py.typed", format = ["sdist", "wheel"] },
+    { path = "python/openevent/py.typed", format = ["sdist", "wheel"] },
+    { path = "python/openevent/**/*.pyi", format = ["sdist", "wheel"] },
+    { path = "python/openevent/models/*.py", format = ["sdist", "wheel"] },
+    { path = "python/event_vision_sdk/manifests/*.json", format = ["sdist", "wheel"] },
+    { path = "python/event_vision_sdk/compat/**/*.pyi", format = ["sdist", "wheel"] },
+    { path = "python/event_vision_sdk/profiles/*.json", format = ["sdist", "wheel"] },
+    { path = "python/event_vision_sdk/fixtures/*.raw", format = ["sdist", "wheel"] },
+    { path = "python/event_vision_sdk/*.cu", format = ["sdist", "wheel"] },
+    { path = "python/event_vision_sdk/*.cpp", format = ["sdist", "wheel"] },
+    { path = "python/event_vision_sdk/*.hpp", format = ["sdist", "wheel"] },
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: reads a large file",
+    "pi: needs the GenX320 on the Pi",
+    "openeb: needs metavision_core",
+]
+
+[tool.maturin.sbom]
+rust = false

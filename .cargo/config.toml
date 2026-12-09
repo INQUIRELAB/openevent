@@ -1,0 +1,5 @@
+[alias]
+xtask = "run -p xtask --"
+
+[target.aarch64-unknown-linux-gnu]
+rustflags = ["-C", "target-feature=+crc"]

@@ -1,0 +1,18 @@
+[package]
+name = "unievent-filter-k"
+description = "Event filter kernels over caller-supplied state: region of interest, pixel mask, background-activity filter (no_std)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "denoising", "filter", "no-std"]
+categories = ["computer-vision", "no-std"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+unievent-core = { workspace = true }
+
+[package.metadata.release]
+publish = true

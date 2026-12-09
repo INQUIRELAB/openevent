@@ -1,0 +1,21 @@
+#!/bin/bash
+url="${@: -1}"; data=""
+while [ $# -gt 0 ]; do [ "$1" = -d ] && data=$2; shift; done
+"${REAL_PY:-python}" - "$url" "$data" <<'PY' | tr -d '\015'
+import json, os, sys
+url, data = sys.argv[1], sys.argv[2]
+F = os.environ["FAKE"]; path = os.path.join(F, "state.json")
+s = json.load(open(path))
+if url.endswith("/readyz"):
+    print(json.dumps({"ready": True, "source_state": "streaming", "pid": 4343 if os.path.exists(os.path.join(F, "restarted")) else 4242}))
+elif url.endswith("/api/v1/state"):
+    s["meters"] = {"stats": {"ev_s": 200000 + (s["sensor"]["wanted"]["bias_diff_on"] - 10) * 100000}}
+    print(json.dumps(s))
+else:
+    op = json.loads(data)
+    with open(os.path.join(F, "cmds.log"), "a") as log:
+        log.write(data + "\n")
+    if op["op"] == "sensor.set" and not os.path.exists(os.path.join(F, "stuck")):
+        s["sensor"]["wanted"].update(op["args"]["controls"]); json.dump(s, open(path, "w"))
+    print(json.dumps({"result": {"clip_id": "c1"}} if op["op"] == "record.start" else {}))
+PY

@@ -1,0 +1,87 @@
+{
+ "name": "n-mnist",
+ "version": "v1",
+ "task": "classification",
+ "loader": "nmnist",
+ "status": "ok",
+ "blocker": null,
+ "registry": "n-mnist",
+ "splits": {
+  "train": {
+   "registry": [
+    "train"
+   ],
+   "count": 60000
+  },
+  "test": {
+   "registry": [
+    "test"
+   ],
+   "count": 10000
+  }
+ },
+ "decode": {
+  "format": "nmnist"
+ },
+ "clock": {
+  "time_unit": "us",
+  "time_base": "per-sample, starts near 0",
+  "evidence": {
+   "source": "https://data.mendeley.com/public-files/datasets/468j46mzdv/files/ce62e69f-7fab-411c-90b2-d783291bd0ef/file_downloaded",
+   "quote": "bit 22 - 0: Timestamp (in microseconds)"
+  }
+ },
+ "geometry": {
+  "value": [
+   34,
+   34
+  ],
+  "evidence": {
+   "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644806/ (Table 2)",
+   "quote": "X range 34.00 0.00 / Y range 34.00 0.00"
+  }
+ },
+ "polarity": {
+  "stored": "0 = OFF, 1 = ON",
+  "evidence": {
+   "source": "https://data.mendeley.com/public-files/datasets/468j46mzdv/files/ce62e69f-7fab-411c-90b2-d783291bd0ef/file_downloaded",
+   "quote": "bit 23: Polarity (0 for OFF, 1 for ON)"
+  }
+ },
+ "labels": {
+  "source": "archive member folder",
+  "member": "[^/]+/(?P<label>[0-9])/[^/]+\\.bin",
+  "classes": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "evidence": {
+   "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644806/ ; secondary https://github.com/neuromorphs/tonic/blob/main/tonic/datasets/nmnist.py",
+   "quote": "A separate directory exists for each class"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://www.garrickorchard.com/datasets/n-mnist",
+  "citation": "Orchard, Jayawant, Cohen, Thakor. Converting Static Image Datasets to Spiking Neuromorphic Datasets Using Saccades. Front. Neurosci. 9:437, 2015.",
+  "split_evidence": {
+   "source": "https://www.garrickorchard.com/datasets/n-mnist",
+   "quote": "Training: 60,000; Testing: 10,000"
+  },
+  "reader_reference": "verified against reference reader suite"
+ },
+ "unverified": [
+  "split counts read from a WebFetch summary of the dataset page, not a raw quote"
+ ]
+}

@@ -1,0 +1,199 @@
+[package]
+name = "unievent-fuzz"
+version = "0.0.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+description = "cargo-fuzz targets for every decoder and parser that reads bytes from a file or a device"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+unievent-core = { path = "../crates/unievent-core" }
+unievent-stream = { path = "../crates/unievent-stream", features = ["std"] }
+unievent-evidence = { path = "../crates/unievent-evidence", features = ["std"] }
+unievent-evt = { path = "../crates/unievent-evt", features = ["std"] }
+unievent-raw = { path = "../crates/unievent-raw" }
+unievent-aedat = { path = "../crates/unievent-aedat" }
+unievent-lz4 = { path = "../crates/unievent-lz4" }
+unievent-hdf5 = { path = "../crates/unievent-hdf5" }
+unievent-codec = { path = "../crates/unievent-codec" }
+unievent-contract = { path = "../crates/unievent-contract" }
+unievent-record = { path = "../crates/unievent-record" }
+unievent-profile = { path = "../crates/unievent-profile" }
+unievent-backend = { path = "../crates/unievent-backend" }
+unievent-backend-replay = { path = "../crates/unievent-backend-replay" }
+unievent-capture = { path = "../crates/unievent-capture" }
+unievent-backend-genx320 = { path = "../crates/unievent-backend-genx320" }
+unievent-session = { path = "../crates/unievent-session" }
+libc = "0.2"
+toml = "1"
+
+# Not a member of the main workspace: the gate's builds are unchanged.
+[workspace]
+
+[profile.release]
+debug = 1
+
+[[bin]]
+name = "evt_stream"
+path = "fuzz_targets/evt_stream.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "evt21_frame"
+path = "fuzz_targets/evt21_frame.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "raw_header"
+path = "fuzz_targets/raw_header.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "raw_file"
+path = "fuzz_targets/raw_file.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "dat_file"
+path = "fuzz_targets/dat_file.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "lz4_block"
+path = "fuzz_targets/lz4_block.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "aedat_codec"
+path = "fuzz_targets/aedat_codec.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "aedat_file"
+path = "fuzz_targets/aedat_file.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "hdf5_file"
+path = "fuzz_targets/hdf5_file.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "ecf_chunk"
+path = "fuzz_targets/ecf_chunk.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "mcap_recover"
+path = "fuzz_targets/mcap_recover.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "wire_packet"
+path = "fuzz_targets/wire_packet.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "codec_xdc1"
+path = "fuzz_targets/codec_xdc1.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "profile_toml"
+path = "fuzz_targets/profile_toml.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "replay_raw"
+path = "fuzz_targets/replay_raw.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "replay_recorded"
+path = "fuzz_targets/replay_recorded.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "csi2_snapshot"
+path = "fuzz_targets/csi2_snapshot.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "admit_stream"
+path = "fuzz_targets/admit_stream.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "cli_latency"
+path = "fuzz_targets/cli_latency.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "ledger_restore"
+path = "fuzz_targets/ledger_restore.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "mcap_roundtrip"
+path = "fuzz_targets/mcap_roundtrip.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "genx320_frames"
+path = "fuzz_targets/genx320_frames.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "par_files"
+path = "fuzz_targets/par_files.rs"
+test = false
+doc = false
+bench = false

@@ -1,0 +1,126 @@
+{
+ "name": "cifar10-dvs",
+ "version": "v1",
+ "task": "classification",
+ "loader": "classification",
+ "status": "ok",
+ "blocker": null,
+ "registry": "cifar10-dvs",
+ "splits": {
+  "all": {
+   "registry": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+   ],
+   "count": 10000
+  },
+  "train": {
+   "registry": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+   ],
+   "where": {
+    "index": [
+     0,
+     899
+    ]
+   },
+   "count": 9000
+  },
+  "test": {
+   "registry": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+   ],
+   "where": {
+    "index": [
+     900,
+     999
+    ]
+   },
+   "count": 1000
+  }
+ },
+ "decode": {
+  "chip": "dvs128"
+ },
+ "clock": {
+  "time_unit": "us",
+  "time_base": "raw AEDAT 2.0 timestamps",
+  "evidence": null
+ },
+ "geometry": {
+  "value": [
+   128,
+   128
+  ],
+  "evidence": {
+   "source": "https://ndownloader.figshare.com/files/7713487 (dataset README)",
+   "quote": "single 128x128 pixel DVS sensor"
+  }
+ },
+ "polarity": {
+  "stored": "address bit 0 as stored; jAER's viewer inverts it and flips x (x_jaer = 127 - x)",
+  "evidence": {
+   "source": "verified against reference reader suite",
+   "quote": "x=(addr>>1)&0x7f, y=(addr>>8)&0x7f, p=addr&1, no flip"
+  }
+ },
+ "labels": {
+  "source": "archive member folder",
+  "member": "(?P<label>[a-z]+)/cifar10_(?P=label)_(?P<index>\\d+)\\.aedat",
+  "classes": [
+   "airplane",
+   "automobile",
+   "bird",
+   "cat",
+   "deer",
+   "dog",
+   "frog",
+   "horse",
+   "ship",
+   "truck"
+  ],
+  "evidence": {
+   "source": "https://ndownloader.figshare.com/files/7713487",
+   "quote": "10,000 event-stream recordings in 10 classes"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://figshare.com/articles/dataset/CIFAR10-DVS_New/4724671",
+  "citation": "Li, Liu, Ji, Li, Shi. CIFAR10-DVS: An Event-Stream Dataset for Object Classification. Front. Neurosci. 11:309, 2017.",
+  "reader_reference": "verified against reference reader suite"
+ },
+ "unverified": [
+  "train/test: the publisher defines no split; v1 uses samples 0-899 per class for train and 900-999 for test (a common convention, not official)",
+  "time unit of AEDAT 2.0 timestamps (microseconds per jAER convention, not read at the publisher)"
+ ]
+}

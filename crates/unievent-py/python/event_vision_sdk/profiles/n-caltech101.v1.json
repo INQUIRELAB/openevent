@@ -1,0 +1,170 @@
+{
+ "name": "n-caltech101",
+ "version": "v1",
+ "task": "classification",
+ "loader": "classification",
+ "status": "ok",
+ "blocker": null,
+ "registry": "n-caltech101",
+ "splits": {
+  "all": {
+   "registry": [
+    "all"
+   ],
+   "count": 8709
+  }
+ },
+ "decode": {
+  "format": "ncaltech101"
+ },
+ "clock": {
+  "time_unit": "us",
+  "time_base": "per-sample, starts near 0",
+  "evidence": {
+   "source": "https://data.mendeley.com/public-files/datasets/cy6cvx3ryv/files/09645691-918f-465d-86dc-f23a773d4f4b/file_downloaded",
+   "quote": "bit 22 - 0: Timestamp (in microseconds)"
+  }
+ },
+ "geometry": {
+  "value": [
+   240,
+   180
+  ],
+  "note": "per-sample size varies; 240x180 is the sensor bound",
+  "evidence": {
+   "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4644806/",
+   "quote": "does not exceed 240 pixels and height (y-direction) does not exceed 180 pixels"
+  }
+ },
+ "polarity": {
+  "stored": "0 = OFF, 1 = ON",
+  "evidence": {
+   "source": "https://data.mendeley.com/public-files/datasets/cy6cvx3ryv/files/09645691-918f-465d-86dc-f23a773d4f4b/file_downloaded",
+   "quote": "bit 23: Polarity (0 for OFF, 1 for ON)"
+  }
+ },
+ "labels": {
+  "source": "archive member folder",
+  "member": "Caltech101/(?P<label>[^/]+)/image_\\d+\\.bin",
+  "classes": [
+   "BACKGROUND_Google",
+   "Faces_easy",
+   "Leopards",
+   "Motorbikes",
+   "accordion",
+   "airplanes",
+   "anchor",
+   "ant",
+   "barrel",
+   "bass",
+   "beaver",
+   "binocular",
+   "bonsai",
+   "brain",
+   "brontosaurus",
+   "buddha",
+   "butterfly",
+   "camera",
+   "cannon",
+   "car_side",
+   "ceiling_fan",
+   "cellphone",
+   "chair",
+   "chandelier",
+   "cougar_body",
+   "cougar_face",
+   "crab",
+   "crayfish",
+   "crocodile",
+   "crocodile_head",
+   "cup",
+   "dalmatian",
+   "dollar_bill",
+   "dolphin",
+   "dragonfly",
+   "electric_guitar",
+   "elephant",
+   "emu",
+   "euphonium",
+   "ewer",
+   "ferry",
+   "flamingo",
+   "flamingo_head",
+   "garfield",
+   "gerenuk",
+   "gramophone",
+   "grand_piano",
+   "hawksbill",
+   "headphone",
+   "hedgehog",
+   "helicopter",
+   "ibis",
+   "inline_skate",
+   "joshua_tree",
+   "kangaroo",
+   "ketch",
+   "lamp",
+   "laptop",
+   "llama",
+   "lobster",
+   "lotus",
+   "mandolin",
+   "mayfly",
+   "menorah",
+   "metronome",
+   "minaret",
+   "nautilus",
+   "octopus",
+   "okapi",
+   "pagoda",
+   "panda",
+   "pigeon",
+   "pizza",
+   "platypus",
+   "pyramid",
+   "revolver",
+   "rhino",
+   "rooster",
+   "saxophone",
+   "schooner",
+   "scissors",
+   "scorpion",
+   "sea_horse",
+   "snoopy",
+   "soccer_ball",
+   "stapler",
+   "starfish",
+   "stegosaurus",
+   "stop_sign",
+   "strawberry",
+   "sunflower",
+   "tick",
+   "trilobite",
+   "umbrella",
+   "watch",
+   "water_lilly",
+   "wheelchair",
+   "wild_cat",
+   "windsor_chair",
+   "wrench",
+   "yin_yang"
+  ],
+  "class_order": "sorted folder names in Caltech101.zip (101 folders)",
+  "evidence": {
+   "source": "https://data.mendeley.com/public-files/datasets/cy6cvx3ryv/files/09645691-918f-465d-86dc-f23a773d4f4b/file_downloaded",
+   "quote": "The filenames and directory structure match the original Caltech101 dataset"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://www.garrickorchard.com/datasets/n-caltech101",
+  "citation": "Orchard, Jayawant, Cohen, Thakor. Converting Static Image Datasets to Spiking Neuromorphic Datasets Using Saccades. Front. Neurosci. 9:437, 2015.",
+  "reader_reference": "verified against reference reader suite"
+ },
+ "unverified": [
+  "split: the publisher defines no train/test split, so v1 ships one split 'all'"
+ ]
+}

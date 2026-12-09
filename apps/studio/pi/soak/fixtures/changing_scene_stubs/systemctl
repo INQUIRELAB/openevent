@@ -1,0 +1,4 @@
+#!/bin/bash
+[ "$1" = show ] && [ "$3" = MainPID ] && { [ -e "$FAKE/restarted" ] && echo 4344 || echo 4243; exit 0; }
+[ "$1" = show ] && { cat "$FAKE/io" 2>/dev/null; exit 0; }
+exit 0

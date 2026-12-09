@@ -1,0 +1,13 @@
+[book]
+title = "OpenEvent User Guide"
+authors = ["INQUIRE Lab, University of Oklahoma"]
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/INQUIRELAB/openevent"

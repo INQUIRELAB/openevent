@@ -1,0 +1,79 @@
+schema_version = 1
+name = "golden-room"
+
+[device]
+backend = "genx320"
+
+[sensor]
+bias_diff = 51
+bias_diff_on = 25
+bias_diff_off = 28
+bias_fo = 34
+bias_hpf = 40
+bias_refr = 10
+mask = ""
+stc = "stc_cut_trail"
+stc_ms = 10
+afk = false
+afk_low_hz = 50
+afk_high_hz = 520
+afk_duty_pct = 50
+afk_start = 6
+afk_stop = 4
+afk_band_stop = true
+erc = false
+erc_kev_s = 10000
+
+[transport]
+v4l2_heap = "vidbuf_cached"
+
+[[pipeline]]
+stage = "mask"
+file = { name = "hot_gt50", sha256 = "4e225601a48925147f919aceac44e7adae64f8e5fbab35d1ae0b189a6047459d" }
+
+[[pipeline]]
+stage = "baf"
+neighbourhood = "block"
+min_support = 1
+window = "fixed"
+dt_us = 50000
+period_us = 1000000
+history = 10
+k_us = 50000
+dt_min_us = 5000
+dt_max_us = 50000
+
+[provenance]
+defaults_version = 1
+hash = "a803ec1cbc5bead30388df0bea2e400b551e711052b9d9cefc29ae5bc3a87555"
+
+[provenance.origins]
+"sensor.bias_diff" = "default"
+"sensor.bias_diff_on" = "default"
+"sensor.bias_diff_off" = "default"
+"sensor.bias_fo" = "default"
+"sensor.bias_hpf" = "default"
+"sensor.bias_refr" = "default"
+"sensor.mask" = "default"
+"sensor.stc" = "profile"
+"sensor.stc_ms" = "default"
+"sensor.afk" = "default"
+"sensor.afk_low_hz" = "default"
+"sensor.afk_high_hz" = "default"
+"sensor.afk_duty_pct" = "default"
+"sensor.afk_start" = "default"
+"sensor.afk_stop" = "default"
+"sensor.afk_band_stop" = "default"
+"sensor.erc" = "default"
+"sensor.erc_kev_s" = "default"
+"transport.v4l2_heap" = "default"
+"pipeline.0.file" = "profile"
+"pipeline.1.neighbourhood" = "default"
+"pipeline.1.min_support" = "default"
+"pipeline.1.window" = "profile"
+"pipeline.1.dt_us" = "default"
+"pipeline.1.period_us" = "default"
+"pipeline.1.history" = "default"
+"pipeline.1.k_us" = "default"
+"pipeline.1.dt_min_us" = "default"
+"pipeline.1.dt_max_us" = "default"

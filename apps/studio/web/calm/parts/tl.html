@@ -1,0 +1,29 @@
+<section id="tl">
+  <div class="tlrow">
+    <div class="tgrp">
+      <button id="tPlay" class="ibtn lg" title="Pause or play (Space)"><i data-ic="pause"></i></button>
+      <button id="tBack" class="ibtn" title="Step back (Left)"><i data-ic="stepb"></i></button>
+      <button id="tFwd" class="ibtn" title="Step forward (Right)"><i data-ic="stepf"></i></button>
+    </div>
+    <div class="tcode"><span id="tcTag" class="tag live">Live</span><span id="tcTime" class="num">00:00.000</span><span id="tcZone" class="num ink2 zone" style="font-size:11.5px"></span><button id="tLive" class="btn sm" hidden>Live<kbd>Esc</kbd></button></div>
+    <div class="tgrp ab" id="loopWrap">
+      <button id="loopBtn" class="btn sm" aria-haspopup="true" aria-expanded="false" aria-controls="loopPop" title="Repeat one part of a recording"><i data-ic="loop"></i><span class="t" id="loopTxt">Loop a section</span></button>
+      <div class="tlpop" id="loopPop" role="group" aria-label="Loop a section" hidden>
+        <p id="loopHelp">Mark a start and an end on the timeline, then turn on Repeat.</p>
+        <div class="lrow"><button id="tA" class="btn sm" title="Set the start of the section ([)">Set start here</button><button id="tB" class="btn sm" title="Set the end of the section (])">Set end here</button></div>
+        <div class="lrow"><button id="tLoop" class="btn sm" aria-pressed="false" title="Repeat the section (L)"><i data-ic="loop"></i><span class="t">Repeat</span></button><button id="tClr" class="btn sm ghost" title="Clear the section">Clear</button></div>
+        <div class="read" id="loopRead">No section marked</div>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <div class="speed" id="speed" title="Playback speed. From live, pick a speed to replay the buffer from a few seconds back.">
+      <button id="speedBtn" class="btn sm" aria-haspopup="true" aria-expanded="false" aria-controls="speedPop"><span class="lab">Speed</span><span class="num" id="spVal">1×</span><span class="sub" id="spSub">real time</span><i data-ic="chev"></i></button>
+      <div class="tlpop right" id="speedPop" role="group" aria-label="Playback speed" hidden>
+        <div class="spcap"><span>Slow motion</span><span>Fast forward</span></div>
+        <div class="spwrap"><div class="sl" id="spSl"><div class="trk"><i class="fill"></i><i class="thumb"></i></div><input type="range" min="-3" max="2" step="0.005" aria-label="Playback speed, logarithmic"></div><div class="sticks" id="spTicks"></div></div>
+        <button id="spReal" class="btn sm" title="Back to real time, 1×"><span class="t">Real time</span><span class="t2">1×</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="tlcv" id="tlcv"><canvas id="tlCanvas"></canvas><div class="tip" id="tlTip" hidden></div></div>
+</section>

@@ -1,0 +1,42 @@
+panel,label,value,source,field
+a,Gen1 RVT-T published_vs_openevent,44.1 / 44.1,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 RVT-S published_vs_openevent,46.5 / 46.5,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 RVT-B published_vs_openevent,47.2 / 47.2,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 S5-ViT-S published_vs_openevent,46.6 / 46.6,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 S5-ViT-B published_vs_openevent,47.7 / 47.7,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 LEOD-RVT-S published_vs_openevent,48.7 / 48.7,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 LEOD-RVT-B published_vs_openevent,50.2 / 50.2,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 EvRT-DETR-R18 published_vs_openevent,52.3 / 52.3,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 EvRT-DETR-R50 published_vs_openevent,52.7 / 52.7,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 ReYOLOv8-n published_vs_openevent,46.4 / 46.4,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 ReYOLOv8-s published_vs_openevent,48.6 / 48.2,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,Gen1 ReYOLOv8-m published_vs_openevent,49.5 / 49.3,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,1 Mpx RVT-T published_vs_openevent,41.5 / 41.5,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,1 Mpx RVT-S published_vs_openevent,44.1 / 44.1,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,1 Mpx RVT-B published_vs_openevent,47.4 / 47.4,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,1 Mpx S5-ViT-S published_vs_openevent,46.5 / 46.6,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,1 Mpx S5-ViT-B published_vs_openevent,47.8 / 47.8,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,1 Mpx LEOD-RVT-S published_vs_openevent,46.7 / 46.2,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,1 Mpx SAST-base published_vs_openevent,48.3 / 48.1,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,1 Mpx SAST-CB published_vs_openevent,48.7 / 46.5,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,1 Mpx EvRT-DETR-R18 published_vs_openevent,49.9 / 49.9,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,1 Mpx EvRT-DETR-R50 published_vs_openevent,50.1 / 50.1,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,eTraM SATE published_vs_openevent,33.0 / 33.0,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,PEDRo ReYOLOv8-n published_vs_openevent,63.9 / 64.0,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,PEDRo ReYOLOv8-s published_vs_openevent,65.5 / 65.3,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,PEDRo ReYOLOv8-m published_vs_openevent,69.1 / 69.1,raw_recording_detector_parity_26cfg (Table S18),published_AP / openevent_AP
+a,configs_within_0p5_AP,25,raw_recording_detector_parity_26cfg (Table S18),count(|oe-pub|<=0.5)
+b,OpenEvent total_files,495,reader_conformance_audit_495files (Note 4),count
+b,OpenEvent exact_matches,493,reader_conformance_audit_495files (Note 4),EXACT
+b,OpenEvent declared_offset_dsec,2,reader_conformance_audit_495files (Note 4),DECLARED_OFFSET
+c,batched gen1 57_rec speedup_vs_OpenEB,15.1846,blackwell_batched_gpu_gen1_57rec (Table S16),median(sdk/openeb windows_per_s)
+c,batched 1mpx_native 9_rec speedup_vs_OpenEB,16.9706,blackwell_batched_gpu_1mpx_native (Table S16),median(sdk/openeb windows_per_s)
+c,batched 1mpx_halfres 9_rec speedup_vs_OpenEB,20.6326,blackwell_batched_gpu_1mpx_halfres (Table S16),median(sdk/openeb windows_per_s)
+c,streaming gen1_multi speedup_vs_OpenEB,10.302939288484636,"blackwell_streaming_gpu_and_formats (Table S16, S19)",streaming.gen1_multi.ratio_openevent_over_openeb.windows_per_s_median
+c,streaming mpx_native speedup_vs_OpenEB,18.879746179902853,"blackwell_streaming_gpu_and_formats (Table S16, S19)",streaming.mpx_native.ratio_openevent_over_openeb.windows_per_s_median
+c,cpu_evt3_seek_1ms speedup_vs_OpenEB,19.91,ego3_evt3_sidecar_seek_benchmark (Table S16),Warm 1 core 1ms
+c,cpu_evt3_seek_10ms speedup_vs_OpenEB,15.55,ego3_evt3_sidecar_seek_benchmark (Table S16),Warm 1 core 10ms
+c,cpu_evt3_seek_50ms speedup_vs_OpenEB,8.57,ego3_evt3_sidecar_seek_benchmark (Table S16),Warm 1 core 50ms
+c,cpu_evt3_seek_1000ms speedup_vs_OpenEB,6.09,ego3_evt3_sidecar_seek_benchmark (Table S16),Warm 1 core 1000ms
+b,format_coverage_openevent_documented_arg,16,format_layout_coverage_18variants (Table S19),exact_count_of_18
+b,format_coverage_openevent_hdf5_env,18,format_layout_coverage_18variants (Table S19),exact_count_of_18

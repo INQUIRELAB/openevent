@@ -1,0 +1,15 @@
+[package]
+name = "unievent-corners"
+description = "Exact event corner detectors on one CPU core: eFAST and Harris on the surface of active events, identical flags to the reference"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+
+unievent-core = { workspace = true }
+unievent-raw = { workspace = true }

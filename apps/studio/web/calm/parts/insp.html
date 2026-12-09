@@ -1,0 +1,51 @@
+<aside id="insp" aria-label="Details">
+  <section class="card" id="cRate">
+    <header><span class="lab">Activity</span><button id="scaleBtn" class="btn sm ghost" aria-haspopup="menu" title="Graph scale: how the graph squeezes big spikes so small values stay visible"><span id="scaleTxt">Scale: Compressed</span><i data-ic="chev"></i></button><div class="seg tiny" id="scaleSeg" role="group" aria-label="Graph scale"><button data-s="lin" title="Even: a straight scale">Lin</button><button data-s="sqrt" title="Compressed (square-root): small rates stay visible">Sqrt</button><button data-s="log" title="Strongly compressed (log)">Log</button></div></header>
+    <div class="big"><span id="rateBig" class="num xl">0.00</span><span id="rateUnit" class="unit">M events/s</span><span class="lab" id="rateSrc">Live</span></div>
+    <div id="rateB" class="big" style="margin:-2px 0 6px" hidden><span class="num" id="rateBBig" style="font-size:18px">0</span><span class="unit" id="rateBUnit">k events/s</span><span class="lab" id="rateBSrc">Right</span></div>
+    <div class="srow"><span class="lab on" title="ON events: the pixel got brighter">ON</span><div class="bar"><i id="barOn"></i></div><span class="num" id="valOn">0</span></div>
+    <div class="srow"><span class="lab off" title="OFF events: the pixel got darker">OFF</span><div class="bar"><i id="barOff"></i></div><span class="num" id="valOff">0</span></div>
+    <canvas id="rateGraph"></canvas>
+    <div class="gkey" id="gkey"></div>
+  </section>
+  <section class="card" id="cLedger">
+    <header><span class="lab">Is anything lost?</span><span class="stat ok" id="lgChip"><span class="sq"></span><b>Nothing lost</b></span><button class="cx" aria-label="Show or hide the counts"><i data-ic="chev"></i></button></header>
+    <div class="cbody"><dl class="kv">
+      <dt>Camera to Studio</dt><dd id="lgCap">0 received, 0 lost</dd>
+      <dt>Gaps in camera data</dt><dd id="lgRecv">none</dd>
+      <dt>Recording</dt><dd id="lgRec">all written</dd>
+      <dt>Picture</dt><dd id="lgDisp">nothing skipped</dd>
+      <dt id="lgErcL">Camera rate limiter</dt><dd id="lgErc">0 dropped</dd>
+    </dl>
+    <div class="gaprow" id="lgGap" hidden><span id="lgGapTxt"></span><button class="btn sm" id="lgGapBtn">Show on timeline</button></div>
+    <p class="note" id="lgNote"></p></div>
+  </section>
+  <section class="card" id="cTrig">
+    <header><span class="lab">Record on motion</span><span class="spacer"></span><button id="trigToggle" class="tgl" role="switch" aria-checked="true" aria-label="Record when something moves"><span class="trk"><i></i></span><span class="st"></span></button><button class="cx" aria-label="Show or hide the options"><i data-ic="chev"></i></button></header>
+    <div class="crow between"><span class="stat acc" id="trigState"><span class="sq"></span><b>Armed</b></span><span class="num ink2" id="trigDetail">waiting for motion</span></div>
+    <div class="gauge">
+      <div class="gh"><span class="lab">Activity in the watched area</span><span class="lab">k events/s</span></div>
+      <div class="gtrack" id="tbar"><i class="gbg" id="tBg"></i><i class="gnow" id="tFill"></i><i class="gthr" id="tThr"></i></div>
+      <div class="gscale"><span>0</span><span id="gMax">0</span></div>
+      <div class="gleg"><span><i><u style="background:var(--ink)"></u><em id="tNowL">Now</em></i><b id="tNow">0</b></span><span><i><u style="background:var(--line2)"></u>Normal</i><b id="tBgv">0</b></span><span><i><u style="background:var(--acc)"></u>Starts at</i><b id="tFire">0</b></span></div>
+    </div>
+    <div class="cbody">
+    <div class="slw crow"><span class="lab">Above normal</span><div class="sl" id="thrSl"><div class="trk"><i class="fill"></i><i class="thumb"></i></div><input type="range" min="0" max="1000" step="1" aria-label="How far above the normal level activity must rise to start recording"></div><span class="num val" id="thrVal">+150 k events/s</span></div>
+    <div class="slw crow"><span class="lab">Pause after</span><div class="sl" id="cdSl"><div class="trk"><i class="fill"></i><i class="thumb"></i></div><input type="range" min="1" max="60" step="1" aria-label="Seconds to wait before it can record again"></div><span class="num val" id="cdVal">8 s</span></div>
+    <div class="crow"><span class="lab">Watch</span><div class="seg" id="areaSeg"><button data-a="whole" aria-pressed="true">Whole picture</button><button data-a="area" aria-pressed="false" title="Drag a rectangle on the picture"><span id="areaTxt">Draw area</span></button></div></div>
+    <div class="crow" style="gap:6px"><span class="lab" style="width:40px">Keep</span><span class="step" id="preStep"><button aria-label="Keep less before the motion">−</button><span class="num" id="preVal">3 s</span><button aria-label="Keep more before the motion">+</button></span><span class="stepcap">before</span><span class="step" id="postStep"><button aria-label="Keep less after the motion">−</button><span class="num" id="postVal">5 s</span><button aria-label="Keep more after the motion">+</button></span><span class="stepcap">after</span></div></div>
+  </section>
+  <section class="card" id="cTech">
+    <header><span class="lab">Technical numbers</span><button class="cx" aria-label="Show or hide the technical numbers"><i data-ic="chev"></i></button></header>
+    <div class="cbody"><div class="grid2" id="cMeters">
+    <div class="m" title="Data the camera sends to Studio, in megabytes per second"><span class="lab">Data from camera</span><div class="vv"><span class="num" id="mBw">0</span><span class="sub">MB/s</span></div></div>
+    <div class="m" title="The highest event rate in the last minute"><span class="lab" id="mPeakLab">Busiest, last minute</span><div class="vv"><span class="num" id="mPeak">0</span><span class="sub" id="mPeakSub">events/s</span></div></div>
+    <div class="m" title="How many pictures per second this page draws"><span class="lab">Picture speed</span><div class="vv"><span class="num" id="mFps">0</span><span class="sub" id="mFpsSub">frames/s</span></div></div>
+    <div class="m" title="How busy the computer running Studio is"><span class="lab">Processor use</span><div class="vv"><span class="num" id="mCpu">0</span><span class="sub">% of 4 cores</span></div></div>
+    <div class="m" title="Camera packets received so far"><span class="lab">Camera packets</span><div class="vv"><span class="num" id="mFrames">0</span><span class="sub">received</span></div></div>
+    <div class="m" title="Memory used by Studio"><span class="lab">Studio memory</span><div class="vv"><span class="num" id="mMem">0</span><span class="sub" id="mMemSub">MB, steady</span></div></div>
+    <div class="m" title="Free space on the recording disk"><span class="lab">Disk free</span><div class="vv"><span class="num" id="mDisk">0</span><span class="sub" id="mDiskSub">GB</span></div></div>
+    <div class="m" id="mObj" title="How fast the main moving object travels"><span class="lab">Object speed</span><div class="vv"><span class="num" id="mObjV"></span><span class="sub" id="mObjSub"></span><button class="cal" id="mObjCal" hidden>calibrate</button></div></div>
+    </div></div>
+  </section>
+</aside>

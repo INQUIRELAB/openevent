@@ -1,0 +1,18 @@
+[package]
+name = "unievent-contract"
+description = "Event-source contract: portable records, the backend contract and wire format v1 (no_std, no alloc)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "neuromorphic", "wire-format", "no-std"]
+categories = ["computer-vision", "no-std", "encoding"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+unievent-core = { workspace = true }
+
+[package.metadata.release]
+publish = true

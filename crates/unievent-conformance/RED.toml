@@ -1,0 +1,6 @@
+# Expected-red invariant tests, checked by `cargo xtask ci`.
+# Each entry is "<test target>::<test name>" for an #[ignore]d test in this crate that fails on today's code,
+# for example "inv_i1::today_i1_subword_replay_tail_counted". The gate fails when an entry has no ignored test,
+# when an entry passes (promote it: drop the #[ignore] and the entry), or when an unlisted ignored test fails.
+
+red = []

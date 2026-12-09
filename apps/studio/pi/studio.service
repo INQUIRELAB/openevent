@@ -1,0 +1,21 @@
+# Example systemd unit. Copy it to /etc/systemd/system/ and adjust User and paths before enabling it.
+[Unit]
+Description=Studio event-camera viewer on :8070 with camera yield supervision
+After=genx-camera.service network-online.target
+Wants=genx-camera.service network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/opt/openevent-studio
+ExecStart=/bin/bash /opt/openevent-studio/studio_yield.sh --port 8070 --bind 0.0.0.0 --data /opt/openevent-studio/data
+Restart=on-failure
+# studio_yield.py exits 2 when another supervisor already owns the camera, and 3 when it cannot open the
+# supervisor lock another user created: neither is a failure a restart can fix
+RestartPreventExitStatus=2 3
+RestartSec=1
+TimeoutStopSec=25
+LimitMEMLOCK=infinity
+KillMode=mixed
+
+[Install]
+WantedBy=multi-user.target

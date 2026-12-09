@@ -1,0 +1,12 @@
+schema_version = 1
+name = "golden-room"
+[device]
+backend = "genx320"
+[sensor]
+stc = "stc_cut_trail"
+[[pipeline]]
+stage = "mask"
+file = "hot_gt50"
+[[pipeline]]
+stage = "baf"
+window = "fixed"

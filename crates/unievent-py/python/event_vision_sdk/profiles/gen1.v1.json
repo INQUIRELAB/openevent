@@ -1,0 +1,83 @@
+{
+ "name": "gen1",
+ "version": "v1",
+ "task": "detection",
+ "loader": "detection",
+ "status": "ok",
+ "blocker": null,
+ "registry": "gen1",
+ "splits": {
+  "train": {
+   "registry": [
+    "train"
+   ],
+   "count": 1460
+  },
+  "val": {
+   "registry": [
+    "val"
+   ],
+   "count": 429
+  },
+  "test": {
+   "registry": [
+    "test"
+   ],
+   "count": 470
+  }
+ },
+ "decode": {},
+ "clock": {
+  "time_unit": "us",
+  "evidence": {
+   "source": "Prophesee Gen1 page",
+   "quote": "timestamp of the box in the sequence in microseconds"
+  }
+ },
+ "geometry": {
+  "value": [
+   304,
+   240
+  ],
+  "evidence": {
+   "source": "https://arxiv.org/abs/2001.08499",
+   "quote": "304x240 GEN1 sensor"
+  }
+ },
+ "polarity": {
+  "stored": "int8 -1/1 in the HDF5 repack; read as 0/1",
+  "evidence": null
+ },
+ "labels": {
+  "classes": [
+   "car",
+   "pedestrian"
+  ],
+  "evidence": {
+   "source": "https://www.prophesee.ai/2020/01/24/prophesee-gen1-automotive-detection-dataset/",
+   "quote": "class_id 0 for cars and 1 for pedestrians"
+  },
+  "source": "<recording>_bbox.npy beside <recording>_td.dat.h5"
+ },
+ "representation": "events",
+ "source": {
+  "page": "https://www.prophesee.ai/2020/01/24/prophesee-gen1-automotive-detection-dataset/",
+  "citation": "de Tournemire, Nitti, Perot, Migliore, Sironi. A Large Scale Event-based Detection Dataset for Automotive. arXiv:2001.08499, 2020."
+ },
+ "unverified": [
+  "stored polarity: page says -1/1, paper says 0/1",
+  "train and val: the split folders were not on the test machine; only test was loaded and checked",
+  "events: an HDF5 repack of the publisher DAT files (events/x,y,p,t, Blosc), not the DAT files themselves"
+ ],
+ "detection": {
+  "window_us": 50000,
+  "bins": 10,
+  "preset": "rvt",
+  "downsample": 1,
+  "every": 1,
+  "filter": "rvt",
+  "layout": "prophesee",
+  "events_member": "(?P<rec>.+)_td\\.dat\\.h5",
+  "labels_member": "(?P<rec>.+)_bbox\\.npy"
+ }
+}

@@ -1,0 +1,2476 @@
+{
+ "generated_from": "crates registry.rs REGISTRY rows",
+ "rows": [
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2eabdec62d6d1d6f5c32614af7276db84361006a61cd818120fd9f5da36c3555",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/0.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/0.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "df224382bbe4419f80682297e89ad468c4979f93bb37677e4cdb4ef75ab6c718",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/1.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/1.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "cffee8b73de72fd94577b35a50d1bf906c32d28a353bdd1ed876aca1c9ffbaa0",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/2.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/2.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "ec13115e30527c51ce49839445db5272ff63932947e59965b4b8c720367fd74e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/3.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/3.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "800480151af6953b7510cd4ccc564209c99334d537ee8413c0532520b701fe3d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/4.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/4.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "fd7ff0a06a53b537134166e877505bdb8e4d10f7ec1fd8aedf858f5ee1749a87",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/5.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/5.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "90f5e2edda7f81a5853d0a824b2c14fea8c29ad8a1b30941c5b493f289981fb1",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/6.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/6.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2bd7563617a9d49fecba5ed36df5f93f7269f0002a7f0c0a7ff45bcc20b4bf7c",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/7.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/7.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b56ccebb2f438689670c3c5596002ec6fe9c66ea8936423341f1b447d310f9b4",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/10.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/10.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "1867200fb86117293da5e213fb9ec69503ce4b17bbc908fd7cd32f8fbea95658",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/11.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/11.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b36e8fb75182d5adaa34bdfc7d3097f28172b849e018dd8a71a77982732ea782",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/13.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/13.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "3b3f453daa3d4c4ca4cc1b6fd8cf4e1fc73ad9892d7a588a77cc065d94e1b5e3",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/14.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/14.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "8f8ae47d1d49adc29678e16901e439c22cee762aed59e75feb2ae690a07d61f5",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/15.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/15.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "7dae4f4de47f1175834afe85b2106225b04b156494f9d27802ce627d4f844f61",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/16.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/16.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "0b5f8b4bd373b240131147116a113b7d0b5b745ffcadfd25c476777c87e7a3b3",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/17.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/17.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "75dd92eb5a15182c9b1bda7d063b85796cc0be8d438af99c05c0fadb70853143",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/18.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/18.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9b2fe13257d5a4483881678229562e93c8967df704ee34feca80c4003f5584b9",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/19.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/19.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "3ffd4f8db7065152a5954e0015c053a657b5e463ebc1392db03f4d7059c11b7e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/22.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/22.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "a850b6232be5114cc48de5b3f1e650e8f5eb1ff85e02e3799c173095efb5aced",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/23.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/23.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "ccc667d8b8e5afc0bad4c2823394f4ca2af64ea5ccd8bf6e6b259f125f4349d9",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/24.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/24.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "e2dc350055a425cb829ba48ea5736ea34c53832bde9ff96eb7f59e26bf2c974a",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/25.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/25.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "e32d07cb1f4cd692619ea05f2b5fcf4c70be5d34ad759ec3ede5fae390005059",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/26.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/26.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9a3b14b8c9ca305b3001ec509221f7844b77fcf71359b454dec3bf2222a098dd",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/27.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/27.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "3a07e3b6baaa379415e3ef3c3250c9cab9e6d14e12aabb174b1076aeea398964",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/28.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/28.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "f105d245b89becee898c1f38dba692fb71ca625bd36ef74c8d48bc74bd1f0af6",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/30.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/30.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "11af23d7334ac79710f0a5d9c2232f3d99480641906c72da0f022e0c477f162d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/31.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/31.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9545392a55414807398cbaf94115e297390fa0a87e147224f57f905a73db2d2f",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/32.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/32.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "20634294ff18b2469a4b8315ad875763406aa93e39e3182771cddb9765701632",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/33.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/33.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "647cf6b40815008c93a3f4a11b1615abb34ac22b604fdebe15b85fc7e9c6b40c",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/35.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/35.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "14b1a5d2aa5375d4f7d00ac8aae9ea5b116e0dd1212b80e27bd7c6c8a2029ce0",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/36.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/36.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "830e87010ba5f92108199b7c09acd46197ce4fe5dc58999b040ad25c3e642363",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/37.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/37.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2d3d16288cf0ef69453cda956f11e1a0dd0e1d6a7eeef682c11d42e2717d43e5",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/38.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/38.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "586a5d7658e9c450fd5a8865fdef21d74c3b02060d062a3297e13a3c284ec686",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/40.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/40.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "59f057ba3311bcf45ba41dca91b32ce7bdedbb8626a4d825b971c999df0a183f",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/42.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/42.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "eedc550f9e76d057daada4c478fd1f1c63c7049b250e5cff615d6872b151ca81",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/43.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/43.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "1d1484ff096d207a6cd52e67afb42b130adc048bd1065f769b149dccda5cfe09",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/44.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/44.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "f48992c50f3d9bb6f88b478df900701c7d4e130f834708b71bcca24d7a7b040e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/45.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/45.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2b87c47a2848930640f11cdfe173b94a9375ae57f68f3915221b6f37391e0d3e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/47.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/47.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "e445c6da8596d31f3eaab9f45bdda19d8dd406738ce8f6b8785022628e40af9c",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/48.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/48.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "744511156968203a5bca7cce31499f233322528f6508f89a291ff5d1267d0a7a",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/49.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/49.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "e5cede0d3a0c1755074b2d2d122850951e75005b9dd39a50b2c13240f4f61831",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/50.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/50.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "20c500e6383b82f38a0a992fbb625a73454d3b398f396859aba6e5b3275abcff",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/52.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/52.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "5d33806fc21734bfc5bae0226a98080b95eb8110b953059902faa770d4281af0",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/53.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/53.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "f22c022ebdad3825dd2f9f21188f600dbf9a24fde99e0b9941709031a53ac2dd",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/54.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/54.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "063b6a10c9ded6bca1b1bf1ca781aa8fcc65ecdbf834c1eb3fe2056e6b1cb603",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/55.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/55.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "d6f1a8821b7902a6c4cf96c6e56164ed7c8b9beb91fd545f7c26f11118bf879f",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/56.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/56.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b9c6f31fecd197d2a5aeda54eb5c61343e044a5645c20ce4016ad4ab5273a531",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/57.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/57.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "d845f67de4d3ce2a3aa9fb5a8852311fb154d28afda7f0fb51bca49d0fadd304",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/58.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/58.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b09fe02f512fdba92215b1b94f010ffdf5dc4e38337db3b049c8dc1e1b24fdd6",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/59.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/59.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9f6391bfa7489c9ee484db5708d1a2fc9bb10b4f40a8980aa566d16a80f60fcd",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/61.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/61.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "5f89edcd3edc5d33da64a870a13d3835511e0686dad0e81b67719c0ead96c330",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/62.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/62.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "8e9fe9a6d9e747cc34b9ae530f0d812dcc170f0badbc4d0104a2e6c194ea5d43",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/66.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/66.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "746065def15d92fa3b3205837d9c40d084dd30b79b2257e956806c7571611230",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/67.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/67.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "623da9633fc73f25f67d43899ebc875b7c455d8c131856e877d30b32d33023b3",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/68.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/68.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "dc2bbc1472bd5fa481fd08c8ef422360141dae36eb7a97a68108290612cae95d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/69.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/69.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "982e6fb242c796771a39d05c0bb72409f30857ee683be5637d12687eab49f9b7",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/70.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/70.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "1d20c42f92fb0fdb5d799d702aa21cc540df369ed8807502f61f1625fb8ab039",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/71.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/71.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "cb5b0951ad013f34cf19a8314be62e7b37d84d65d44d78eb6d745f1d6ba0bc4a",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/72.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/72.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "26376e1336446f4948691cd7bea7bebb22f4705886957b7369118bf90809d4dc",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/73.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/73.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9eac73f2a928d7d4bd475a9d1f4461612f42d1f77f1344243051a294383adae0",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/74.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/74.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "37f538d379faa127fe1867ebc200286e20f3c6a6e758a5e162d4b168cdd6f1f8",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/75.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/75.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2f3eefa8fd451de95366fa528ffa269fdcd955b8425233865a34c248f359344e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/76.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/76.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9d24524fabb160425b1a482b80afa395bffe2451c0757daabcbbfd84c3d745cb",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/77.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/77.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "44ad88108d1f4b6ac63796a39b9a3490c759c780b0359e16da541214558a8f87",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/78.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/78.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "299a06e516d1c1b8d0d56d660653e8e65807299fa96d24abe38df670948121f1",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/79.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/79.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b630aaf9237321cf0e4f6077a795cbf077495cc5e7a2edd08974f7ea95ee2964",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/81.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/81.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "817590eac3870489aa1a55a6b01ff7daad344f3394a65533c27ddf1d0e5bee6d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/82.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/82.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "50ff1efab97503bf4f795f5d0351db5cc85e8e5e390c608c9e978ba66b7478c3",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/84.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/84.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "716bc91c7990b2ea98a3d71d275257773635676ff9360dcbcce54f17ffb612a0",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/85.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/85.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "0d2b86c7e9f87dd56c338cdb5437e1bc97e9e39ba819b03ad769f6792d26976d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/86.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/86.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "1428dbf521c0f732f5ca852f4776002baa9285c414d4706bb4dfdcb5a72e59fc",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/87.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/87.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "f2d02dc7f95edda35915ec2a94f5e935f6cbfae7c7c97d4308b2ccf10760ec9d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/88.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/88.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "20be1e42b3b9d9e8ca9255d894073199a22ed3729b4727e6d1deb6cb9371442b",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/89.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/89.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "1b0e668ca80a8c848e87fda26b67dbdb0c30dcb5d88397854f742e529a2cfdb4",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/91.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/91.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "f14a69c4e9081c4ef7cb53e88873d564cf25160515df867477aeb9c5066da934",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/92.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/92.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "34a525eeb8ac7b1ee8ab6dce8a635993209db9bf558d673955833a2d401cb8c9",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/94.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/94.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "605c67ce8f5273dfbd12bb44d54f3282b95b0abadc0b3379ea1b0593d9ca75a3",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/95.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/95.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "46f5de4e8bba568e67c4c1c72b8e770c3c2d6eba713c94ce581e33f636fb6e0e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/96.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/96.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "fb3a67af6b07614c2770a1f37f7f59403dd5f85f9a74998ee2cf43c71e19a455",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/97.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/97.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "7d9dbfdc1db8c4b92a76dab5f2daa0e81d09bbb0b4d038de5c1a4d5220f8f366",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/98.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/98.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b1669b1503a7138d391a01a56d0b85ea3a0ddac7443ff36d51f8f3dd589502de",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/99.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/99.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "8a9e35382dfad199f286286a65e11e8792ce109e0bf4bc81798b93d90acd94f1",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/100.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/100.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "d9e289ba8995c0c7406fdb814cef8f55884fcd153257e60a1bfa981ada1c9907",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/101.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/101.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "172c0aea9c063630f0f6c561e0e14c6af0e4f2c7be75dd1d127ef2166168c08e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/102.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/102.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "007a418506d45440be7d6cc33d3edf963f71b9ebb782fbcaf3a92d270e45f5c9",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/103.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/103.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "a51e4863891a0f8c1535a21f0364bd91905617083f586007e6ff04346cfce3e6",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/104.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/104.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "a49109df45bcb3b3248a612a80902fd25244bb214b5f68b86923edd5ccedb669",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/105.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/105.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "ac5a206213962300566b29e52d3f4065eb90d568dc62d746d0d102f7b4d3b5b0",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/106.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/106.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "24f7768302a6bc1266cca41a238ef50abacd4c3bcd5d133379da942b08eb45b1",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/107.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/107.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "c6d27f28fc0e46b3142076f1d8616404230fe6f8d9fd351f359d929ee0c6f28d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/108.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/108.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "1f8418e897d84237b83f9380611089926a12afb795e4ec1e7fd0526a2e30a4e1",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/109.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/109.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "caa4ccd0b3e13ec5dc234890faed73457c4797edcad57e644e587c5ed4d7a8c6",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/112.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/112.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "5683e747b132c6bdeabecc729480dbc0532553cd3e1d140a0f24c32fb12415dd",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/113.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/113.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "0f7c117da1ae8925969ee3836c2b51ade5b00a18927aeaf64a9ae8b816a45bf1",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/116.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/116.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b6ce6c1d32b2819bc96c6fd045fba7844c927caaa20cd6ea564399cb93ab19f6",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/117.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/117.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2ee33861916aa5388370df8256b10cf6cb10f7ad63b52307e7265798a48c116b",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/118.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/118.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "7a9e372950b53723f62dfbee8fb35eaf8d4b1d926ac7c2ce27b795c0c190f232",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/119.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/119.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "3f68bb3e1aa8816c5eb80e49702b7f5f63852c19647f2f1d847a7dd4b825a4c6",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/120.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/120.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "6bdbbf9d611ee65d6b4c2c426b65e757af66dc1d36fdd4c17a285193b7061c14",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/121.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/121.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "46b4e67af1d4bb0fcce772a316cda9ff84cfa2f6d455925bbf05f991601e04a7",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/122.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/122.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "209f9fcb5c40ebeeb75235402aa0357fbdf2c325ceb25c1f89472dc9bfe25d25",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/123.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/123.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b7b42dd4851a6ca40222907b8e75284be23365d713b25da2ee293e2a5202c635",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/124.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/124.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "0bb3f2dde3d6d431d91b4db5fdf04eb2ea97f7c8f2d85313be32fc4706447ee8",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/125.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/125.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "8914ac0499cdde97e9ae6791f5843a84a63905af489f558d1de737d51028b0a5",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/126.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/126.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "1b58771e793e9785c7182c86a7cf5b6d7bfda12d2a490ac4061544b8070b11d2",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/130.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/130.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2106e810d2533b349b778ced0f21995b887bee18da427e77196c157649c9246f",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/131.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/131.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "025ccc0ff68cf580e0df7a08bea2f7faab7e5e9fc61636811cae687b0950e3e6",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/132.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/132.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "c1f8bcc91914e8fe0e9e965b505b9f6c707db2fb5a5a071410aa932a8f5b6d77",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/133.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/133.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "175811a7d592402cdefe22cf787d9b252cc2a766468852228777a1040a91c3df",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/134.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/134.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "769804763e6c1b1397159f4afa43c4b347e79975627c7b86b934ea475c47d4f3",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/135.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/135.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9a51099717bde68dd99740383724c783e3bfe9b9c51f53c3d5f672b7cca4cc3c",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/136.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/136.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "81446b7f3cda136d339346c06eea17d255cb2745f90e2f8de5f0e998aa3a3332",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/137.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/137.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "ccc1116113e605a3dd6b4a9ca8611510aabc67524706f24775aee73af3485e62",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/140.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/140.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "370443d42572409c284e9d972967688ecadba4574d1c91393d16d66dc571b801",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/141.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/141.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "4a79ab82aeb8507fb1397daa652e66bb85b6b381fc1dac75ff1ff07debc59019",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/143.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/143.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "0c7f3997f90bcfc4adbf7038b3248a9d37fbe986eb1202117c300b15c4f51619",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/144.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/144.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "17dac6b204725d44e986e896e74e7155d2249051c89730d8bd5bc97d1f6e1294",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/145.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/145.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "51d0a9d80381f0fbb3de9b11b89e68b0df47b22f7846845809a051834492ff5e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/146.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/146.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "795e1cd6bbc1ff0b10685013de2113ebf4186991e4fc850c574b5bcccefacda7",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/147.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/147.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b94d90d24967ae5f7e34dee229daa3514f2075ecc67a7df7c953bad6aad8f02d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/148.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/148.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "3048bbe34d146953a893314e9b52b634bff411983c665a545c6f481fe0cc9454",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/149.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/149.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "97e289443ed2b77146fb68908bca8af19c9f60903813c823389d7fffe8d7a803",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/150.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/150.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "0203b0d4964f6c0ca3121ba3eade2f5755008dd18d73e44900ff8786622f43ab",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/151.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/151.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9d0533167668c8fed131f5e83713f47f3023c5f59f977b1af9d9e6cf7f411a97",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/155.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/155.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "a7c849b39758f9c9796e26654d3e6aa65fcaf328c3dd6e2a3095c730e017fd74",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/156.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/156.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "ac1972a1124c28d51512fe1cc880fea657acfc6c1a7447a42a5b7554b23f75b3",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/157.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/157.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "6947c01b76dcefa98e6a252ccc719d297eba1d428860eac8e0676c77388b8a73",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/158.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/158.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2e4b66ce0e021ef895e8121d8f27267e3f164a4cab416dcf90dd87b0e9c3d24f",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/159.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/159.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "443187bfe86e953a251513e1e572e490177f545d8675e4ca0cf9dce0c8f41e86",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/160.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/160.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "5fd947c0b99be08892b39fb418333ae05329f591c545a191362686708605c77a",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/161.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/161.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "3c33d41044fd2ff897c2474184344554d9678ee3c7c111d5a0659a05e6276ead",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/164.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/164.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "5906ca81b1b510b2389606e9e54fb4fa424e2fe04d29df8276ef9dbb9e796a8b",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/165.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/165.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "a29d4623b75f83cdffad988c55aa38415baa95490b69070f2f4c0c422e92f304",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/166.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/166.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "ea8b4aadf4cd0cafd97940a2ee1dc30e28280a0c5029675e0ca79bf1cf781d66",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/168.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/168.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b23572d2ba2e7831e2654d924fe15637619430b201422c41d91a294578d2bc9a",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/169.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/169.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "c79ce2e5291150d833bc4eb1e77ef0e0ee11e67711716030cad85d70a0e6f924",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/170.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/170.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "90325116d16955a96514c0b6afbf0bb1d4d281fea404717c9ea67b667fb8fcac",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/171.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/171.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "521964e9498d7152b5a1da15497db6d6b252bd9951932bdd49e9b40d7a2aecca",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/172.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/172.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "ab8806c7de79191c7d7d7711f22a340ad33de10f511ca267cf3efee305472358",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/173.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/173.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "ef6d06548b8f9e3a5191ec21d5955dcdb5130347632dfe400746f57681210d55",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/174.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/174.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "42adfe07876c1f6631af2679484c62f0cb5356481abb228f7c34fdfb763aa50c",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/175.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/175.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "298fb45f8cda2f6788a7eecdb76cd5b7ec1f5457fabb9133d4f59340c460b7dc",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/176.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/176.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "139811f4f921dc240ffa95c2b6200b03146a91b0ecc8f8af0a9626388c6c06e9",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/177.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/177.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "05f55ffef1871bab6da410b7ec04c3e48d14b2296ac2c35679ae42448f32fc41",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/180.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/180.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "671a9645479ef8bbbd7a45f098edd818a8fc902e57bd78fd5857ff6273e24059",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/181.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/181.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "72f0a6d13fd813dc66d2fa1e9c91a3191e9619b51dc01949f9c3016cf8d8c186",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/182.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/182.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "cc1654d18bed9c738f42f5913e73636278f5f8f7294a0dfede4b5dabd4672aa7",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/183.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/183.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "eb4a18161e91933784236017264ca883d57ef81ab9567e69921034e7e5c9f527",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/184.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/184.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "8bdff96ed9b44562b6a1efd3c28d6e634c06b30a5769e7af9b09bdacfb4ac07e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/185.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/185.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "d82b8091365b00bc8f8c4ad6298059edce8672f5d97216ee4e1fb39864624d39",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/186.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/186.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "c9d7d9e33096eb5f3cb4652f6678b97da1664c189a1640fa5393ddf6fdb73dc4",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/188.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/188.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "81a69f3a551a98d4314720361f030605af6603618888a50d79288e5385aa211f",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/189.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/189.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "a961a0672f8124b9d88b5e6c59a8b7a49233421a4a40b673f03e988f3e29180c",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/190.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/190.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "a7121378523ca89cf968888583c725b888b0074c2c90e00d99f037e878050a1a",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/191.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/191.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "4aa626963aab5c5838756d7c5e15386ccef0b0543cac1a0ca808be617c58070e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/192.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/192.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2eb77d42e968289250cfa9368c8855dcc7e76d017c9e7b0f42b5f003e342df89",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/193.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/193.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "566084802a94a76221a2cdbd0b99759ae948320e1b3499d16e5b42a850c2e3d4",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/197.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/197.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "249949d1d9fc9594ee58e3e61ca11ae4d3c5ca489b0cfe196748b039aa51310a",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/198.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/198.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "fb8558c254ead78ccd22869bb35424d8281aec988931e4bbdfc5616aae8e57ec",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/199.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/199.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "fd18ec7b8f3425fef98aa468647f4d475f2181c0c68e3491ceae689d3a4887ba",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/200.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/200.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "fd165c132d1161c390c1ab78944e9ee2899a97917bfdd939b82635b1f3fca784",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/201.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/201.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "d9678557eaec7fcd29a094e91e96d98afe8a6ff893ccfbacb05954d4215d4804",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/203.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/203.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "555b2dcbb60f51294d7707d3d45e13b441275f03eb670f5181c47de982c68c7f",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/204.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/204.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "4360a76d85553f49e3959ea931b007e3bd15cdc2b9a068df32e34ab10d80cfed",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/205.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/205.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "00ba756adc071815a983c7ec264401eec4d1599f39c645b99b7c3c44ef35ebaa",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/206.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/206.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "c36c92093d8886e567da1cbec513138cb7246b89455433d89568e24b04340617",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/207.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/207.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "6d0e201f07c3f52228cfcccdabeb6c971b99e7abcba998954b0a38652b49c95b",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/208.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/208.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9c32e8ae668311c1e1f5fd64ee0bd6b4814d3ae82185a151deb19c6b015b3c02",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/209.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/209.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "7794c7478e8c520e6d68d2a82d8d444840c2290d437bffb931ba5149fbd1bdeb",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/211.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/211.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "418d9f78343148f686abc06b2747cca731aae2757aebc8a3175fb6a233bccb76",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/212.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/212.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "dd0ae4edc38a04b511dfc3d6fc25fbff859a8c97fc17b3472b31b68c6834966a",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/213.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/213.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "17ba2ce8bd4b496bb2f02b9eaa197fa8a6a14c7e65e317eb8fd19b7a178e359b",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/214.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/214.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9f0b4a7a713fa339c644f5e07d4012e3d2e5e94499fe2a2413c02c30fd5eafae",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/215.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/215.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "a7c56647185f15504d81f5a20b3b6a5364bf3c6e8dffa96b745c78b2316e8afe",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/216.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/216.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "260e9914c68344ecd8d52c7ef151abaab65997ec910dfc4abc6e82970a1a11fd",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/218.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/218.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "6298d87ef6bab87e25e8707f8f2d99bfb5f5465a7fde2e4b3fbedd8b6e4d2bf1",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/220.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/220.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "03dd7c7c6df0dfcd72bd558b9f96914d5aa944c53bfb50ba9782e3b28fcfddce",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/221.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/221.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "846b47d6763386d17466ee76a9bef1674224073b569a303664aa6418fcf96262",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/222.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/222.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "fcf9a745ba56a95ba70f301f3952a97b6ae252f5f75aa422817520bfc9f7860b",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/224.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/224.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "cbe35a74320df2431a6572a847a06cdae17e58aa84d85654b3868882bcab70d2",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/225.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/225.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "95231619b9b009e77eec75ade182067614f49bf4116383c1dd0333b02e2ead58",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/226.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/226.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "e9ac505869edccda4ac53a3848db8f69ec43cf660b59e126f9f2dac5f0a463e2",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/227.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/227.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "d6a41ab33c84486ad164ccd3f71f3bfad025979cfdcae65b04f4c51f314af100",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/228.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/228.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "35cd0f07f85116d30e9fcb31eaa0e116d35885775f8ccab8c7f7ddb1fe818e82",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "train/229.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/train/229.zip",
+   "source": "url",
+   "split": "train"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "f7c24123f0b234a3f13412ff52129a4319fbac0ac46b132b1c703f01d9230d95",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/8.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/8.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "3ce19a7c8a72a4336273970aa80afd1fcdf4292515dda37e4b077f2409fb0603",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/9.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/9.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "acdf78df32033cba46b65e884e4ccf8e19039ce58fd31694ee108d9c68be4b51",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/12.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/12.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "e4e4d29b620e51a03602e661eae6dba6daedcb349f5e28f5c10749f9d4a3cff5",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/20.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/20.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "80bd0348c003e12ced9d87736c1a4464d6a1446c2d70a04d7ae6a4d7f810a419",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/21.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/21.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "095b2bfc9f386a3d0153b9605b84d1b44103aa8484c3bbad943e79f4053ec549",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/29.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/29.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "994dc3230d51978450ddee537de27f53e0d0209569117d979bb348b3d61c96ac",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/34.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/34.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "eff9f2f0713549f1276bc39bee4d5afcda06270aadb3c868feb625737056db37",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/39.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/39.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "c323e1fa460e0285f5960efc4349c91ab04bc19f885a2287bd058c2389594b28",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/41.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/41.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "5d1ae846cf678b6bcebb7743f8523326b557a6cd14d3d02bf7886888f753d462",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/46.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/46.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "929f2c0c34fa6299bd132aa159361ffa0af1eb68558a14501a58d3fe1f73413f",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/51.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/51.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9cf1e94e419267ad856696fababc6126c75979a92c900c0ece8116285368899f",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/60.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/60.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "f95259f3a183c7a23701c11d6b693c5a7e49853655a25985cee9d2b9b4be205d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/63.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/63.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "561366e8f143effed4cd02c817054c53ea9e420bb8eaa6a9dadb005b9b609b87",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/64.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/64.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "cb468f1cea279da52ee65522d38268f0a9e96651867d2cf4730691a19a1bbbba",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/65.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/65.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "3b0b2bf296cfb963a032c912a26768fe97d0f4164870a82a97444680f5a7974e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/80.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/80.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "ce9c7e0f6460f14d898814e739573705ce1cb588023e78a7a6abd1a218ee2631",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/83.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/83.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "1c05e774cdecc46f9a2b1e6f37186227096f2524568f9ab991ee9b09a20a292a",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/90.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/90.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "df8156a49f25868a77af64f8c7edeefc5f5c5e37e0b928c1f4b762d3d9507313",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/93.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/93.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "0af090e881dda2d36765dece668eca2d001c477db35d03c482322c09f973e3fd",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/110.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/110.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2fc4ecdadc8a4c9a207042e066a839ce3468f2c7d76cba95a49a8c53c311a132",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/111.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/111.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "3cd288206da318d0e0ad94455195cef8f453a8b818ea1cee4fddcf5bc1f9d952",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/114.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/114.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "dc8e50dcb122b0b3c0910c239c8f1f165fc8ad33010a2f2ff4f3168cbf146a24",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/115.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/115.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "e50105de92b081186a82d651186443dd29e28659554ac94a5089a4f8a78f3b8d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/127.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/127.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "68d613247d235034d2217f43cd2eeff4e4a985c440525b124c1eac3d1df94519",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/128.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/128.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "52ebfafae7cd9dbb708447226dd2ddef1c62e3f936b72e765b14195295ccae35",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/129.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/129.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2e94136d9cbb7d2649eb79d6d896fd0a23a5a7d47e6e86ac0017becfea989af7",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/138.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/138.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "17210d8cfb01d4323bc35d79d7231ba5fff4aa4bc065d76aae751c5745ea6be7",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/139.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/139.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "e4df7cc608c2dc06202c915698338160abc3ddd61f8d1f99c5048eee874e70b3",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/142.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/142.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "9ce28630fc2390f701ef4ef385a312418ce517afdff86c86553e61c61e0de79e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/152.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/152.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "647e5fb816bd765710d3b4cebb30a4ea89344e44e060079ea958d4bfd3f41c8e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/153.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/153.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "7c5e18fd70dd3e717b4ab9de2469380fa64027f1f3afe7573d640ee7449f570d",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/154.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/154.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "da7e306130e70023e771b90f1089351affbd6e1f0d29885fd900a4b7a12601c0",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/162.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/162.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b376f1b8ac48e79cea82bfdc29e355d81b4d77edadbfea2cdc4caf673de4ce9e",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/163.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/163.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "52df84c45512c5ae87b2e1d8a8f39af6fb0d859a57d946e5c492f446fb3f1627",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/167.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/167.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "8a319881ae4fe7026ca353fe1a845f25329ce90d2a27bb7cdfae95fd5e51c3f6",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/178.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/178.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "21035aba74c3bf1054ba6d222e21035ca198ab28885518472d9c022099eab67b",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/179.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/179.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "f4c40a452208716357724a50aa8728c6cca5057946478566c31701d5ca319322",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/187.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/187.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "becd8eaad95874e3941f6ece7cacd7c9087fe78819abd43c762af5c963a6f3fe",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/194.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/194.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "2b792e451fc4daff254775bf3c32b3cf9d9c86e8202aae2038073847c6c891a1",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/195.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/195.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "859d039206847dbc66372d9538b5292c7dc31c92790fa42329c96bd064ee4f51",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/196.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/196.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "b9eafbd2b52b5f5f1ba7bf1b189652eb4558dde9553ab77dbf4e35347ede60cd",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/202.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/202.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "65f60a435e9058425bff66d409b00eff7d34933c53c412351c754c4049815441",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/210.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/210.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "bf07bfbebc3f2f60ce62339d906044db71ff456080cf6f6db60eb5079532c4e0",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/217.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/217.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "7ec9a4f0d5e40caa43270ac507cd110635ef7e0bd38c5cab461f98b1f6c50547",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/219.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/219.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "aaa6eda0edeedbc92ac02734b0dbf46a2cf28ad31771f7a55c947d764bc6c9e5",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/223.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/223.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "fred",
+   "digest": "6a2a02764f6a17c4df42e4891bb968b451ce65dab636e0342f6e3441795c01b9",
+   "digest_source": "Hugging Face LFS sha256 from the tree API of datasets/GabrieleMagrini/FRED, read 2026-10-29",
+   "file": "test/230.zip",
+   "location": "https://huggingface.co/datasets/GabrieleMagrini/FRED/resolve/main/test/230.zip",
+   "source": "url",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "dsec",
+   "digest": "63ed84769edb576cad8e99d9ba5234a597b00eaa8513ccc82f253c1de56780f0",
+   "digest_source": "pinned from the first download on 2026-10-29; the publisher gives no checksum",
+   "file": "thun_00_a_events_left.zip",
+   "location": "https://download.ifi.uzh.ch/rpg/DSEC/train/thun_00_a/thun_00_a_events_left.zip",
+   "source": "url",
+   "split": "thun_00_a"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "dsec",
+   "digest": "87e7f544c66a8df4566ca5421b84f7db4c9cb8ec3412baf570f6055e915df2af",
+   "digest_source": "sha256 pinned from the download of 2026-10-30 from download.ifi.uzh.ch; the publisher gives no checksum",
+   "file": "thun_00_a_disparity_event.zip",
+   "location": "https://download.ifi.uzh.ch/rpg/DSEC/train/thun_00_a/thun_00_a_disparity_event.zip",
+   "source": "url",
+   "split": "thun_00_a_disparity"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "dsec",
+   "digest": "eb81b0abae72688860e8db078abeed59d93def12876959d11ffeb2ede2b23354",
+   "digest_source": "sha256 pinned from the download of 2026-10-30 from download.ifi.uzh.ch; the publisher gives no checksum",
+   "file": "thun_00_a_disparity_timestamps.txt",
+   "location": "https://download.ifi.uzh.ch/rpg/DSEC/train/thun_00_a/thun_00_a_disparity_timestamps.txt",
+   "source": "url",
+   "split": "thun_00_a_disparity_timestamps"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "dsec",
+   "digest": "87a1d817e9c1a67c6795174a07dada0a2a4c629b6e60169304409dbbd17fa1d8",
+   "digest_source": "pinned from the first download on 2026-10-29; the publisher gives no checksum",
+   "file": "thun_01_a_events_left.zip",
+   "location": "https://download.ifi.uzh.ch/rpg/DSEC/test/thun_01_a/thun_01_a_events_left.zip",
+   "source": "url",
+   "split": "thun_01_a"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "m3ed",
+   "digest": "6341c2a99939b593e63f2c568e1f97fca8b938ba5bc85d67424aa100936b387b",
+   "digest_source": "pinned from the first download on 2026-10-29; the publisher gives no checksum",
+   "file": "car_urban_night_penno_small_loop_darker_data.h5",
+   "location": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_night_penno_small_loop_darker/car_urban_night_penno_small_loop_darker_data.h5",
+   "source": "url",
+   "split": "car_urban_night_penno_small_loop_darker"
+  },
+  {
+   "algorithm": "md5",
+   "dataset": "m3ed",
+   "digest": "7871343310bc60ae12a526a29a0ceed3",
+   "digest_source": "S3 ETag of the single-part object, equal to the md5 of the file downloaded on 2026-10-30; the publisher gives no checksum",
+   "file": "car_urban_night_penno_small_loop_darker_pose_gt.h5",
+   "location": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_night_penno_small_loop_darker/car_urban_night_penno_small_loop_darker_pose_gt.h5",
+   "source": "url",
+   "split": "car_urban_night_penno_small_loop_darker_pose_gt"
+  },
+  {
+   "algorithm": null,
+   "dataset": "gen1",
+   "digest": null,
+   "digest_source": "Prophesee publishes no checksum for Gen1",
+   "file": "train",
+   "location": "https://www.prophesee.ai/2020/01/24/prophesee-gen1-automotive-detection-dataset/",
+   "source": "manual",
+   "split": "train"
+  },
+  {
+   "algorithm": null,
+   "dataset": "gen1",
+   "digest": null,
+   "digest_source": "Prophesee publishes no checksum for Gen1",
+   "file": "val",
+   "location": "https://www.prophesee.ai/2020/01/24/prophesee-gen1-automotive-detection-dataset/",
+   "source": "manual",
+   "split": "val"
+  },
+  {
+   "algorithm": null,
+   "dataset": "gen1",
+   "digest": null,
+   "digest_source": "Prophesee publishes no checksum for Gen1",
+   "file": "test",
+   "location": "https://www.prophesee.ai/2020/01/24/prophesee-gen1-automotive-detection-dataset/",
+   "source": "manual",
+   "split": "test"
+  },
+  {
+   "algorithm": null,
+   "dataset": "1mpx",
+   "digest": null,
+   "digest_source": "Prophesee publishes no checksum for 1Mpx",
+   "file": "train",
+   "location": "https://www.prophesee.ai/2020/11/24/automotive-megapixel-event-based-dataset/",
+   "source": "manual",
+   "split": "train"
+  },
+  {
+   "algorithm": null,
+   "dataset": "1mpx",
+   "digest": null,
+   "digest_source": "Prophesee publishes no checksum for 1Mpx",
+   "file": "val",
+   "location": "https://www.prophesee.ai/2020/11/24/automotive-megapixel-event-based-dataset/",
+   "source": "manual",
+   "split": "val"
+  },
+  {
+   "algorithm": null,
+   "dataset": "1mpx",
+   "digest": null,
+   "digest_source": "Prophesee publishes no checksum for 1Mpx",
+   "file": "test",
+   "location": "https://www.prophesee.ai/2020/11/24/automotive-megapixel-event-based-dataset/",
+   "source": "manual",
+   "split": "test"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "1mpx",
+   "digest": "9f62e0ab2ae43871eda67b1be6a53da291dcf1354275bfbc36cf682eea343ec7",
+   "digest_source": "sha256 pinned from the download of 2026-10-30 from the Prophesee kDrive mini-dataset share linked on docs.prophesee.ai/stable/datasets.html; the size the share lists; the publisher gives no checksum",
+   "file": "moorea_2019-01-30_000_td_549500000_609500000_td.dat",
+   "location": "https://kdrive.infomaniak.com/2/app/975517/share/721f9913-a2de-44d4-8690-f7781ca84edb/files/12952/download",
+   "source": "url",
+   "split": "mini-val"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "1mpx",
+   "digest": "976b5db0f731dfb5690301482da85bb88fdd400a264a0cab8ad5883f02c0fd7e",
+   "digest_source": "sha256 pinned from the download of 2026-10-30 from the Prophesee kDrive mini-dataset share linked on docs.prophesee.ai/stable/datasets.html; the size the share lists; the publisher gives no checksum",
+   "file": "moorea_2019-01-30_000_td_549500000_609500000_bbox.npy",
+   "location": "https://kdrive.infomaniak.com/2/app/975517/share/721f9913-a2de-44d4-8690-f7781ca84edb/files/12944/download",
+   "source": "url",
+   "split": "mini-val"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "dsec-det",
+   "digest": "a5840ac612b169a4942fba1437c05ce4c48b9aedde06c7fb56744573ff49eb1f",
+   "digest_source": "pinned from the first download on 2026-11-03; the publisher gives no checksum",
+   "file": "dsec-det_left_object_detections.zip",
+   "location": "https://download.ifi.uzh.ch/rpg/DSEC/detection/dsec-det_left_object_detections.zip",
+   "source": "url",
+   "split": "labels"
+  },
+  {
+   "algorithm": "sha256",
+   "dataset": "dsec-det",
+   "digest": "2777e293d7377386e1149a2cb0beaa11e3b6907a70748e8d6ee7e04e813a4f42",
+   "digest_source": "pinned from the first download on 2026-11-03; the publisher gives no checksum",
+   "file": "zurich_city_00_a_events_left.zip",
+   "location": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_00_a/zurich_city_00_a_events_left.zip",
+   "source": "url",
+   "split": "zurich_city_00_a"
+  }
+ ],
+ "schema_version": 1
+}

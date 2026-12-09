@@ -1,0 +1,20 @@
+[package]
+name = "unievent-codec"
+description = "XDC1: lossless column coding of EVT 2.1 words, one self-contained body per packet"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "compression", "lossless", "evt"]
+categories = ["compression", "encoding"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+zstd = "0.13"
+# the advanced API: a decoder context whose every allocation goes through the caller's workspace meter
+zstd-sys = { version = "2.0.15", default-features = false, features = ["experimental"] }
+
+[package.metadata.release]
+publish = true

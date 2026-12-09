@@ -1,0 +1,5 @@
+#!/bin/bash
+[ "$1" = -n ] && shift
+if [ "$1" = systemctl ] && [ "$2" = set-property ]; then v="${5#IOWriteBandwidthMax=}"; [ -e "$FAKE/iostuck" ] || echo "$v" > "$FAKE/io"; fi
+[ "$1" = systemctl ] && [ "$2" = restart ] && touch "$FAKE/restarted"
+exit 0

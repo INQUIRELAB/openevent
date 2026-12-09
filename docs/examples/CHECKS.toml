@@ -1,0 +1,714 @@
+# Every Cargo bin must have exactly one classification. Only external recordings require --data-root.
+# Output is extracted from the current docs/src page; block indices count fenced text blocks from zero.
+# The checker has a small, documented list of field normalizations in xtask/src/examples.rs.
+
+[[example]]
+name = "read_raw"
+
+[[example.case]]
+id = "read_raw"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "guides/read-raw.md"
+blocks = [1]
+
+[[example.case]]
+id = "read_raw_external"
+args = ["{data-root}/data/hand_spinner.raw"]
+page = "guides/read-raw.md"
+blocks = [0]
+external = true
+
+[[example]]
+name = "read_dat"
+
+[[example.case]]
+id = "read_dat"
+args = ["{data-root}/data_extra/spinner.dat"]
+page = "guides/read-dat.md"
+blocks = [0]
+external = true
+
+[[example]]
+name = "read_aedat4"
+
+[[example.case]]
+id = "read_aedat4"
+args = ["crates/unievent-aedat/fixtures/sample_small.aedat4"]
+page = "guides/read-aedat4.md"
+blocks = [3]
+
+[[example.case]]
+id = "read_aedat4_external"
+args = ["{data-root}/data_extra/aedat4/sample_data.aedat4"]
+page = "guides/read-aedat4.md"
+blocks = [2]
+external = true
+
+[[example]]
+name = "read_hdf5"
+
+[[example.case]]
+id = "read_hdf5"
+args = ["crates/unievent-hdf5/fixtures/tiny_1.hdf5"]
+page = "guides/read-hdf5.md"
+blocks = [1]
+
+[[example.case]]
+id = "read_hdf5_external"
+args = ["{data-root}/data_extra/hdf5/hand_spinner.hdf5"]
+page = "guides/read-hdf5.md"
+blocks = [0]
+external = true
+
+[[example]]
+name = "read_archive"
+
+[[example.case]]
+id = "read_archive"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw", "{out}/archive.mcap"]
+page = "guides/read-archive.md"
+blocks = [0]
+
+[[example]]
+name = "filter_events"
+
+[[example.case]]
+id = "filter_events"
+args = []
+page = "guides/filters.md"
+blocks = [1]
+
+[[example]]
+name = "build_repr"
+
+[[example.case]]
+id = "build_repr"
+args = []
+page = "guides/representations.md"
+blocks = [1]
+
+[[example]]
+name = "count_events"
+
+[[example.case]]
+id = "count_events"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "concepts/events.md"
+blocks = [2]
+
+[[example.case]]
+id = "count_events_external"
+args = ["{data-root}/data/hand_spinner.raw"]
+page = "concepts/events.md"
+blocks = [1]
+external = true
+
+[[example]]
+name = "loss_ledger"
+
+[[example.case]]
+id = "loss_ledger"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "concepts/loss-ledger.md"
+blocks = [0]
+
+[[example]]
+name = "first_file_1"
+
+[[example.case]]
+id = "first_file_1"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "getting-started/first-file.md"
+blocks = [0]
+
+[[example.case]]
+id = "first_file_1_external"
+args = ["{data-root}/data/hand_spinner.raw"]
+page = "getting-started/first-file.md"
+blocks = [1]
+external = true
+
+[[example]]
+name = "first_live_1"
+
+[[example.case]]
+id = "first_live_1"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "getting-started/first-live.md"
+blocks = [0]
+
+[[example]]
+name = "install_pi5_1"
+hardware = "opens camera, heap or I2C device nodes; hardware check"
+
+[[example]]
+name = "completion_1"
+
+[[example.case]]
+id = "completion_1"
+args = []
+page = "concepts/completion.md"
+blocks = [0]
+
+[[example]]
+name = "completion_2"
+
+[[example.case]]
+id = "completion_2"
+args = []
+page = "concepts/completion.md"
+blocks = [1]
+
+[[example]]
+name = "completion_3"
+
+[[example.case]]
+id = "completion_3"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "concepts/completion.md"
+blocks = [3]
+
+[[example.case]]
+id = "completion_3_external"
+args = ["{data-root}/data/hand_spinner.raw"]
+page = "concepts/completion.md"
+blocks = [2]
+external = true
+
+[[example]]
+name = "live_buffers_1"
+
+[[example.case]]
+id = "live_buffers_1"
+args = []
+page = "concepts/live-buffers.md"
+blocks = [0]
+
+[[example]]
+name = "clocks_epochs_1"
+
+[[example.case]]
+id = "clocks_epochs_1"
+args = []
+page = "concepts/clocks-epochs.md"
+blocks = [0]
+
+[[example]]
+name = "clocks_epochs_2"
+
+[[example.case]]
+id = "clocks_epochs_2"
+args = []
+page = "concepts/clocks-epochs.md"
+blocks = [2]
+
+[[example]]
+name = "clocks_epochs_3"
+
+[[example.case]]
+id = "clocks_epochs_3"
+args = []
+page = "concepts/clocks-epochs.md"
+blocks = [1]
+
+[[example]]
+name = "loss_ledger_1"
+
+[[example.case]]
+id = "loss_ledger_1"
+args = []
+page = "concepts/loss-ledger.md"
+blocks = [1]
+
+[[example]]
+name = "live_camera_1"
+
+[[example.case]]
+id = "live_camera_1"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "guides/live-camera.md"
+blocks = [0]
+
+[[example]]
+name = "record_1"
+
+[[example.case]]
+id = "record_1"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw", "{out}/record"]
+page = "guides/record.md"
+blocks = [0]
+
+[[example]]
+name = "replay_1"
+
+[[example.case]]
+id = "replay_1"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "guides/replay.md"
+blocks = [0]
+
+[[example]]
+name = "replay_2"
+
+[[example.case]]
+id = "replay_2"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "guides/replay.md"
+blocks = [1]
+
+[[example]]
+name = "replay_3"
+
+[[example.case]]
+id = "replay_3"
+args = ["crates/unievent-conformance/fixtures/archive_v1.mcap"]
+page = "guides/replay.md"
+blocks = [2]
+
+[[example]]
+name = "unattended_1"
+
+[[example.case]]
+id = "unattended_1"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "guides/unattended.md"
+blocks = [0]
+
+[[example]]
+name = "support_1"
+
+[[example.case]]
+id = "support_1"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "platforms/support.md"
+blocks = [0]
+
+[[example]]
+name = "linux_live_1"
+hardware = "opens camera, heap or I2C device nodes; hardware check"
+
+[[example]]
+name = "linux_live_2"
+
+[[example.case]]
+id = "linux_live_2"
+args = []
+page = "platforms/linux-live.md"
+blocks = [1]
+
+[[example]]
+name = "embedded_fpga_1"
+
+[[example.case]]
+id = "embedded_fpga_1"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "platforms/embedded-fpga.md"
+blocks = [0]
+
+[[example]]
+name = "errors_runtime_1"
+
+[[example.case]]
+id = "errors_runtime_1"
+args = []
+page = "reference/errors-runtime.md"
+blocks = [0]
+
+[[example]]
+name = "errors_runtime_2"
+
+[[example.case]]
+id = "errors_runtime_2"
+args = []
+page = "reference/errors-runtime.md"
+blocks = [1]
+
+[[example]]
+name = "errors_runtime_3"
+
+[[example.case]]
+id = "errors_runtime_3"
+args = []
+page = "reference/errors-runtime.md"
+blocks = [2]
+
+[[example]]
+name = "cause_codes_1"
+
+[[example.case]]
+id = "cause_codes_1"
+args = []
+page = "reference/cause-codes.md"
+blocks = [0]
+
+[[example]]
+name = "configuration_1"
+
+[[example.case]]
+id = "configuration_1"
+args = []
+page = "reference/configuration.md"
+blocks = [0]
+
+[[example]]
+name = "configuration_2"
+
+[[example.case]]
+id = "configuration_2"
+args = []
+page = "reference/configuration.md"
+blocks = [1]
+
+[[example]]
+name = "rust_api_1"
+
+[[example.case]]
+id = "rust_api_1"
+args = []
+page = "reference/rust-api.md"
+blocks = [0]
+
+[[example]]
+name = "rust_api_2"
+
+[[example.case]]
+id = "rust_api_2"
+args = []
+page = "reference/rust-api.md"
+blocks = [1]
+
+[[example]]
+name = "rust_api_3"
+
+[[example.case]]
+id = "rust_api_3"
+args = []
+page = "reference/rust-api.md"
+blocks = [2]
+
+[[example]]
+name = "rust_api_4"
+
+[[example.case]]
+id = "rust_api_4"
+args = []
+page = "reference/rust-api.md"
+blocks = [3]
+
+[[example]]
+name = "rust_api_5"
+
+[[example.case]]
+id = "rust_api_5"
+args = []
+page = "reference/rust-api.md"
+blocks = [4]
+
+[[example]]
+name = "rust_api_6"
+
+[[example.case]]
+id = "rust_api_6"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "reference/rust-api.md"
+blocks = [5]
+
+[[example]]
+name = "rust_api_7"
+
+[[example.case]]
+id = "rust_api_7"
+args = []
+page = "reference/rust-api.md"
+blocks = [6]
+
+[[example]]
+name = "rust_api_8"
+
+[[example.case]]
+id = "rust_api_8"
+args = []
+page = "reference/rust-api.md"
+blocks = [7]
+
+[[example]]
+name = "rust_api_9"
+
+[[example.case]]
+id = "rust_api_9"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "reference/rust-api.md"
+blocks = [8]
+
+[[example]]
+name = "rust_api_10"
+
+[[example.case]]
+id = "rust_api_10"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "reference/rust-api.md"
+blocks = [9]
+
+[[example]]
+name = "rust_api_11"
+
+[[example.case]]
+id = "rust_api_11"
+args = ["crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw"]
+page = "reference/rust-api.md"
+blocks = [10]
+
+[[example]]
+name = "rust_api_12"
+
+[[example.case]]
+id = "rust_api_12"
+args = ["{out}/session.mcap"]
+page = "reference/rust-api.md"
+blocks = [11]
+
+[[example]]
+name = "contract_wire_1"
+
+[[example.case]]
+id = "contract_wire_1"
+args = ["crates/unievent-contract/fixtures/extension.bin"]
+page = "reference/formats/contract-wire.md"
+blocks = [1]
+
+[[example.case]]
+id = "contract_wire_1_raw"
+args = ["crates/unievent-contract/fixtures/raw.bin"]
+page = "reference/formats/contract-wire.md"
+blocks = [2]
+excerpt = true
+
+[[example]]
+name = "contract_wire_2"
+
+[[example.case]]
+id = "contract_wire_2"
+args = []
+page = "reference/formats/contract-wire.md"
+blocks = [3]
+
+[[example]]
+name = "data_flow_1"
+
+[[example.case]]
+id = "data_flow_1"
+args = []
+page = "architecture/data-flow.md"
+blocks = [0]
+
+[[example]]
+name = "backend_1"
+
+[[example.case]]
+id = "backend_1"
+args = []
+page = "contributing/backend.md"
+blocks = [0]
+
+[[example]]
+name = "read_archive_2"
+
+[[example.case]]
+id = "read_archive_2"
+args = ["{out}/recovery.mcap"]
+page = "guides/read-archive.md"
+blocks = [1]
+
+[[example]]
+name = "errors_storage_1"
+
+[[example.case]]
+id = "errors_storage_1"
+args = []
+page = "reference/errors-storage.md"
+blocks = [0]
+
+[[example]]
+name = "events_aos_1"
+
+[[example.case]]
+id = "events_aos_1"
+args = []
+page = "concepts/events.md"
+blocks = [0]
+
+[[example]]
+name = "filter_transitions_1"
+
+[[example.case]]
+id = "filter_transitions_1"
+args = []
+page = "guides/filters.md"
+blocks = [0]
+
+[[example]]
+name = "repr_sparse_1"
+
+[[example.case]]
+id = "repr_sparse_1"
+args = []
+page = "guides/representations.md"
+blocks = [0]
+
+[[example]]
+name = "read_dat_2"
+
+[[example.case]]
+id = "read_dat_2"
+args = []
+page = "guides/read-dat.md"
+blocks = [2, 3, 4]
+
+[[example]]
+name = "read_aedat4_2"
+
+[[example.case]]
+id = "read_aedat4_2"
+args = []
+page = "guides/read-aedat4.md"
+blocks = [4, 5, 6, 7]
+
+[[example]]
+name = "read_hdf5_2"
+
+[[example.case]]
+id = "read_hdf5_2"
+args = []
+page = "guides/read-hdf5.md"
+blocks = [2, 3, 4]
+
+[[example]]
+name = "bench_compare_1"
+
+[[example.case]]
+id = "bench_compare_1"
+args = []
+page = "benchmarks/compare.md"
+blocks = [0]
+
+[[example]]
+name = "errors_readers_1"
+
+[[example.case]]
+id = "errors_readers_1"
+args = []
+page = "reference/errors-readers.md"
+blocks = [0]
+
+
+[[example]]
+name = "read_dataset_aedat2"
+[[example.case]]
+id = "dataset_aedat2"
+args = []
+page = "guides/dataset-files.md"
+blocks = [0]
+
+[[example]]
+name = "read_dataset_aedat3"
+[[example.case]]
+id = "dataset_aedat3"
+args = []
+page = "guides/dataset-files.md"
+blocks = [1]
+
+[[example]]
+name = "read_dataset_atis"
+[[example.case]]
+id = "dataset_atis"
+args = []
+page = "guides/dataset-files.md"
+blocks = [2]
+
+[[example]]
+name = "read_dataset_dsec"
+[[example.case]]
+id = "dataset_dsec"
+args = []
+page = "guides/dataset-files.md"
+blocks = [3]
+
+[[example]]
+name = "read_dataset_mvsec"
+[[example.case]]
+id = "dataset_mvsec"
+args = []
+page = "guides/dataset-files.md"
+blocks = [4]
+
+[[example]]
+name = "read_dataset_m3ed"
+[[example.case]]
+id = "dataset_m3ed"
+args = []
+page = "guides/dataset-files.md"
+blocks = [5]
+
+[[example]]
+name = "read_dataset_rvt"
+[[example.case]]
+id = "dataset_rvt"
+args = []
+page = "guides/dataset-files.md"
+blocks = [6]
+
+[[example]]
+name = "read_dataset_npy"
+[[example.case]]
+id = "dataset_npy"
+args = []
+page = "guides/dataset-files.md"
+blocks = [7]
+
+[[example]]
+name = "read_dataset_npz"
+[[example.case]]
+id = "dataset_npz"
+args = []
+page = "guides/dataset-files.md"
+blocks = [8]
+
+[[example]]
+name = "read_dataset_rosbag"
+[[example.case]]
+id = "dataset_rosbag"
+args = []
+page = "guides/dataset-files.md"
+blocks = [9]
+
+[[example]]
+name = "read_dataset_mcap"
+[[example.case]]
+id = "dataset_mcap"
+args = []
+page = "guides/dataset-files.md"
+blocks = [10]
+
+[[example]]
+name = "read_dataset_db3"
+[[example.case]]
+id = "dataset_db3"
+args = []
+page = "guides/dataset-files.md"
+blocks = [11]
+
+[[example]]
+name = "simulate_1"
+
+[[example.case]]
+id = "simulate_1"
+args = ["crates/unievent-backend-video/fixtures/big_buck_bunny_1s_320x180.mp4"]
+page = "simulate.md"
+blocks = [0]
+
+[[example.case]]
+id = "simulate_1_external"
+args = ["{data-root}/data_extra/video/Big_Buck_Bunny_360_10s_1MB.mp4"]
+page = "simulate.md"
+blocks = [1]
+external = true

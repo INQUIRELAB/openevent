@@ -1,0 +1,28 @@
+[package]
+name = "unievent-backend-net"
+description = "Network event sources (UDP and TCP, our sequenced framing and AEStream) as contract backends, and their sender"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "network", "udp", "tcp"]
+categories = ["computer-vision", "network-programming"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-stream = { workspace = true }
+unievent-contract = { path = "../unievent-contract" }
+unievent-backend = { path = "../unievent-backend" }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+unievent-datasets = { path = "../unievent-datasets" }
+
+[package.metadata.release]
+publish = true

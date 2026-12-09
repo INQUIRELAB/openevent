@@ -1,0 +1,64 @@
+{
+ "name": "ddd20",
+ "version": "v1",
+ "task": "steering regression",
+ "loader": "steering",
+ "status": "ok",
+ "blocker": null,
+ "registry": "ddd20",
+ "splits": {
+  "rec1500314184": {
+   "registry": [
+    "rec1500314184"
+   ],
+   "member": "rec1500314184.hdf5",
+   "count": 1
+  }
+ },
+ "decode": {},
+ "clock": {
+  "time_unit": "us",
+  "stored": "event t is the camera clock (cAER packet timestamps plus overflow); dvs/timestamp and steering_wheel_angle/timestamp are the host clock",
+  "join": "a sample takes every polarity packet whose host timestamp lies in the 50 ms before the steering time, the host-order join ddd20-utils export.py uses; event t stays the camera clock",
+  "evidence": {
+   "source": "https://github.com/SensorsINI/ddd20-utils/blob/master/export.py"
+  }
+ },
+ "geometry": {
+  "value": [
+   346,
+   260
+  ],
+  "evidence": {
+   "source": "https://github.com/SensorsINI/ddd20-utils/blob/master/interfaces/caer.py",
+   "quote": "DVS_SHAPE = (260, 346)"
+  }
+ },
+ "polarity": {
+  "stored": "bit 1 of the cAER polarity event word",
+  "evidence": {
+   "source": "https://github.com/SensorsINI/ddd20-utils/blob/master/interfaces/caer.py",
+   "quote": "pol = data >> 1 & 0b1"
+  }
+ },
+ "labels": {
+  "classes": [],
+  "stream": "steering_wheel_angle",
+  "source": "steering_wheel_angle/timestamp and column 1 of steering_wheel_angle/data in the recording HDF5"
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://sites.google.com/view/davis-driving-dataset-2020/home",
+  "citation": "Hu et al., DDD20, ITSC 2020 (unverified)"
+ },
+ "unverified": [
+  "the 50 ms window is the SDK's choice, not a publisher protocol",
+  "rec1500314184 is one recording of the publisher Drive copy, not the full corpus"
+ ],
+ "window": {
+  "value": 50000
+ }
+}

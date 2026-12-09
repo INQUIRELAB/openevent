@@ -1,0 +1,46 @@
+[package]
+name = "unievent-conformance"
+description = "Conformance tests (genx_rs reference, round trips, split invariance, loss conservation) and benchmarks"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-stream = { workspace = true }
+unievent-evidence = { path = "../unievent-evidence" }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-raw = { workspace = true }
+unievent-repr = { workspace = true }
+unievent-aedat = { workspace = true }
+unievent-hdf5 = { workspace = true }
+unievent-filter-k = { path = "../unievent-filter-k" }
+unievent-contract = { path = "../unievent-contract" }
+unievent-record = { path = "../unievent-record", features = ["seam"] }
+unievent-codec = { path = "../unievent-codec" }
+
+[dev-dependencies]
+unievent-clock = { path = "../unievent-clock" }
+criterion = "0.5"
+unievent-capture = { path = "../unievent-capture" }
+unievent-profile = { path = "../unievent-profile" }
+unievent-backend = { path = "../unievent-backend", features = ["seam"] }
+unievent-backend-synthetic = { path = "../unievent-backend-synthetic" }
+unievent-backend-replay = { path = "../unievent-backend-replay" }
+unievent-backend-genx320 = { path = "../unievent-backend-genx320", features = ["seam"] }
+unievent-session = { path = "../unievent-session", features = ["seam"] }
+zstd = "0.13"
+twox-hash = { version = "2", default-features = false, features = ["xxhash32"] }
+
+[target.'cfg(target_os = "linux")'.dev-dependencies]
+libc = "0.2"
+
+[[bench]]
+name = "decode"
+harness = false
+
+[[bench]]
+name = "repr"
+harness = false

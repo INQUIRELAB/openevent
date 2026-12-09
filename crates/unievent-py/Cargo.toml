@@ -1,0 +1,63 @@
+[package]
+name = "unievent-py"
+description = "event-vision-sdk Python package: every reader, streaming iteration with numpy zero copy, the loss ledger, representations, filters, RAW and archive writers and live capture (PyO3, abi3 wheel built with maturin)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+include = ["/src/**", "/python/**", "/pyproject.toml", "/README.md", "/LICENSE-*"]
+
+[lib]
+name = "_native"
+crate-type = ["cdylib"]
+
+[features]
+# Private scheduling/probe controls for the acceptance suite; absent from production wheels.
+test-seams = ["unievent-record/seam", "unievent-session/seam", "unievent-backend-genx320/seam", "dep:windows-sys"]
+
+[dependencies]
+# abi3: one wheel per platform for CPython 3.9 and newer. maturin sets PYO3_BUILD_EXTENSION_MODULE.
+pyo3 = { version = "0.30", features = ["abi3-py39"] }
+numpy = "0.30"
+serde_json = "1"
+serde = "1"
+unievent-core = { workspace = true }
+unievent-stream = { workspace = true }
+unievent-evidence = { path = "../unievent-evidence" }
+unievent-evt = { workspace = true, features = ["alloc", "std"] }
+unievent-raw = { workspace = true }
+unievent-aedat = { workspace = true }
+unievent-hdf5 = { workspace = true }
+unievent-datasets = { path = "../unievent-datasets" }
+unievent-parallel = { path = "../unievent-parallel" }
+unievent-open = { path = "../unievent-open" }
+unievent-show = { path = "../unievent-show" }
+unievent-repr = { workspace = true }
+unievent-filter-k = { path = "../unievent-filter-k" }
+unievent-codec = { path = "../unievent-codec" }
+unievent-record = { path = "../unievent-record" }
+unievent-contract = { path = "../unievent-contract" }
+unievent-capture = { path = "../unievent-capture" }
+unievent-backend = { path = "../unievent-backend" }
+unievent-backend-genx320 = { path = "../unievent-backend-genx320" }
+unievent-backend-video = { path = "../unievent-backend-video" }
+unievent-backend-imx636 = { path = "../unievent-backend-imx636" }
+unievent-usb-host = { path = "../unievent-usb-host" }
+unievent-session = { path = "../unievent-session" }
+unievent-profile = { path = "../unievent-profile" }
+unievent-cli = { path = "../unievent-cli" }
+unievent-gpu = { path = "../unievent-gpu" }
+unievent-corners = { path = "../unievent-corners" }
+unievent-rvt-cpu = { path = "../unievent-rvt-cpu" }
+unievent-sim-gpu = { path = "../unievent-sim-gpu" }
+unievent-store = { path = "../unievent-store" }
+zstd = "0.13"
+lz4_flex = { version = "0.11", default-features = false, features = ["std", "frame"] }
+crc32fast = "1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_LibraryLoader"], optional = true }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

@@ -1,0 +1,15 @@
+[package]
+name = "unievent-rvt-cpu"
+description = "Raw Prophesee EVT 3.0 and DAT words to the RVT stacked histogram on the CPU, one pass, no event list, bit-identical to unievent-gpu"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"

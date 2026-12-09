@@ -1,0 +1,28 @@
+[package]
+name = "unievent-raw"
+description = "Prophesee RAW files: header parsing, a streaming reader with a loss ledger, and a writer"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "prophesee", "raw", "decoder"]
+categories = ["computer-vision", "parser-implementations"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+tempfile = "3"
+sha2 = "0.10"
+unievent-parallel = { path = "../unievent-parallel" }
+unievent-core = { workspace = true }
+unievent-stream = { workspace = true, features = ["std"] }
+unievent-evidence = { path = "../unievent-evidence", features = ["std"] }
+unievent-evt = { workspace = true, features = ["std"] }
+unievent-contract = { path = "../unievent-contract" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+
+[package.metadata.release]
+publish = true

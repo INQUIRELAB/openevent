@@ -1,0 +1,179 @@
+{
+ "name": "dvs-lip",
+ "version": "v1",
+ "task": "classification",
+ "loader": "classification",
+ "status": "ok",
+ "blocker": null,
+ "registry": "dvs-lip",
+ "splits": {
+  "train": {
+   "registry": [
+    "all"
+   ],
+   "member": "DVS-Lip/train/(?P<label>[a-z]+)/\\d+\\.npy",
+   "count": 14896
+  },
+  "test": {
+   "registry": [
+    "all"
+   ],
+   "member": "DVS-Lip/test/(?P<label>[a-z]+)/\\d+\\.npy",
+   "count": 4975
+  }
+ },
+ "decode": {
+  "geometry": [
+   128,
+   128
+  ]
+ },
+ "clock": {
+  "time_unit": "us",
+  "evidence": null
+ },
+ "geometry": {
+  "value": [
+   128,
+   128
+  ],
+  "note": "DAVIS346 recordings stored cropped to 128x128",
+  "evidence": {
+   "source": "Tonic 1.7 (secondary loader) tonic/datasets/dvs_lips.py",
+   "quote": "sensor_size = (128, 128, 2)"
+  }
+ },
+ "polarity": {
+  "stored": "0/1",
+  "evidence": {
+   "source": "official dataset.py",
+   "quote": "pols[pols == 0] = -1"
+  }
+ },
+ "labels": {
+  "source": "archive member folder (word)",
+  "member": "DVS-Lip/(?:train|test)/(?P<label>[a-z]+)/\\d+\\.npy",
+  "classes": [
+   "accused",
+   "action",
+   "allow",
+   "allowed",
+   "america",
+   "american",
+   "another",
+   "around",
+   "attacks",
+   "banks",
+   "become",
+   "being",
+   "benefit",
+   "benefits",
+   "between",
+   "billion",
+   "called",
+   "capital",
+   "challenge",
+   "change",
+   "chief",
+   "couple",
+   "court",
+   "death",
+   "described",
+   "difference",
+   "different",
+   "during",
+   "economic",
+   "education",
+   "election",
+   "england",
+   "evening",
+   "everything",
+   "exactly",
+   "general",
+   "germany",
+   "giving",
+   "ground",
+   "happen",
+   "happened",
+   "having",
+   "heavy",
+   "house",
+   "hundreds",
+   "immigration",
+   "judge",
+   "labour",
+   "leaders",
+   "legal",
+   "little",
+   "london",
+   "majority",
+   "meeting",
+   "military",
+   "million",
+   "minutes",
+   "missing",
+   "needs",
+   "number",
+   "numbers",
+   "paying",
+   "perhaps",
+   "point",
+   "potential",
+   "press",
+   "price",
+   "question",
+   "really",
+   "right",
+   "russia",
+   "russian",
+   "saying",
+   "security",
+   "several",
+   "should",
+   "significant",
+   "spend",
+   "spent",
+   "started",
+   "still",
+   "support",
+   "syria",
+   "syrian",
+   "taken",
+   "taking",
+   "terms",
+   "these",
+   "thing",
+   "think",
+   "times",
+   "tomorrow",
+   "under",
+   "warning",
+   "water",
+   "welcome",
+   "words",
+   "worst",
+   "years",
+   "young"
+  ],
+  "class_order": "sorted word folders, as the official loader indexes them",
+  "evidence": {
+   "source": "https://github.com/tgc1997/event-based-lip-reading/blob/main/utils/dataset.py",
+   "quote": "the vocabulary of the DVS-Lip dataset contains a total of 100 words"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://sites.google.com/view/event-based-lipreading",
+  "citation": "Tan, Wang, Han, Cao, Wu, Zha. Multi-Grained Spatio-Temporal Features Perceived Network for Event-Based Lip-Reading. CVPR 2022, pp. 20094-20103.",
+  "split_evidence": {
+   "source": "https://openaccess.thecvf.com/content/CVPR2022/papers/Tan_Multi-Grained_Spatio-Temporal_Features_Perceived_Network_for_Event-Based_Lip-Reading_CVPR_2022_paper.pdf"
+  }
+ },
+ "unverified": [
+  "time unit of the npy t field (microseconds assumed)",
+  "stored 128x128 frame (Tonic only)"
+ ]
+}

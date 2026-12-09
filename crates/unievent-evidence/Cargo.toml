@@ -1,0 +1,24 @@
+[package]
+name = "unievent-evidence"
+description = "Loss accounting for event streams: the loss taxonomy, decoder counters and a ledger of incidents and witnesses (no_std)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "neuromorphic", "data-loss", "no-std"]
+categories = ["computer-vision", "no-std"]
+include = ["/src/**", "/LICENSE-*"]
+
+[features]
+default = ["alloc"]
+alloc = []
+# Standard-library integrations; core::error::Error is available without this feature.
+std = ["alloc"]
+
+[dependencies]
+unievent-core = { path = "../unievent-core", default-features = false }
+
+[package.metadata.release]
+publish = true

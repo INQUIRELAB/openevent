@@ -1,0 +1,19 @@
+[package]
+name = "unievent-ros2"
+description = "ROS 2 event_camera_msgs/EventPacket over native DDS, raw EVT 3.0 packets filled into a GPU tensor"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+
+[dependencies]
+libloading = "0.8"
+ros2-client = "0.12.1"
+serde = { version = "1", features = ["derive"] }
+serde_bytes = "0.11"
+
+[dev-dependencies]
+cdr-encoding = "0.11"
+byteorder = "1"

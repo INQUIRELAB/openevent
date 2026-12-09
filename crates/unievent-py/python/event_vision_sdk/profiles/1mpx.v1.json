@@ -1,0 +1,74 @@
+{
+ "name": "1mpx",
+ "version": "v1",
+ "task": "detection",
+ "loader": "detection",
+ "status": "ok",
+ "blocker": null,
+ "registry": "1mpx",
+ "splits": {
+  "mini-val": {
+   "registry": [
+    "mini-val"
+   ],
+   "count": 1
+  }
+ },
+ "decode": {},
+ "clock": {
+  "time_unit": "us",
+  "evidence": {
+   "source": "Prophesee 1Mpx page; the label ts values lie inside the 59999999 us the DAT recording spans"
+  }
+ },
+ "geometry": {
+  "value": [
+   1280,
+   720
+  ],
+  "evidence": {
+   "source": "https://arxiv.org/abs/2009.13436",
+   "quote": "1280x720 event camera"
+  }
+ },
+ "polarity": {
+  "stored": "0/1 in the DAT file",
+  "evidence": null
+ },
+ "labels": {
+  "classes": [
+   "pedestrian",
+   "two wheeler",
+   "car",
+   "truck",
+   "bus",
+   "traffic sign",
+   "traffic light"
+  ],
+  "evidence": {
+   "source": "https://www.prophesee.ai/2020/11/24/automotive-megapixel-event-based-dataset/",
+   "quote": "class_id 0 for pedestrians, 1 for two wheelers, 2 for cars"
+  },
+  "source": "<recording>_bbox.npy beside <recording>_td.dat"
+ },
+ "representation": "events",
+ "source": {
+  "page": "https://www.prophesee.ai/2020/11/24/automotive-megapixel-event-based-dataset/",
+  "citation": "Perot, de Tournemire, Nitti, Masci, Sironi. Learning to Detect Objects with a 1 Megapixel Event Camera. NeurIPS 2020 (arXiv:2009.13436)."
+ },
+ "unverified": [
+  "class set: page lists 7 ids, the paper evaluates 3",
+  "mini-val is the one validation recording of the publisher mini-dataset share, not the full validation split"
+ ],
+ "detection": {
+  "window_us": 50000,
+  "bins": 10,
+  "preset": "rvt",
+  "downsample": 1,
+  "every": 1,
+  "filter": "rvt",
+  "layout": "prophesee",
+  "events_member": "(?P<rec>.+)_td\\.dat",
+  "labels_member": "(?P<rec>.+)_bbox\\.npy"
+ }
+}

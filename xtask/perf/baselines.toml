@@ -1,0 +1,30 @@
+commit = "v1.0.0"
+tree = "baseline"
+cpu = "AMD EPYC 9335 32-Core Emb Processor"
+python = "3.10.12"
+numpy = "2.2.6"
+cells = [
+    { file = "hand_wave2", path = "multi_whole", ratio = 2.4253 },
+    { file = "hand_wave2", path = "native_chunks", ratio = 0.6050 },
+    { file = "hand_wave2", path = "native_whole", ratio = 1.3274 },
+    { file = "hand_wave2", path = "payload_chunks", ratio = 0.8662 },
+    { file = "hand_wave2", path = "python_chunks", ratio = 1.4677 },
+    { file = "hand_wave2", path = "python_whole", ratio = 1.6946 },
+    { file = "jets", path = "multi_whole", ratio = 0.4290 },
+    { file = "jets", path = "native_chunks", ratio = 2.0375 },
+    { file = "jets", path = "native_whole", ratio = 1.1084 },
+    { file = "jets", path = "payload_chunks", ratio = 1.5409 },
+    { file = "jets", path = "python_chunks", ratio = 2.5551 },
+    { file = "jets", path = "python_whole", ratio = 0.3572 },
+    { file = "sparklers", path = "multi_whole", ratio = 0.1920 },
+    { file = "sparklers", path = "native_chunks", ratio = 1.3238 },
+    { file = "sparklers", path = "native_whole", ratio = 1.5103 },
+    { file = "sparklers", path = "payload_chunks", ratio = 1.2764 },
+    { file = "sparklers", path = "python_chunks", ratio = 2.4240 },
+    { file = "sparklers", path = "python_whole", ratio = 1.9086 },
+    { file = "sparklers_dat", path = "multi_whole", ratio = 1.2935 },
+    { file = "sparklers_dat", path = "native_chunks", ratio = 2.1860 },
+    { file = "sparklers_dat", path = "native_whole", ratio = 1.4859 },
+    { file = "sparklers_dat", path = "python_chunks", ratio = 2.6171 },
+    { file = "sparklers_dat", path = "python_whole", ratio = 2.3652 },
+]

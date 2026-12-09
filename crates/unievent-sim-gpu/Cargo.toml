@@ -1,0 +1,15 @@
+[package]
+name = "unievent-sim-gpu"
+description = "Video to events on the GPU: the ESIM and v2e pixel model of the video backend, writing events or filling a binned tensor with no event list"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+libloading = "0.8"
+unievent-core = { workspace = true }
+unievent-backend-video = { path = "../unievent-backend-video" }

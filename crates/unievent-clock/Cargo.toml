@@ -1,0 +1,17 @@
+[package]
+name = "unievent-clock"
+description = "Sensor clock epochs with tick units and never-reused ids, and host-time mappings with provenance (no_std)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "neuromorphic", "timestamp", "no-std"]
+categories = ["computer-vision", "no-std", "date-and-time"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+
+[package.metadata.release]
+publish = true

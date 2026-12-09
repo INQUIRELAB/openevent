@@ -1,0 +1,29 @@
+panel,label,value,source,field
+a,L05 final_unstable_of_720,86,gen1_training_window_sweep_470 (Table S4),spectral.L05.n_unstable_fp64
+b,L05 no_reset_AP_470,6.887,gen1_training_window_sweep_470 (Table S4),ap.hl_L05_ncr.aligned_50ms.AP_470
+a,L11 final_unstable_of_720,82,gen1_training_window_sweep_470 (Table S4),spectral.L11.n_unstable_fp64
+b,L11 no_reset_AP_470,14.086,gen1_training_window_sweep_470 (Table S4),ap.hl_L11_ncr.aligned_50ms.AP_470
+a,L21 final_unstable_of_720,66,gen1_training_window_sweep_470 (Table S4),spectral.L21.n_unstable_fp64
+b,L21 no_reset_AP_470,20.467,gen1_training_window_sweep_470 (Table S4),ap.hl_L21_ncr.aligned_50ms.AP_470
+a,L42 final_unstable_of_720,53,gen1_training_window_sweep_470 (Table S4),spectral.L42.n_unstable_fp64
+b,L42 no_reset_AP_470,27.247,gen1_training_window_sweep_470 (Table S4),ap.hl_L42_ncr.aligned_50ms.AP_470
+a,L84 final_unstable_of_720,28,gen1_training_window_sweep_470 (Table S4),spectral.L84.n_unstable_fp64
+b,L84 no_reset_AP_470,35.976,gen1_training_window_sweep_470 (Table S4),ap.hl_L84_ncr.aligned_50ms.AP_470
+a,L11_lhp_only final_unstable_of_720,0,gen1_training_window_sweep_470 (Table S4),spectral.L11_lhp_only.n_unstable_fp64
+b,L11_lhp_only no_reset_AP_470,19.514,gen1_training_window_sweep_470 (Table S4),ap.hl_L11_lhp_only_ncr.aligned_50ms.AP_470
+a,L11_proj_only final_unstable_of_720,0,gen1_training_window_sweep_470 (Table S4),spectral.L11_proj_only.n_unstable_fp64
+b,L11_proj_only no_reset_AP_470,47.78,gen1_training_window_sweep_470 (Table S4),ap.hl_L11_proj_only_ncr.aligned_50ms.AP_470
+c,nonvision_9_mean_sd_ratio,3.386,nonvision_9curve_spread_alignment (Note 1),nonvision_9_L8_32_128.mean_sd_ratio
+d,L=8 fill_dc_radial mean_R2,0.921367,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.fill_dc_radial.r2
+d,L=8 chunk_reset_L mean_R2,0.9,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.chunk_reset_L.r2
+d,L=8 stateless mean_R2,0.722967,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.stateless.r2
+d,L=8 no_reset_free mean_R2,-0.317367,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.no_reset_free.r2
+d,L=32 fill_dc_radial mean_R2,0.969067,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.fill_dc_radial.r2
+d,L=32 chunk_reset_L mean_R2,0.951633,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.chunk_reset_L.r2
+d,L=32 stateless mean_R2,0.724733,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.stateless.r2
+d,L=32 no_reset_free mean_R2,0.650233,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.no_reset_free.r2
+d,L=128 fill_dc_radial mean_R2,0.979267,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.fill_dc_radial.r2
+d,L=128 chunk_reset_L mean_R2,0.9727,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.chunk_reset_L.r2
+d,L=128 stateless mean_R2,0.713333,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.stateless.r2
+d,L=128 no_reset_free mean_R2,0.969667,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.no_reset_free.r2
+d,fill_cap_wins_of_9,9,nonvision_3seed_fill_cap_controls (Table S5),wins

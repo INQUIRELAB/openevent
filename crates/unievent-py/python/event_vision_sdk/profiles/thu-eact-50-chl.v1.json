@@ -1,0 +1,130 @@
+{
+ "name": "thu-eact-50-chl",
+ "version": "v1",
+ "task": "classification",
+ "loader": "classification",
+ "status": "ok",
+ "blocker": null,
+ "registry": "thu-eact-50-chl",
+ "splits": {
+  "train": {
+   "registry": [
+    "all"
+   ],
+   "count": 1786,
+   "member": "THU-EACT-50-CHL/A\\d+P\\d+C\\d+-[\\d_]+\\.npy",
+   "list": {
+    "member": "THU-EACT-50-CHL/train.txt",
+    "label_column": true
+   }
+  },
+  "test": {
+   "registry": [
+    "all"
+   ],
+   "count": 544,
+   "member": "THU-EACT-50-CHL/A\\d+P\\d+C\\d+-[\\d_]+\\.npy",
+   "list": {
+    "member": "THU-EACT-50-CHL/test.txt",
+    "label_column": true
+   }
+  }
+ },
+ "decode": {
+  "columns": "xytp",
+  "geometry": [
+   346,
+   260
+  ]
+ },
+ "clock": {
+  "time_unit": "us",
+  "evidence": null
+ },
+ "geometry": {
+  "value": [
+   346,
+   260
+  ],
+  "evidence": {
+   "source": "the events of A0P10C0 reach x 345 and y 259 (read 2026-11-03)",
+   "quote": null
+  }
+ },
+ "polarity": {
+  "stored": "float 0/1 in the fourth column",
+  "evidence": null
+ },
+ "labels": {
+  "source": "train.txt and test.txt in the publisher archive: <path> <class index>",
+  "classes": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46",
+   "47",
+   "48",
+   "49"
+  ],
+  "evidence": {
+   "source": "THU-EACT-50-CHL/train.txt in THU-EACT-50-CHL.zip",
+   "quote": "../DVS-action-data-npy/A19P18C0-2021_11_06_17_14_09.npy 0"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://github.com/lujiaxuan0520/THU-EACT-50",
+  "citation": "Gao, Lu, Li, Ma, Du, Li, Dai. Action Recognition and Benchmark Using Event Cameras. IEEE TPAMI 2023."
+ },
+ "unverified": [
+  "column order x, y, t, p and microsecond time: inferred from the value ranges",
+  "citation",
+  "class names: the archive gives indices only"
+ ]
+}

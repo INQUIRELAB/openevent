@@ -1,0 +1,97 @@
+{
+ "name": "ebbinnot",
+ "version": "v1",
+ "task": "detection",
+ "loader": "detection",
+ "status": "ok",
+ "blocker": null,
+ "registry": "ebbinnot",
+ "splits": {
+  "all": {
+   "registry": [
+    "aedat4"
+   ]
+  }
+ },
+ "decode": {},
+ "clock": {
+  "time_unit": "us",
+  "labels": "annotation Time(us)",
+  "evidence": {
+   "source": "annotation file header",
+   "quote": "#Time(us),x-Location,y-Location,x-size,y-size,track-num,class"
+  }
+ },
+ "geometry": {
+  "value": [
+   240,
+   180
+  ],
+  "evidence": {
+   "source": "annotation file header",
+   "quote": "#Sensor Dimensions- Height = 180 Pixels Width = 240 Pixels"
+  }
+ },
+ "polarity": {
+  "stored": "AEDAT4 polarity bool",
+  "evidence": null
+ },
+ "labels": {
+  "source": "Annotation/<recording>.txt, one box per line",
+  "classes": [
+   "car",
+   "bus",
+   "van",
+   "pedestrian",
+   "bike",
+   "truck",
+   "unknown"
+  ],
+  "note": "file classes 1-7 become 0-6; x/y-Location is the box centre; label time minus 1 s, plus the recording's first event time, is the event time; a recording with under 90% of its label times inside its own span is skipped (parts _02 onward carry a session-wide time base)",
+  "evidence": {
+   "source": "annotation file header",
+   "quote": "#LEGEND: 1-Car, 2-Bus, 3-Van, 4-Pedestrian, 5-Bike, 6-Truck, 7-Unknown"
+  },
+  "alignment_evidence": {
+   "method": "mean events per pixel inside boxes over outside, 50 ms windows ending at every third label time",
+   "box centre, -1.0 s": {
+    "20180711_Site1_3pm_12mm_01": 16.47,
+    "20191211_Site3_3pm_8mm_01": 56.81
+   },
+   "box top-left, 0 s": {
+    "20180711_Site1_3pm_12mm_01": 1.6,
+    "20191211_Site3_3pm_8mm_01": 1.11
+   },
+   "loaded dataset, 12 windows": 47.02
+  }
+ },
+ "representation": {
+  "kind": "stacked_histogram",
+  "params": {
+   "bins": 10,
+   "window_us": 50000,
+   "downsample": 1
+  }
+ },
+ "source": {
+  "page": "https://zenodo.org/records/4574759",
+  "citation": "Mohan et al., EBBINNOT: A Hardware Efficient Hybrid Event-Frame Tracker for Stationary Dynamic Vision Sensors, IEEE IoT Journal 2022 (unverified)"
+ },
+ "unverified": [
+  "split (none published)",
+  "citation",
+  "box centre and the 1 s label offset come from event density on 2 recordings, not from a publisher statement",
+  "time base of parts _02 onward (skipped: 15 of 20 recordings)"
+ ],
+ "detection": {
+  "window_us": 50000,
+  "bins": 10,
+  "preset": "rvt",
+  "downsample": 1,
+  "every": 5,
+  "filter": null,
+  "layout": "ebbinnot",
+  "events_member": "EBBINNOT_AEDAT4/Recording/(?P<rec>[^/]+)\\.aedat4",
+  "labels_member": "EBBINNOT_AEDAT4/Annotation/(?P<rec>[^/]+)\\.txt"
+ }
+}

@@ -1,0 +1,1226 @@
+{
+ "cameras": {
+  "genx320": {
+   "about": [
+    {
+     "label": "Sensor",
+     "value": "Prophesee GenX320"
+    },
+    {
+     "label": "Board",
+     "value": "Raspberry Pi 5"
+    },
+    {
+     "label": "Resolution",
+     "value": "320 x 320"
+    },
+    {
+     "label": "Pixel pitch",
+     "value": "6.3 µm (unverified)"
+    },
+    {
+     "label": "Interface",
+     "value": "MIPI CSI-2 into the Pi, V4L2 driver"
+    },
+    {
+     "label": "How settings reach the sensor",
+     "value": "driver controls, read back from the driver"
+    },
+    {
+     "label": "Contrast settings",
+     "value": "absolute codes, 6 biases"
+    },
+    {
+     "label": "On-sensor filters",
+     "value": "STC/trail, anti-flicker, rate limiter, pixel mask"
+    },
+    {
+     "label": "Still-scene noise at factory settings",
+     "value": "not measured"
+    },
+    {
+     "label": "Output ceiling",
+     "value": "96 MB/s of EVT 2.1 (measured on the Pi)"
+    },
+    {
+     "label": "Camera batching",
+     "value": "4 ms frames from the driver"
+    },
+    {
+     "label": "Better at",
+     "value": "low power, small scenes, simple wiring"
+    }
+   ],
+   "geometry": [
+    320,
+    320
+   ],
+   "id": "genx320",
+   "name": "GenX320",
+   "note": [
+    "Contrast settings are absolute codes for this sensor's driver."
+   ],
+   "preset_note": [
+    "Factory restores the driver's default biases only. The STC filter, anti-flicker and the rate limiter stay as they are: set them off in their own rows. The pixel mask stays too: change it with Noise, then Mute stuck pixels. Standard and Far set the six biases only. A preset that needs a bias the driver does not list cannot be used."
+   ],
+   "presets": [
+    {
+     "candidate": false,
+     "drops_events": false,
+     "earlier": "none",
+     "key": "factory",
+     "measured": "not measured",
+     "name": "Factory",
+     "sets": "the driver's default biases",
+     "status": "the default",
+     "values": {}
+    },
+    {
+     "candidate": false,
+     "drops_events": false,
+     "earlier": "none",
+     "key": "standard",
+     "measured": "not measured",
+     "name": "Standard",
+     "sets": "diff 51, diff_on 25, diff_off 28, fo 34, hpf 40, refr 10 (Prophesee's default biases)",
+     "status": "from the Pi Studio",
+     "values": {
+      "sensor.bias_diff": 51,
+      "sensor.bias_diff_off": 28,
+      "sensor.bias_diff_on": 25,
+      "sensor.bias_fo": 34,
+      "sensor.bias_hpf": 40,
+      "sensor.bias_refr": 10
+     }
+    },
+    {
+     "candidate": false,
+     "drops_events": false,
+     "earlier": "scored 615 against 340 on a far fan (Pi Studio)",
+     "key": "far",
+     "measured": "not measured",
+     "name": "Far",
+     "sets": "diff 45, diff_on 24, diff_off 28, fo 31, hpf 40, refr 0",
+     "status": "from the Pi Studio",
+     "values": {
+      "sensor.bias_diff": 45,
+      "sensor.bias_diff_off": 28,
+      "sensor.bias_diff_on": 24,
+      "sensor.bias_fo": 31,
+      "sensor.bias_hpf": 40,
+      "sensor.bias_refr": 0
+     }
+    }
+   ],
+   "settings": [
+    {
+     "arg": "diff",
+     "camera": "genx320",
+     "cost": "Prophesee advises leaving it.",
+     "default": 51,
+     "drops_events": false,
+     "effect": "The level both thresholds are measured from.",
+     "example": "51 is the standard value.",
+     "group": "bias",
+     "key": "sensor.bias_diff",
+     "kind": {
+      "int": [
+       41,
+       51
+      ],
+      "unit": ""
+     },
+     "name": "Reference (diff)",
+     "range": "41..51"
+    },
+    {
+     "arg": "diff_on",
+     "camera": "genx320",
+     "cost": "Too high misses faint edges.",
+     "default": 25,
+     "drops_events": false,
+     "effect": "How much brighter a pixel must get to fire.",
+     "example": "25 is standard; higher gives fewer ON events.",
+     "group": "bias",
+     "key": "sensor.bias_diff_on",
+     "kind": {
+      "int": [
+       24,
+       78
+      ],
+      "unit": ""
+     },
+     "name": "ON threshold",
+     "range": "24..78"
+    },
+    {
+     "arg": "diff_off",
+     "camera": "genx320",
+     "cost": "Too high misses faint edges.",
+     "default": 28,
+     "drops_events": false,
+     "effect": "How much darker a pixel must get to fire.",
+     "example": "28 is standard; higher gives fewer OFF events.",
+     "group": "bias",
+     "key": "sensor.bias_diff_off",
+     "kind": {
+      "int": [
+       19,
+       127
+      ],
+      "unit": ""
+     },
+     "name": "OFF threshold",
+     "range": "19..127"
+    },
+    {
+     "arg": "fo",
+     "camera": "genx320",
+     "cost": "Lower adds pixel latency (Prophesee).",
+     "default": 34,
+     "drops_events": false,
+     "effect": "How fast a light change can be seen.",
+     "example": "34 is standard; the Far preset uses 31.",
+     "group": "bias",
+     "key": "sensor.bias_fo",
+     "kind": {
+      "int": [
+       19,
+       50
+      ],
+      "unit": ""
+     },
+     "name": "Low-pass (fo)",
+     "range": "19..50"
+    },
+    {
+     "arg": "hpf",
+     "camera": "genx320",
+     "cost": "Too high hides slow motion.",
+     "default": 40,
+     "drops_events": false,
+     "effect": "Ignores slow drifts in light.",
+     "example": "40 is the standard value.",
+     "group": "bias",
+     "key": "sensor.bias_hpf",
+     "kind": {
+      "int": [
+       0,
+       127
+      ],
+      "unit": ""
+     },
+     "name": "High-pass (hpf)",
+     "range": "0..127"
+    },
+    {
+     "arg": "refr",
+     "camera": "genx320",
+     "cost": "A shorter dead time gives more events per edge.",
+     "default": 10,
+     "drops_events": false,
+     "effect": "Dead time after each event.",
+     "example": "10 is standard; the Far preset uses 0.",
+     "group": "bias",
+     "key": "sensor.bias_refr",
+     "kind": {
+      "int": [
+       0,
+       127
+      ],
+      "unit": ""
+     },
+     "name": "Refractory (refr)",
+     "range": "0..127"
+    },
+    {
+     "arg": "mask",
+     "camera": "genx320",
+     "cost": "The masked pixels are blind: their events are dropped on the sensor.",
+     "default": "",
+     "drops_events": true,
+     "effect": "Silences stuck pixels. Set it with Noise, Mute stuck pixels.",
+     "example": "The mask learned by Learn noise.",
+     "group": "mask",
+     "key": "sensor.mask",
+     "kind": "mask",
+     "name": "Pixel mask",
+     "range": "mask file, or none"
+    },
+    {
+     "arg": "mode",
+     "camera": "genx320",
+     "cost": "Drops real events too. Off by default.",
+     "default": "off",
+     "drops_events": true,
+     "effect": "Drops isolated events or the tail of a burst.",
+     "example": "stc_keep_trail keeps the second event of a burst.",
+     "group": "stc",
+     "key": "sensor.stc",
+     "kind": {
+      "choice": [
+       "off",
+       "stc_cut_trail",
+       "stc_keep_trail",
+       "trail"
+      ]
+     },
+     "name": "STC / trail filter",
+     "range": "off, stc_cut_trail, stc_keep_trail, trail"
+    },
+    {
+     "arg": "ms",
+     "camera": "genx320",
+     "cost": "Longer keeps more noise.",
+     "default": 10,
+     "drops_events": false,
+     "effect": "How close in time two events must be to count as real.",
+     "example": "10 ms is the default.",
+     "group": "stc",
+     "key": "sensor.stc_ms",
+     "kind": {
+      "int": [
+       1,
+       100
+      ],
+      "unit": "ms"
+     },
+     "name": "STC time",
+     "range": "1..100 ms"
+    },
+    {
+     "arg": "on",
+     "camera": "genx320",
+     "cost": "Removes the flicker GenX View measures, and motion at those rates. Off by default.",
+     "default": false,
+     "drops_events": true,
+     "effect": "Removes 50-520 Hz light flicker.",
+     "example": "Under flickering lamps or screens.",
+     "group": "afk",
+     "key": "sensor.afk",
+     "kind": "bool",
+     "name": "Anti-flicker",
+     "range": "on, off"
+    },
+    {
+     "arg": "low_hz",
+     "camera": "genx320",
+     "cost": "A wider band removes more real motion.",
+     "default": 50,
+     "drops_events": false,
+     "effect": "The lowest flicker frequency removed.",
+     "example": "100 Hz for 50 Hz mains lights.",
+     "group": "afk",
+     "key": "sensor.afk_low_hz",
+     "kind": {
+      "int": [
+       50,
+       520
+      ],
+      "unit": "Hz"
+     },
+     "name": "Anti-flicker lowest",
+     "range": "50..520 Hz"
+    },
+    {
+     "arg": "high_hz",
+     "camera": "genx320",
+     "cost": "A wider band removes more real motion.",
+     "default": 520,
+     "drops_events": false,
+     "effect": "The highest flicker frequency removed.",
+     "example": "520 Hz is the widest band.",
+     "group": "afk",
+     "key": "sensor.afk_high_hz",
+     "kind": {
+      "int": [
+       50,
+       520
+      ],
+      "unit": "Hz"
+     },
+     "name": "Anti-flicker highest",
+     "range": "50..520 Hz"
+    },
+    {
+     "arg": "duty_pct",
+     "camera": "genx320",
+     "cost": "Other values are not yet characterized.",
+     "default": 50,
+     "drops_events": false,
+     "effect": "How much of each flicker period must be lit to count as flicker.",
+     "example": "50% is the default.",
+     "group": "afk",
+     "key": "sensor.afk_duty_pct",
+     "kind": {
+      "int": [
+       1,
+       100
+      ],
+      "unit": "%"
+     },
+     "name": "Anti-flicker duty",
+     "range": "1..100 %"
+    },
+    {
+     "arg": "start",
+     "camera": "genx320",
+     "cost": "Not yet characterized.",
+     "default": 6,
+     "drops_events": false,
+     "effect": "How many flicker cycles before a block is filtered.",
+     "example": "6 is the default.",
+     "group": "afk",
+     "key": "sensor.afk_start",
+     "kind": {
+      "int": [
+       0,
+       7
+      ],
+      "unit": ""
+     },
+     "name": "Anti-flicker start",
+     "range": "0..7"
+    },
+    {
+     "arg": "stop",
+     "camera": "genx320",
+     "cost": "Not yet characterized.",
+     "default": 4,
+     "drops_events": false,
+     "effect": "How many quiet cycles before a block is let through again.",
+     "example": "4 is the default.",
+     "group": "afk",
+     "key": "sensor.afk_stop",
+     "kind": {
+      "int": [
+       0,
+       7
+      ],
+      "unit": ""
+     },
+     "name": "Anti-flicker stop",
+     "range": "0..7"
+    },
+    {
+     "arg": "band_stop",
+     "camera": "genx320",
+     "cost": "Not yet characterized.",
+     "default": true,
+     "drops_events": false,
+     "effect": "On removes the band. Off keeps only the band.",
+     "example": "On is the default.",
+     "group": "afk",
+     "key": "sensor.afk_band_stop",
+     "kind": "bool",
+     "name": "Anti-flicker band",
+     "range": "on, off"
+    },
+    {
+     "arg": "on",
+     "camera": "genx320",
+     "cost": "Drops real events above the cap, by design.",
+     "default": false,
+     "drops_events": true,
+     "effect": "Caps the events per second leaving the sensor. Set it in its row when the driver lists it.",
+     "example": "10000 kev/s is the default cap.",
+     "group": "erc",
+     "key": "sensor.erc",
+     "kind": "bool",
+     "name": "Rate limiter",
+     "range": "on, off"
+    },
+    {
+     "arg": "kev_s",
+     "camera": "genx320",
+     "cost": "Lower drops more.",
+     "default": 10000,
+     "drops_events": false,
+     "effect": "The cap, in thousands of events per second.",
+     "example": "10000 is 10 M events/s.",
+     "group": "erc",
+     "key": "sensor.erc_kev_s",
+     "kind": {
+      "int": [
+       0,
+       200000
+      ],
+      "unit": "kev/s"
+     },
+     "name": "Rate cap",
+     "range": "0..200000 kev/s"
+    },
+    {
+     "arg": "v4l2_heap",
+     "camera": "genx320",
+     "cost": "none",
+     "default": "vidbuf_cached",
+     "drops_events": false,
+     "effect": "Where the Pi keeps capture buffers. Set when the Studio starts.",
+     "example": "vidbuf_cached is the default.",
+     "group": "none",
+     "key": "transport.v4l2_heap",
+     "kind": "fixed",
+     "name": "Capture memory",
+     "range": "set at camera start"
+    }
+   ]
+  },
+  "imx636": {
+   "about": [
+    {
+     "label": "Sensor",
+     "value": "Sony IMX636 (Prophesee design), inside the IDS uEye EVS XCP-E"
+    },
+    {
+     "label": "Board",
+     "value": "Jetson Orin"
+    },
+    {
+     "label": "Resolution",
+     "value": "1280 x 720"
+    },
+    {
+     "label": "Pixel pitch",
+     "value": "4.86 µm (unverified)"
+    },
+    {
+     "label": "Interface",
+     "value": "USB 3 at 5 Gb/s, the Studio's own USB backend"
+    },
+    {
+     "label": "How settings reach the sensor",
+     "value": "register writes over USB, each one read back"
+    },
+    {
+     "label": "Contrast settings",
+     "value": "offsets from the camera's own values, 6 biases"
+    },
+    {
+     "label": "On-sensor filters",
+     "value": "STC/trail, anti-flicker, rate limiter, region of interest, 64-pixel mask"
+    },
+    {
+     "label": "Still-scene noise at factory settings",
+     "value": "1.4-2.0 M events/s with the 9-pixel mask (9.1 M without it)"
+    },
+    {
+     "label": "Output ceiling",
+     "value": "about 40-47 MB/s, 9-18 M events/s (measured)"
+    },
+    {
+     "label": "Camera batching",
+     "value": "4 ms at factory (the firmware's), 2 ms, or 1 ms (Low latency)"
+    },
+    {
+     "label": "Better at",
+     "value": "detail and range: hands, people, a whole room, fast scenes"
+    }
+   ],
+   "geometry": [
+    1280,
+    720
+   ],
+   "id": "imx636",
+   "name": "IMX636",
+   "note": [
+    "Contrast settings are offsets: 0 is the camera's own factory value."
+   ],
+   "preset_note": [
+    "Every preset starts from Factory: it writes all six offsets, the STC filter, anti-flicker, the rate limiter, the region and the batching. A filter, region or offset set by hand before is cleared. The hot-pixel mask stays as it is."
+   ],
+   "presets": [
+    {
+     "candidate": false,
+     "drops_events": false,
+     "earlier": "1.4-2.0 M events/s (earlier runs)",
+     "key": "factory",
+     "measured": "1.50 M events/s",
+     "name": "Factory",
+     "sets": "every offset 0, every filter off, the region off, 4 ms batching",
+     "status": "the default",
+     "values": {
+      "sensor.bias_diff_off": 0,
+      "sensor.bias_diff_on": 0,
+      "transport.batch_ms": "4"
+     }
+    },
+    {
+     "candidate": true,
+     "drops_events": false,
+     "earlier": "0.14-0.17 M events/s; 94% of a real light signal kept (noise run)",
+     "key": "low_noise",
+     "measured": "0.16 M events/s",
+     "name": "Low noise",
+     "sets": "ON and OFF thresholds +15, every other setting as Factory",
+     "status": "experimental (still-scene characterized)",
+     "values": {
+      "sensor.bias_diff_off": 15,
+      "sensor.bias_diff_on": 15
+     }
+    },
+    {
+     "candidate": true,
+     "drops_events": false,
+     "earlier": "0.30 M events/s; 103% of a real light signal kept (noise run)",
+     "key": "balanced",
+     "measured": "0.41 M events/s",
+     "name": "Balanced",
+     "sets": "ON and OFF thresholds +10, every other setting as Factory",
+     "status": "experimental (still-scene characterized)",
+     "values": {
+      "sensor.bias_diff_off": 10,
+      "sensor.bias_diff_on": 10
+     }
+    },
+    {
+     "candidate": true,
+     "drops_events": false,
+     "earlier": "as Factory (earlier runs)",
+     "key": "low_latency",
+     "measured": "1.49 M events/s; the camera sends every 1 ms instead of 4 ms",
+     "name": "Low latency",
+     "sets": "Factory, with 1 ms batching",
+     "status": "experimental (still-scene characterized)",
+     "values": {
+      "sensor.bias_diff_off": 0,
+      "sensor.bias_diff_on": 0,
+      "transport.batch_ms": "1"
+     }
+    },
+    {
+     "candidate": true,
+     "drops_events": true,
+     "earlier": "0.02 M events/s; lost about 20% of real light events (noise run)",
+     "key": "clean_view",
+     "measured": "6.4 k events/s",
+     "name": "Clean view",
+     "sets": "Balanced, with STC keep 20 ms",
+     "status": "experimental (still-scene characterized); drops events",
+     "values": {
+      "sensor.bias_diff_off": 10,
+      "sensor.bias_diff_on": 10,
+      "sensor.stc": "stc_keep_trail",
+      "sensor.stc_ms": 20
+     }
+    }
+   ],
+   "settings": [
+    {
+     "arg": "fo",
+     "camera": "imx636",
+     "cost": "Lower adds pixel latency (Prophesee).",
+     "default": 0,
+     "drops_events": false,
+     "effect": "How fast a light change can be seen. Lower filters noise and flicker.",
+     "example": "-20 cut the still-scene rate from 1.5 M to 0.78 M events/s.",
+     "group": "bias",
+     "key": "sensor.bias_fo",
+     "kind": {
+      "int": [
+       -35,
+       55
+      ],
+      "unit": "offset"
+     },
+     "name": "Low-pass (fo)",
+     "range": "-35..55 offset"
+    },
+    {
+     "arg": "hpf",
+     "camera": "imx636",
+     "cost": "Raising it doubled the noise on this camera. Leave it at 0.",
+     "default": 0,
+     "drops_events": false,
+     "effect": "Ignores slow drifts in light.",
+     "example": "+30 raised the still-scene rate to 2.0 M events/s.",
+     "group": "bias",
+     "key": "sensor.bias_hpf",
+     "kind": {
+      "int": [
+       0,
+       120
+      ],
+      "unit": "offset"
+     },
+     "name": "High-pass (hpf)",
+     "range": "0..120 offset"
+    },
+    {
+     "arg": "diff_on",
+     "camera": "imx636",
+     "cost": "Too high misses faint edges.",
+     "default": 0,
+     "drops_events": false,
+     "effect": "How much brighter a pixel must get to fire.",
+     "example": "+20 cut the still-scene rate to 0.54 M events/s.",
+     "group": "bias",
+     "key": "sensor.bias_diff_on",
+     "kind": {
+      "int": [
+       -85,
+       140
+      ],
+      "unit": "offset"
+     },
+     "name": "ON threshold",
+     "range": "-85..140 offset"
+    },
+    {
+     "arg": "diff",
+     "camera": "imx636",
+     "cost": "Prophesee advises not to change it.",
+     "default": 0,
+     "drops_events": false,
+     "effect": "The level both thresholds are measured from.",
+     "example": "Not changed in any test.",
+     "group": "bias",
+     "key": "sensor.bias_diff",
+     "kind": {
+      "int": [
+       -25,
+       23
+      ],
+      "unit": "offset"
+     },
+     "name": "Reference (diff)",
+     "range": "-25..23 offset"
+    },
+    {
+     "arg": "diff_off",
+     "camera": "imx636",
+     "cost": "Too high misses faint edges.",
+     "default": 0,
+     "drops_events": false,
+     "effect": "How much darker a pixel must get to fire.",
+     "example": "+20 cut the still-scene rate to about 0.2 M events/s.",
+     "group": "bias",
+     "key": "sensor.bias_diff_off",
+     "kind": {
+      "int": [
+       -35,
+       190
+      ],
+      "unit": "offset"
+     },
+     "name": "OFF threshold",
+     "range": "-35..190 offset"
+    },
+    {
+     "arg": "refr",
+     "camera": "imx636",
+     "cost": "No effect on still-scene noise.",
+     "default": 0,
+     "drops_events": false,
+     "effect": "Dead time after each event. Higher means a shorter dead time.",
+     "example": "+50 left the still-scene rate at 1.5 M events/s.",
+     "group": "bias",
+     "key": "sensor.bias_refr",
+     "kind": {
+      "int": [
+       -20,
+       235
+      ],
+      "unit": "offset"
+     },
+     "name": "Refractory (refr)",
+     "range": "-20..235 offset"
+    },
+    {
+     "arg": "mask",
+     "camera": "imx636",
+     "cost": "The masked pixels are blind: their events are dropped on the sensor.",
+     "default": "",
+     "drops_events": true,
+     "effect": "Silences stuck pixels in the sensor's 64 slots. Set it with Noise, Mute stuck pixels.",
+     "example": "9 masked pixels cut 9.1 M to 1.4 M events/s.",
+     "group": "mask",
+     "key": "sensor.mask",
+     "kind": "mask",
+     "name": "Hot-pixel mask",
+     "range": "mask file, or none"
+    },
+    {
+     "arg": "mode",
+     "camera": "imx636",
+     "cost": "Lost 20-30% of a real light signal. Never the default.",
+     "default": "off",
+     "drops_events": true,
+     "effect": "Drops isolated events or the tail of a burst.",
+     "example": "stc_keep_trail at 20 ms cut the still-scene rate to 21 k events/s.",
+     "group": "stc",
+     "key": "sensor.stc",
+     "kind": {
+      "choice": [
+       "off",
+       "stc_cut_trail",
+       "stc_keep_trail",
+       "trail"
+      ]
+     },
+     "name": "STC / trail filter",
+     "range": "off, stc_cut_trail, stc_keep_trail, trail"
+    },
+    {
+     "arg": "ms",
+     "camera": "imx636",
+     "cost": "Longer keeps more noise.",
+     "default": 10,
+     "drops_events": false,
+     "effect": "How close in time two events must be to count as real.",
+     "example": "20 ms is the Clean view preset.",
+     "group": "stc",
+     "key": "sensor.stc_ms",
+     "kind": {
+      "int": [
+       1,
+       100
+      ],
+      "unit": "ms"
+     },
+     "name": "STC time",
+     "range": "1..100 ms"
+    },
+    {
+     "arg": "on",
+     "camera": "imx636",
+     "cost": "Removes real flicker, and motion at those rates, too.",
+     "default": false,
+     "drops_events": true,
+     "effect": "Removes 50-520 Hz light flicker in 4 x 4 pixel blocks.",
+     "example": "Under the room lights it changed the rate by 0.5%.",
+     "group": "afk",
+     "key": "sensor.afk",
+     "kind": "bool",
+     "name": "Anti-flicker",
+     "range": "on, off"
+    },
+    {
+     "arg": "low_hz",
+     "camera": "imx636",
+     "cost": "A wider band removes more real motion.",
+     "default": 50,
+     "drops_events": false,
+     "effect": "The lowest flicker frequency removed.",
+     "example": "100 Hz for 50 Hz mains lights.",
+     "group": "afk",
+     "key": "sensor.afk_low_hz",
+     "kind": {
+      "int": [
+       50,
+       520
+      ],
+      "unit": "Hz"
+     },
+     "name": "Anti-flicker lowest",
+     "range": "50..520 Hz"
+    },
+    {
+     "arg": "high_hz",
+     "camera": "imx636",
+     "cost": "A wider band removes more real motion.",
+     "default": 520,
+     "drops_events": false,
+     "effect": "The highest flicker frequency removed.",
+     "example": "520 Hz is the widest band.",
+     "group": "afk",
+     "key": "sensor.afk_high_hz",
+     "kind": {
+      "int": [
+       50,
+       520
+      ],
+      "unit": "Hz"
+     },
+     "name": "Anti-flicker highest",
+     "range": "50..520 Hz"
+    },
+    {
+     "arg": "duty_pct",
+     "camera": "imx636",
+     "cost": "Other values are not yet characterized.",
+     "default": 50,
+     "drops_events": false,
+     "effect": "How much of each flicker period must be lit to count as flicker.",
+     "example": "50% is the default.",
+     "group": "afk",
+     "key": "sensor.afk_duty_pct",
+     "kind": {
+      "int": [
+       1,
+       100
+      ],
+      "unit": "%"
+     },
+     "name": "Anti-flicker duty",
+     "range": "1..100 %"
+    },
+    {
+     "arg": "start",
+     "camera": "imx636",
+     "cost": "Not yet characterized.",
+     "default": 6,
+     "drops_events": false,
+     "effect": "How many flicker cycles before a block is filtered.",
+     "example": "6 is the default.",
+     "group": "afk",
+     "key": "sensor.afk_start",
+     "kind": {
+      "int": [
+       0,
+       7
+      ],
+      "unit": ""
+     },
+     "name": "Anti-flicker start",
+     "range": "0..7"
+    },
+    {
+     "arg": "stop",
+     "camera": "imx636",
+     "cost": "Not yet characterized.",
+     "default": 4,
+     "drops_events": false,
+     "effect": "How many quiet cycles before a block is let through again.",
+     "example": "4 is the default.",
+     "group": "afk",
+     "key": "sensor.afk_stop",
+     "kind": {
+      "int": [
+       0,
+       7
+      ],
+      "unit": ""
+     },
+     "name": "Anti-flicker stop",
+     "range": "0..7"
+    },
+    {
+     "arg": "band_stop",
+     "camera": "imx636",
+     "cost": "Not yet characterized.",
+     "default": true,
+     "drops_events": false,
+     "effect": "On removes the band. Off keeps only the band.",
+     "example": "On is the default.",
+     "group": "afk",
+     "key": "sensor.afk_band_stop",
+     "kind": "bool",
+     "name": "Anti-flicker band",
+     "range": "on, off"
+    },
+    {
+     "arg": "on",
+     "camera": "imx636",
+     "cost": "Drops real events above the cap, by design.",
+     "default": false,
+     "drops_events": true,
+     "effect": "Caps the events per second leaving the sensor.",
+     "example": "At 20 M events/s it did not change a still scene.",
+     "group": "erc",
+     "key": "sensor.erc",
+     "kind": "bool",
+     "name": "Rate limiter",
+     "range": "on, off"
+    },
+    {
+     "arg": "kev_s",
+     "camera": "imx636",
+     "cost": "Lower drops more.",
+     "default": 20000,
+     "drops_events": false,
+     "effect": "The cap, in thousands of events per second, in steps of 5.",
+     "example": "20000 is 20 M events/s.",
+     "group": "erc",
+     "key": "sensor.erc_kev_s",
+     "kind": {
+      "int": [
+       0,
+       100000
+      ],
+      "unit": "kev/s"
+     },
+     "name": "Rate cap",
+     "range": "0..100000 kev/s"
+    },
+    {
+     "arg": "on",
+     "camera": "imx636",
+     "cost": "Pixels outside make no events.",
+     "default": false,
+     "drops_events": true,
+     "effect": "Keeps only a rectangle of the picture.",
+     "example": "The left half alone gave 0.72 M of 1.45 M events/s.",
+     "group": "roi",
+     "key": "sensor.roi",
+     "kind": "bool",
+     "name": "Region of interest",
+     "range": "on, off"
+    },
+    {
+     "arg": "x",
+     "camera": "imx636",
+     "cost": "none",
+     "default": 0,
+     "drops_events": false,
+     "effect": "Left edge of the rectangle.",
+     "example": "0 is the left of the picture.",
+     "group": "roi",
+     "key": "sensor.roi_x",
+     "kind": {
+      "int": [
+       0,
+       1279
+      ],
+      "unit": "px"
+     },
+     "name": "Region left",
+     "range": "0..1279 px"
+    },
+    {
+     "arg": "y",
+     "camera": "imx636",
+     "cost": "none",
+     "default": 0,
+     "drops_events": false,
+     "effect": "Top edge of the rectangle.",
+     "example": "0 is the top of the picture.",
+     "group": "roi",
+     "key": "sensor.roi_y",
+     "kind": {
+      "int": [
+       0,
+       719
+      ],
+      "unit": "px"
+     },
+     "name": "Region top",
+     "range": "0..719 px"
+    },
+    {
+     "arg": "width",
+     "camera": "imx636",
+     "cost": "none",
+     "default": 1280,
+     "drops_events": false,
+     "effect": "Width of the rectangle.",
+     "example": "640 is the left half.",
+     "group": "roi",
+     "key": "sensor.roi_width",
+     "kind": {
+      "int": [
+       1,
+       1280
+      ],
+      "unit": "px"
+     },
+     "name": "Region width",
+     "range": "1..1280 px"
+    },
+    {
+     "arg": "height",
+     "camera": "imx636",
+     "cost": "none",
+     "default": 720,
+     "drops_events": false,
+     "effect": "Height of the rectangle.",
+     "example": "720 is the full height.",
+     "group": "roi",
+     "key": "sensor.roi_height",
+     "kind": {
+      "int": [
+       1,
+       720
+      ],
+      "unit": "px"
+     },
+     "name": "Region height",
+     "range": "1..720 px"
+    },
+    {
+     "arg": "ms",
+     "camera": "imx636",
+     "cost": "Under a flood, 1 ms lowered the ceiling by 11%.",
+     "default": "4",
+     "drops_events": false,
+     "effect": "How often the camera sends what it has.",
+     "example": "1 ms sends 1000 packets a second, with the same events as 4 ms.",
+     "group": "batch",
+     "key": "transport.batch_ms",
+     "kind": {
+      "choice": [
+       "1",
+       "2",
+       "4"
+      ]
+     },
+     "name": "Camera batching",
+     "range": "1, 2, 4"
+    }
+   ]
+  }
+ },
+ "compare": {
+  "columns": [
+   "",
+   "GenX320",
+   "IMX636"
+  ],
+  "rows": [
+   [
+    "Sensor",
+    "Prophesee GenX320",
+    "Sony IMX636 (Prophesee design), inside the IDS uEye EVS XCP-E"
+   ],
+   [
+    "Board",
+    "Raspberry Pi 5",
+    "Jetson Orin"
+   ],
+   [
+    "Resolution",
+    "320 x 320",
+    "1280 x 720"
+   ],
+   [
+    "Pixel pitch",
+    "6.3 µm (unverified)",
+    "4.86 µm (unverified)"
+   ],
+   [
+    "Interface",
+    "MIPI CSI-2 into the Pi, V4L2 driver",
+    "USB 3 at 5 Gb/s, the Studio's own USB backend"
+   ],
+   [
+    "How settings reach the sensor",
+    "driver controls, read back from the driver",
+    "register writes over USB, each one read back"
+   ],
+   [
+    "Contrast settings",
+    "absolute codes, 6 biases",
+    "offsets from the camera's own values, 6 biases"
+   ],
+   [
+    "On-sensor filters",
+    "STC/trail, anti-flicker, rate limiter, pixel mask",
+    "STC/trail, anti-flicker, rate limiter, region of interest, 64-pixel mask"
+   ],
+   [
+    "Still-scene noise at factory settings",
+    "not measured",
+    "1.4-2.0 M events/s with the 9-pixel mask (9.1 M without it)"
+   ],
+   [
+    "Output ceiling",
+    "96 MB/s of EVT 2.1 (measured on the Pi)",
+    "about 40-47 MB/s, 9-18 M events/s (measured)"
+   ],
+   [
+    "Camera batching",
+    "4 ms frames from the driver",
+    "4 ms at factory (the firmware's), 2 ms, or 1 ms (Low latency)"
+   ],
+   [
+    "Better at",
+    "low power, small scenes, simple wiring",
+    "detail and range: hands, people, a whole room, fast scenes"
+   ]
+  ]
+ },
+ "connected": "imx636",
+ "how": [
+  "Open **Camera** in the left rail. The top shows the camera, its resolution and interface, and the events per second it sends now. Keep the scene still to read the still-scene noise.",
+  "Click a preset to set several values at once. On the IMX636 every preset starts from Factory and clears the filters and the region; the mask stays. On the GenX320 Factory restores the biases only.",
+  "Change one setting in its row and press Set. A refused value shows the reason, and nothing is written.",
+  "\"Now\" shows what the sensor confirmed. A change it has not confirmed yet shows \"pending\"; a change whose write failed shows \"unknown\" and the reason.",
+  "Each change adds a line to the history at the bottom. On the IMX636: the time, the sensor time, the value the camera read back, and whether it drops events. On the GenX320: the mask and anti-flicker state the sensor confirmed, and the packet it holds from. So every event can be traced to the settings it was made under.",
+  "A setting marked **drops events** removes events on the sensor. They are never seen by the Studio or saved in a recording.",
+  "**Compare cameras** shows the two cameras side by side."
+ ],
+ "now": {
+  "connected": true,
+  "drops_events": [
+   "mask"
+  ],
+  "ledger": [
+   {
+    "after_packet_seq": 0,
+    "camera_start": 1,
+    "event": "camera_start",
+    "ok": true,
+    "read_back": [],
+    "sensor_us": 0,
+    "settings": {
+     "afk": null,
+     "batch_ms": 4,
+     "bias_offsets": {
+      "diff": 0,
+      "diff_off": 0,
+      "diff_on": 0,
+      "fo": 0,
+      "hpf": 0,
+      "refr": 0
+     },
+     "drops_events": [
+      "mask"
+     ],
+     "erc_kev_s": null,
+     "erc_reference_period_us": null,
+     "mask_pixels": 9,
+     "roi": null,
+     "stc": "off",
+     "stc_ms": null,
+     "unknown": []
+    },
+    "utc": "2026-10-28T07:59:52.770Z"
+   }
+  ],
+  "settable": [
+   "sensor.bias_fo",
+   "sensor.bias_hpf",
+   "sensor.bias_diff_on",
+   "sensor.bias_diff",
+   "sensor.bias_diff_off",
+   "sensor.bias_refr",
+   "sensor.stc",
+   "sensor.stc_ms",
+   "sensor.afk",
+   "sensor.afk_low_hz",
+   "sensor.afk_high_hz",
+   "sensor.afk_duty_pct",
+   "sensor.afk_start",
+   "sensor.afk_stop",
+   "sensor.afk_band_stop",
+   "sensor.erc",
+   "sensor.erc_kev_s",
+   "sensor.roi",
+   "sensor.roi_x",
+   "sensor.roi_y",
+   "sensor.roi_width",
+   "sensor.roi_height",
+   "transport.batch_ms"
+  ],
+  "unknown": [],
+  "values": {
+   "sensor.afk": false,
+   "sensor.bias_diff": 0,
+   "sensor.bias_diff_off": 0,
+   "sensor.bias_diff_on": 0,
+   "sensor.bias_fo": 0,
+   "sensor.bias_hpf": 0,
+   "sensor.bias_refr": 0,
+   "sensor.erc": false,
+   "sensor.mask": "9 pixels",
+   "sensor.roi": false,
+   "sensor.stc": "off",
+   "transport.batch_ms": "4"
+  }
+ },
+ "rate": {
+  "ev_s": 1450000,
+  "median_5s_ev_s": 1460000
+ },
+ "source": "IMX636"
+}

@@ -1,0 +1,33 @@
+[package]
+name = "unievent-session"
+description = "Event-camera session runtime: capture thread, packet admission, budgeted storage, subscriber lanes and recording"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "capture", "runtime", "camera"]
+categories = ["computer-vision", "hardware-support"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-stream = { workspace = true }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-evidence = { path = "../unievent-evidence" }
+unievent-contract = { path = "../unievent-contract" }
+unievent-backend = { path = "../unievent-backend" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+
+[features]
+# The test seam (`seam::set`): for the conformance tests only.
+seam = []
+
+[dev-dependencies]
+unievent-session = { path = ".", features = ["seam"] }
+
+[package.metadata.release]
+publish = true

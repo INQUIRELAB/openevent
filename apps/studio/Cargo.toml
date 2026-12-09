@@ -1,0 +1,52 @@
+[package]
+name = "event-vision-sdk-studio"
+description = "Studio: a live event-camera viewer in the browser (GenX320 through the session, or a RAW file): live view, replay buffer, recordings, motion clips"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "event-vision-sdk-studio"
+path = "src/main.rs"
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-raw = { workspace = true }
+unievent-contract = { path = "../../crates/unievent-contract" }
+unievent-backend = { path = "../../crates/unievent-backend" }
+unievent-backend-genx320 = { path = "../../crates/unievent-backend-genx320" }
+unievent-backend-imx636 = { path = "../../crates/unievent-backend-imx636" }
+unievent-usb-host = { path = "../../crates/unievent-usb-host" }
+unievent-backend-net = { path = "../../crates/unievent-backend-net" }
+unievent-datasets = { path = "../../crates/unievent-datasets" }
+unievent-backend-video = { path = "../../crates/unievent-backend-video" }
+unievent-capture = { path = "../../crates/unievent-capture" }
+unievent-evidence = { path = "../../crates/unievent-evidence" }
+unievent-profile = { path = "../../crates/unievent-profile" }
+unievent-session = { path = "../../crates/unievent-session" }
+unievent-record = { path = "../../crates/unievent-record" }
+unievent-filter-k = { path = "../../crates/unievent-filter-k" }
+unievent-repr = { workspace = true }
+unievent-open = { path = "../../crates/unievent-open" }
+unievent-show = { path = "../../crates/unievent-show" }
+unievent-stream = { workspace = true }
+tokio = { version = "1", features = ["rt-multi-thread", "net", "sync", "time", "macros", "signal", "fs"] }
+axum = { version = "0.8", default-features = false, features = ["http1", "json", "query", "tokio", "ws"] }
+hyper = { version = "1", features = ["http1", "server"] }
+hyper-util = { version = "0.1", features = ["tokio", "service"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+png = "0.18"
+flate2 = "1"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+unievent-datasets = { path = "../../crates/unievent-datasets" }
+tokio = { version = "1", features = ["test-util", "io-util"] }

@@ -1,0 +1,25 @@
+[package]
+name = "unievent-perf"
+description = "Speed step of the gate: native decode paths timed against a frozen reference loop in the same process"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "unievent-perf"
+path = "src/main.rs"
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-stream = { workspace = true }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-raw = { workspace = true }
+unievent-repr = { workspace = true }
+unievent-open = { path = "../unievent-open" }
+sha2 = "0.10"
+
+[[bin]]
+name = "caller_buffer"
+path = "src/bin/caller_buffer.rs"

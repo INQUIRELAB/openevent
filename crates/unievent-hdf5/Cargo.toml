@@ -1,0 +1,21 @@
+[package]
+name = "unievent-hdf5"
+description = "Prophesee HDF5 event files with the ECF codec: a pure-Rust reader, checked against libhdf5 and the ECF plugin"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "prophesee", "hdf5", "decoder"]
+categories = ["computer-vision", "parser-implementations"]
+include = ["/src/lib.rs", "/src/ecf.rs", "/src/h5.rs", "/src/plain.rs", "/src/parallel.rs", "/src/whole.rs", "/build.rs", "/LICENSE-*"]
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-stream = { workspace = true }
+unievent-evidence = { path = "../unievent-evidence", features = ["std"] }
+unievent-parallel = { path = "../unievent-parallel" }
+
+[package.metadata.release]
+publish = true

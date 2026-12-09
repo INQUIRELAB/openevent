@@ -1,0 +1,70 @@
+{
+ "name": "ebssa",
+ "version": "v1",
+ "task": "detection",
+ "loader": "detection",
+ "status": "ok",
+ "blocker": null,
+ "registry": "ebssa",
+ "splits": {
+  "all": {
+   "registry": [
+    "all"
+   ],
+   "count": 63422
+  }
+ },
+ "detection": {
+  "layout": "point_tracks",
+  "window_us": 100000,
+  "box_px": 10,
+  "events_member": "",
+  "labels_member": ""
+ },
+ "decode": {
+  "time_unit": "us"
+ },
+ "clock": {
+  "time_unit": "us",
+  "evidence": {
+   "source": "labelled_ebssa.h5 TD/ts",
+   "quote": "TD/ts first values 18890, 18893; last 95339897"
+  }
+ },
+ "geometry": {
+  "value": [
+   304,
+   240
+  ],
+  "evidence": {
+   "source": "labelled_ebssa.h5 scan of the 48 labelled recordings",
+   "quote": "TD x and y reach 304x240 in 14 recordings and 240x180 in 34; the smaller ones sit in the top-left of the canvas"
+  }
+ },
+ "polarity": {
+  "stored": "TD/p -1 or 1; 117 events across 4 recordings hold 3 and are dropped",
+  "evidence": null
+ },
+ "labels": {
+  "source": "Obj id, ts, x, y in the same file; each window takes the last point of each object id as a 10 px box",
+  "classes": [
+   "space object"
+  ],
+  "evidence": {
+   "source": "labelled_ebssa.h5",
+   "quote": "48 of 84 recordings hold an Obj group"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://drive.google.com/file/d/1lCh2HWvxEzzaBHT5TlPuyUn6XPM5OVWN",
+  "citation": "Afshar, Nicholson, van Schaik, Cohen. Event-based Object Detection and Tracking for Space Situational Awareness. IEEE Sensors Journal, 2020.",
+  "split": "no official split; one split, all"
+ },
+ "unverified": [
+  "citation author list and year"
+ ]
+}

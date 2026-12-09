@@ -1,0 +1,105 @@
+{
+ "name": "dvs-gesture",
+ "version": "v1",
+ "task": "classification",
+ "loader": "classification",
+ "status": "ok",
+ "blocker": null,
+ "registry": "dvs-gesture",
+ "splits": {
+  "train": {
+   "registry": [
+    "train"
+   ],
+   "member": "ibmGestureTrain/user\\d+_[a-z_]+/(?P<label>\\d+)\\.npy"
+  },
+  "test": {
+   "registry": [
+    "test"
+   ],
+   "member": "ibmGestureTest/user\\d+_[a-z_]+/(?P<label>\\d+)\\.npy",
+   "count": 264
+  }
+ },
+ "decode": {
+  "columns": "xypt",
+  "time_unit": "ms",
+  "geometry": [
+   128,
+   128
+  ]
+ },
+ "clock": {
+  "time_unit": "us",
+  "stored": "float milliseconds (figshare npy); decoded to exact integer microseconds or refused",
+  "evidence": {
+   "source": "verified against reference reader suite",
+   "check": "264 files, 109,701,735 events, 0 mismatches vs round(ms*1000)"
+  }
+ },
+ "geometry": {
+  "value": [
+   128,
+   128
+  ],
+  "evidence": {
+   "source": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Amir_A_Low_Power_CVPR_2017_paper.pdf",
+   "quote": "iniLabs DVS128 camera is a 128 x 128-pixel"
+  }
+ },
+ "polarity": {
+  "stored": "0/1 as in the npy",
+  "evidence": null
+ },
+ "labels": {
+  "source": "archive member file name (class index 0-10)",
+  "member": "ibmGesture(?:Train|Test)/user\\d+_[a-z_]+/(?P<label>\\d+)\\.npy",
+  "classes": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "names": [
+   "Hand clapping",
+   "Right hand wave",
+   "Left hand wave",
+   "Right arm cw",
+   "Right arm ccw",
+   "Left arm cw",
+   "Left arm ccw",
+   "Arm roll",
+   "Air drums",
+   "Air guitar",
+   "Other gestures"
+  ],
+  "evidence": {
+   "source": "Tonic 1.7 (secondary loader) tonic/datasets/dvsgesture.py",
+   "quote": "self.targets.append(int(file[:-4])); classes list order"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://research.ibm.com/interactive/dvsgesture/",
+  "citation": "Amir et al. A Low Power, Fully Event-Based Gesture Recognition System. CVPR 2017, pp. 7243-7252.",
+  "split_evidence": {
+   "source": "paper above",
+   "quote": "23 subjects are designated as the training set"
+  },
+  "reader_reference": "verified against reference reader suite"
+ },
+ "unverified": [
+  "class index to gesture name order (Tonic only; IBM README not readable)",
+  "polarity coding at the publisher"
+ ]
+}

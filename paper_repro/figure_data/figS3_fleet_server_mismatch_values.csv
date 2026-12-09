@@ -1,0 +1,73 @@
+panel,label,value,source,field
+a,s5_static_radial0p5 full batch AP,30.17,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_static_radial0p5|full_batch.pooled_AP
+a,s5_static_radial0p5 capped uniform AP,31.424,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_static_radial0p5|capped_uniform.pooled_AP
+a,s5_static_radial0p5 Bit-Deficit AP,32.866,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_static_radial0p5|bit_deficit.pooled_AP
+a,s5_trained_floor_only full batch AP,30.9,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_trained_floor_only|full_batch.pooled_AP
+a,s5_trained_floor_only capped uniform AP,32.99,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_trained_floor_only|capped_uniform.pooled_AP
+a,s5_trained_floor_only Bit-Deficit AP,33.583,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_trained_floor_only|bit_deficit.pooled_AP
+a,s5_anytime_affine full batch AP,34.037,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_anytime_affine|full_batch.pooled_AP
+a,s5_anytime_affine capped uniform AP,35.984,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_anytime_affine|capped_uniform.pooled_AP
+a,s5_anytime_affine Bit-Deficit AP,36.243,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_anytime_affine|bit_deficit.pooled_AP
+a,rvt_s_fixed50 full batch AP,31.799,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_s_fixed50|full_batch.pooled_AP
+a,rvt_s_fixed50 capped uniform AP,32.355,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_s_fixed50|capped_uniform.pooled_AP
+a,rvt_s_fixed50 Bit-Deficit AP,33.034,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_s_fixed50|bit_deficit.pooled_AP
+a,rvt_anytime_zohcap full batch AP,35.1,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_anytime_zohcap|full_batch.pooled_AP
+a,rvt_anytime_zohcap capped uniform AP,36.362,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_anytime_zohcap|capped_uniform.pooled_AP
+a,rvt_anytime_zohcap Bit-Deficit AP,37.153,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_anytime_zohcap|bit_deficit.pooled_AP
+b,RVT-B 2.4x uncharged_gain_AP,4.467,1mpx_rvt_b_overload_propagation_120 (Table S12),2.4x.uncharged
+b,RVT-B 2.4x charged_gain_AP,4.261,1mpx_rvt_b_overload_propagation_120 (Table S12),2.4x.charged
+b,RVT-B 3.0x uncharged_gain_AP,7.228,1mpx_rvt_b_overload_propagation_120 (Table S12),3.0x.uncharged
+b,RVT-B 3.0x charged_gain_AP,6.889,1mpx_rvt_b_overload_propagation_120 (Table S12),3.0x.charged
+b,RVT-B 4.0x uncharged_gain_AP,10.303,1mpx_rvt_b_overload_propagation_120 (Table S12),4.0x.uncharged
+b,RVT-B 4.0x charged_gain_AP,10.075,1mpx_rvt_b_overload_propagation_120 (Table S12),4.0x.charged
+b,RVT-B 4.0x_blind uncharged_gain_AP,11.417,1mpx_rvt_b_overload_propagation_120 (Table S12),4.0x_blind.uncharged
+b,RVT-B 4.0x_blind charged_gain_AP,11.09,1mpx_rvt_b_overload_propagation_120 (Table S12),4.0x_blind.charged
+c,5cam_aligned_1x openevent ontime_pct,99.87,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_aligned_1x_seed0.openevent
+c,5cam_aligned_1x openeb ontime_pct,98.78,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_aligned_1x_seed0.openeb
+c,5cam_aligned_1x eventcv ontime_pct,20.85,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_aligned_1x_seed0.eventcv
+c,5cam_aligned_2x openevent ontime_pct,99.53,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_aligned_2x_seed0.openevent
+c,5cam_aligned_2x openeb ontime_pct,99.67,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_aligned_2x_seed0.openeb
+c,5cam_aligned_2x eventcv ontime_pct,0.0,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_aligned_2x_seed0.eventcv
+c,5cam_aligned_4x openevent ontime_pct,97.6,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_aligned_4x_seed0.openevent
+c,5cam_aligned_4x openeb ontime_pct,89.67,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_aligned_4x_seed0.openeb
+c,5cam_aligned_4x eventcv ontime_pct,0.0,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_aligned_4x_seed0.eventcv
+c,5cam_indep_1x openevent ontime_pct,99.85,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_indep_1x_seed0.openevent
+c,5cam_indep_1x openeb ontime_pct,96.86,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_indep_1x_seed0.openeb
+c,5cam_indep_1x eventcv ontime_pct,26.51,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_indep_1x_seed0.eventcv
+c,5cam_indep_2x openevent ontime_pct,99.87,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_indep_2x_seed0.openevent
+c,5cam_indep_2x openeb ontime_pct,99.27,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_indep_2x_seed0.openeb
+c,5cam_indep_2x eventcv ontime_pct,0.0,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_indep_2x_seed0.eventcv
+c,5cam_indep_4x openevent ontime_pct,98.27,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_indep_4x_seed0.openevent
+c,5cam_indep_4x openeb ontime_pct,79.6,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_indep_4x_seed0.openeb
+c,5cam_indep_4x eventcv ontime_pct,0.0,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.5_indep_4x_seed0.eventcv
+c,9cam_aligned_1x openevent ontime_pct,99.74,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_aligned_1x_seed0.openevent
+c,9cam_aligned_1x openeb ontime_pct,96.81,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_aligned_1x_seed0.openeb
+c,9cam_aligned_1x eventcv ontime_pct,1.44,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_aligned_1x_seed0.eventcv
+c,9cam_aligned_2x openevent ontime_pct,98.78,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_aligned_2x_seed0.openevent
+c,9cam_aligned_2x openeb ontime_pct,97.81,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_aligned_2x_seed0.openeb
+c,9cam_aligned_2x eventcv ontime_pct,0.0,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_aligned_2x_seed0.eventcv
+c,9cam_aligned_4x openevent ontime_pct,63.67,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_aligned_4x_seed0.openevent
+c,9cam_aligned_4x openeb ontime_pct,55.56,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_aligned_4x_seed0.openeb
+c,9cam_aligned_4x eventcv ontime_pct,0.0,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_aligned_4x_seed0.eventcv
+c,9cam_indep_1x openevent ontime_pct,99.93,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_indep_1x_seed0.openevent
+c,9cam_indep_1x openeb ontime_pct,98.93,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_indep_1x_seed0.openeb
+c,9cam_indep_1x eventcv ontime_pct,3.41,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_indep_1x_seed0.eventcv
+c,9cam_indep_2x openevent ontime_pct,99.37,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_indep_2x_seed0.openevent
+c,9cam_indep_2x openeb ontime_pct,97.48,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_indep_2x_seed0.openeb
+c,9cam_indep_2x eventcv ontime_pct,0.0,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_indep_2x_seed0.eventcv
+c,9cam_indep_4x openevent ontime_pct,74.85,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_indep_4x_seed0.openevent
+c,9cam_indep_4x openeb ontime_pct,55.41,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_indep_4x_seed0.openeb
+c,9cam_indep_4x eventcv ontime_pct,0.0,server_multistream_12cond_benchmark (Table S15 Panel B),table_s15b.9_indep_4x_seed0.eventcv
+d,Gen1_RVT-B allon delta_AP,-20.0319,gen1_rvt_b_input_mismatch_470 (Table S17),conds.allon.delta_AP
+d,Gen1_RVT-B tonic delta_AP,-14.517,gen1_rvt_b_input_mismatch_470 (Table S17),conds.tonic.delta_AP
+d,Gen1_RVT-B win10ms delta_AP,-12.4187,gen1_rvt_b_input_mismatch_470 (Table S17),conds.win10ms.delta_AP
+d,1Mpx_RVT-B allon delta_AP,-22.1979,1mpx_rvt_b_input_mismatch_120 (Table S17),conds.allon.delta_AP
+d,1Mpx_RVT-B tonic delta_AP,-21.6037,1mpx_rvt_b_input_mismatch_120 (Table S17),conds.tonic.delta_AP
+d,1Mpx_RVT-B win10ms delta_AP,-17.1506,1mpx_rvt_b_input_mismatch_120 (Table S17),conds.win10ms.delta_AP
+d,1Mpx_RVT-B ds_cv2 delta_AP,-20.6649,1mpx_rvt_b_input_mismatch_120 (Table S17),conds.ds_cv2.delta_AP
+d,1Mpx_RVT-B ds_coord delta_AP,-6.0672,1mpx_rvt_b_input_mismatch_120 (Table S17),conds.ds_coord.delta_AP
+d,1Mpx_RVT-T allon delta_AP,-17.6219,1mpx_rvt_t_input_mismatch_120 (Table S17),conds.allon.delta_AP
+d,1Mpx_RVT-T tonic delta_AP,-18.2027,1mpx_rvt_t_input_mismatch_120 (Table S17),conds.tonic.delta_AP
+d,1Mpx_RVT-T win10ms delta_AP,-14.4132,1mpx_rvt_t_input_mismatch_120 (Table S17),conds.win10ms.delta_AP
+d,1Mpx_RVT-T ds_cv2 delta_AP,-16.1763,1mpx_rvt_t_input_mismatch_120 (Table S17),conds.ds_cv2.delta_AP
+d,1Mpx_RVT-T ds_coord delta_AP,-4.3352,1mpx_rvt_t_input_mismatch_120 (Table S17),conds.ds_coord.delta_AP

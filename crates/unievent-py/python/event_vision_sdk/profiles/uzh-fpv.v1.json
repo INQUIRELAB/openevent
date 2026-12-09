@@ -1,0 +1,75 @@
+{
+ "name": "uzh-fpv",
+ "version": "v1",
+ "task": "pose",
+ "loader": "poses",
+ "status": "ok",
+ "blocker": null,
+ "registry": "uzh-fpv",
+ "splits": {
+  "indoor_forward_3": {
+   "registry": [
+    "indoor_forward_3"
+   ]
+  },
+  "indoor_45_2": {
+   "registry": [
+    "indoor_45_2"
+   ]
+  }
+ },
+ "decode": {
+  "timestamp_unit": "ns"
+ },
+ "clock": {
+  "time_unit": "ns",
+  "labels": "PoseStamped header stamps, ns",
+  "evidence": {
+   "source": "indoor_forward_3_davis_with_gt.bag",
+   "quote": "bag start 1540820236534444132 ns"
+  }
+ },
+ "geometry": {
+  "value": [
+   346,
+   260
+  ],
+  "evidence": {
+   "source": "https://fpv.ifi.uzh.ch/",
+   "quote": "mDAVIS 346 x 260"
+  }
+ },
+ "polarity": {
+  "stored": "ROS dvs_msgs polarity bool as 0/1",
+  "evidence": null
+ },
+ "labels": {
+  "source": "ROS topic in the same bag",
+  "topic": "/groundtruth/pose",
+  "fields": [
+   "position xyz",
+   "orientation xyzw"
+  ],
+  "classes": [],
+  "evidence": {
+   "source": "indoor_forward_3_davis_with_gt.bag",
+   "quote": "/groundtruth/pose geometry_msgs/msg/PoseStamped 24750"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "window": {
+  "value": 50000000,
+  "unit": "ns"
+ },
+ "source": {
+  "page": "https://fpv.ifi.uzh.ch/",
+  "citation": "Delmerico, Cieslewski, Rebecq, Faessler, Scaramuzza. Are We Ready for Autonomous Drone Racing? The UZH-FPV Drone Racing Dataset. ICRA 2019."
+ },
+ "unverified": [
+  "citation author list",
+  "geometry quote wording"
+ ]
+}

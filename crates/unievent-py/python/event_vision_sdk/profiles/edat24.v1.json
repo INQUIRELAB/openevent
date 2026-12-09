@@ -1,0 +1,67 @@
+{
+ "name": "edat24",
+ "version": "v1",
+ "task": "classification",
+ "loader": "classification",
+ "status": "ok",
+ "blocker": null,
+ "registry": "edat24",
+ "splits": {
+  "all": {
+   "registry": [
+    "all"
+   ],
+   "count": 400,
+   "member": "(?P<label>idle|pick|place|screw)/[^/]+\\.aedat"
+  }
+ },
+ "decode": {
+  "convention": "dvs"
+ },
+ "clock": {
+  "time_unit": "us",
+  "evidence": {
+   "source": "AEDAT 2.0 header",
+   "quote": "Timestamps tick: 1 us"
+  }
+ },
+ "geometry": {
+  "value": [
+   240,
+   180
+  ],
+  "evidence": {
+   "source": "https://zenodo.org/records/10688518",
+   "quote": "recorded with the DAVIS240C ... resolution of 240 pixels x 180 pixels"
+  }
+ },
+ "polarity": {
+  "stored": "AEDAT 2.0 DAVIS address bit 11; APS and IMU records are dropped and counted (convention dvs)",
+  "evidence": null
+ },
+ "labels": {
+  "source": "the primitive folder: primitive/task_nSample.aedat",
+  "classes": [
+   "idle",
+   "pick",
+   "place",
+   "screw"
+  ],
+  "evidence": {
+   "source": "https://zenodo.org/records/10688518",
+   "quote": "four representative assembly primitive actions, idle, pick, place, and screw"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://zenodo.org/records/10688518",
+  "citation": "Duarte, Neto. Event-based dataset for the detection and classification of manufacturing assembly tasks. Data in Brief, 2024. doi:10.1016/j.dib.2024.110340",
+  "split": "the record defines no train/test split; one split holds the 400 recordings"
+ },
+ "unverified": [
+  "citation title wording"
+ ]
+}

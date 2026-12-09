@@ -1,0 +1,74 @@
+{
+ "name": "3et",
+ "version": "v1",
+ "task": "gaze",
+ "loader": "gaze",
+ "status": "ok",
+ "blocker": null,
+ "registry": "3et",
+ "splits": {
+  "train": {
+   "registry": [
+    "all"
+   ],
+   "list": "train_files.txt"
+  },
+  "val": {
+   "registry": [
+    "all"
+   ],
+   "list": "val_files.txt"
+  }
+ },
+ "decode": {
+  "columns": "txyp",
+  "geometry": [
+   240,
+   180
+  ]
+ },
+ "clock": {
+  "time_unit": "us",
+  "evidence": {
+   "source": "Tonic 1.7 (secondary loader) tonic/datasets/threeET_eyetracking.py",
+   "quote": "events[:, 0],  # time in us"
+  }
+ },
+ "geometry": {
+  "value": [
+   240,
+   180
+  ],
+  "evidence": {
+   "source": "Tonic 1.7 (secondary loader) tonic/datasets/threeET_eyetracking.py",
+   "quote": "sensor_size = (240, 180, 2)"
+  }
+ },
+ "polarity": {
+  "stored": "0/1",
+  "evidence": {
+   "source": "Tonic 1.7 (secondary loader) tonic/datasets/threeET_eyetracking.py",
+   "quote": "# polarity in 1 or 0"
+  }
+ },
+ "labels": {
+  "source": "labels/<recording>.txt, one 'x y' row per frame",
+  "events": "data/{stem}.h5",
+  "targets": "labels/{stem}.txt",
+  "classes": []
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://github.com/qinche106/cb-convlstm-eyetracking",
+  "citation": "Chen et al., 3ET: Efficient Event-based Eye Tracking using a Change-Based ConvLSTM Network, BioCAS 2023 (unverified)"
+ },
+ "unverified": [
+  "label coordinate frame (values exceed 240x180)",
+  "label rate and its alignment to frame_ts",
+  "everything here is from Tonic (secondary)",
+  "citation"
+ ]
+}

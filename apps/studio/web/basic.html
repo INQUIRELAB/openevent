@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio, basic view</title>
+<style>
+:root{--bg:#0d0d0e;--ink:#e8e8e8;--ink2:#9a9a9f;--line:#2a2a2e;--acc:#7fa7ff}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.4 ui-monospace,Menlo,Consolas,monospace}
+header{display:flex;gap:16px;align-items:center;padding:8px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+button{background:none;color:var(--ink);border:1px solid var(--line);padding:4px 8px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+main{display:flex;gap:16px;padding:16px;flex-wrap:wrap}
+canvas{image-rendering:pixelated;width:min(90vw,640px);aspect-ratio:1;border:1px solid var(--line);background:#0a0b0c}
+dl{display:grid;grid-template-columns:auto auto;gap:4px 16px;margin:0}dt{color:var(--ink2)}dd{margin:0;text-align:right}
+</style></head><body>
+<header><b>Studio</b><span id="src">connecting</span>
+<span id="notifications" role="status" hidden></span>
+<span id="modes"></span>
+<label>Window <input id="w" type="range" min="0" max="1000" value="508"> <span id="wv"></span></label>
+<button id="pause">Pause</button><button id="snap">Snapshot</button></header>
+<main><canvas id="cv" width="320" height="320"></canvas><dl id="m"></dl></main>
+<script>
+'use strict';
+const MODES=[['Polarity','polarity','both'],['Time surface','time_surface','both'],['Event count','count','both'],['ON only','polarity','on'],['OFF only','polarity','off']];
+const TH={id:'okabe',bg:'#0A0B0C',on:'#56B4E9',off:'#B87400',heat:['#440154','#414487','#2A788E','#22A884','#7AD151','#FDE725']};
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+function lut(t,mode){const o=new Uint32Array(256),bg=hx(t.bg),on=hx(t.on),off=hx(t.off),heat=t.heat.map(hx),n=heat.length-1;
+ const pk=c=>((255<<24)|(c[2]<<16)|(c[1]<<8)|c[0])>>>0,mix=(a,b,f)=>a.map((x,i)=>((x*(127-f)+b[i]*f+63)/127)|0);
+ for(let b=0;b<256;b++){const m=b&127;let c;if(!m)c=bg;else if(mode===2){const pos=((m-1)*n*127/126)|0,i=(pos/127)|0,f=pos%127;c=i>=n?heat[n]:mix(heat[i],heat[i+1],f);}else c=mix(bg,(b>>7)?on:off,m);o[b]=pk(c);}return o;}
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');let img=ctx.createImageData(320,320),u32=new Uint32Array(img.data.buffer);
+let ws,cfg=null,paused=false,luts={},paints=[],lastSeq=0,cmdId=1,notificationDrops=0,notificationSeen=0;
+function notifications(m){const n=m.event_notifications_dropped;if(Number.isSafeInteger(n)&&n>=0){notificationDrops+=n>=notificationSeen?n-notificationSeen:n;notificationSeen=n;const el=document.getElementById('notifications');el.hidden=!notificationDrops;el.textContent=notificationDrops.toLocaleString()+' Studio notifications missed (camera event counts below)';}}
+const send=o=>ws&&ws.readyState===1&&ws.send(JSON.stringify(o));
+const cmd=(op,args)=>send({t:'cmd',id:cmdId++,op,args});
+const md=document.getElementById('modes');
+MODES.forEach(([l,m,p])=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>cmd('render.set',{mode:m,polarity:p});b.dataset.m=m+p;md.append(b);});
+const wEl=document.getElementById('w'),wv=document.getElementById('wv');const pos2us=p=>Math.round(1000*Math.pow(1000,p/1000));
+wEl.oninput=()=>{const us=pos2us(+wEl.value);wv.textContent=(us/1000).toFixed(us<10000?1:0)+' ms';const key=cfg&&cfg.mode==='time_surface'?'decay_tau_us':'window_us';cmd('render.set',{[key]:us});};
+document.getElementById('pause').onclick=()=>cmd(paused?'live.play':'live.pause',{});
+document.getElementById('snap').onclick=()=>cmd('snapshot',{seq:lastSeq,theme:TH});
+const finite=n=>typeof n==='number'&&Number.isFinite(n);
+const fixed=(n,d,divisor=1)=>finite(n)?(n/divisor).toFixed(d):'n/a';
+function showCfg(c){if(!c||typeof c.mode!=='string')return;cfg=c;md.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===c.mode+c.polarity));const us=c.mode==='time_surface'?c.decay_tau_us:c.window_us;wv.textContent=finite(us)?(us/1000).toFixed(us<10000?1:0)+' ms':'n/a';}
+function showTransport(tr){if(tr&&typeof tr.playing==='boolean')paused=!tr.playing;document.getElementById('pause').textContent=paused?'Resume':'Pause';}
+function connect(){ws=new WebSocket((location.protocol==='https:'?'wss://':'ws://')+location.host+'/ws/v1');ws.binaryType='arraybuffer';
+ ws.onopen=()=>send({t:'hello',proto:1,client:'basic/1',caps:{deflate:false}});
+ ws.onclose=()=>{notificationSeen=0;document.getElementById('src').textContent='offline, reconnecting';setTimeout(connect,1000);};
+ ws.onmessage=e=>{if(typeof e.data!=='string'){const dv=new DataView(e.data);if(dv.getUint8(0)!==1)return;const mode=dv.getUint8(2),seq=dv.getUint32(4,true),w=dv.getUint16(32,true),h=dv.getUint16(34,true);
+   if(img.width!==w||img.height!==h){cv.width=w;cv.height=h;img=ctx.createImageData(w,h);u32=new Uint32Array(img.data.buffer);}
+   const L=luts[mode]||(luts[mode]=lut(TH,mode)),p=new Uint8Array(e.data,40,w*h);for(let i=0;i<p.length;i++)u32[i]=L[p[i]];ctx.putImageData(img,0,0);
+   lastSeq=seq;send({t:'ack',seq});const now=performance.now();paints.push(now);while(paints.length&&now-paints[0]>1000)paints.shift();return;}
+  const m=JSON.parse(e.data);
+  if(m.t==='event')notifications(m);
+  if(m.t==='hello'){showCfg(m.render);showTransport(m.transport);notifications(m);}
+  else if(m.t==='reply'&&m.ok&&m.result&&m.result.mode)showCfg(m.result);
+  else if(m.t==='meters'){showTransport(m.transport);notifications(m);
+   const tr=m.transport||{},ss=m.source||{},stats=m.stats||{},proc=m.process||{},src=tr.mode==='file'&&tr.clip?tr.clip:ss,shrink=tr.shrink_factor>1?' · shown shrunk by '+tr.shrink_factor+'×':'';
+   document.getElementById('src').textContent=(tr.mode==='file'?'file':ss.kind||'source')+': '+(src.name||'unknown')+', '+(tr.mode==='file'?(tr.playing===true?'playing':tr.playing===false?'paused':'waiting'):ss.state||'waiting')+(tr.mode!=='file'&&ss.message?' ('+ss.message+')':'')+shrink;
+   const ledger=(tr.mode==='file'&&m.live&&tr.clip?tr.clip.ledger:m.ledger)||{},rates=tr.mode==='live'?stats:tr;
+   const off=finite(rates.ev_s)&&finite(rates.on_s)?Math.max(0,rates.ev_s-rates.on_s):null;
+   const r=[['events/s',rates.ev_s],['ON/s',rates.on_s],['OFF/s',off],['peak 60 s',stats.peak_ev_s],['display fps (browser)',paints.length],['render fps (server)',m.fps],['received packets',stats.packets],['MB/s',fixed(rates.bw_mbps,2,8)],['CPU % of all cores',fixed(proc.cpu_pct_all,1)],['RSS MB',fixed(proc.rss_mb,1)],['ledger',ledger.summary||'Waiting for loss counts.'],['view lane thinned',(m.ledger||{}).view_thinned_packets],['Studio notifications missed',notificationDrops]];
+   document.getElementById('m').innerHTML=r.map(([k,v])=>'<dt>'+k+'</dt><dd>'+(v==null?'n/a':typeof v==='number'?(finite(v)?v.toLocaleString():'n/a'):v)+'</dd>').join('');}
+ };}
+connect();
+</script></body></html>

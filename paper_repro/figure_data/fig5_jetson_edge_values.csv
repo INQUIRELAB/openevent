@@ -1,0 +1,41 @@
+panel,label,value,source,field
+b,frozen_radial_0p5 1x AP,47.806,jetson_clocklocked_gen1_20cap (Table S11),results.1x.AP.frozen_radial_0p5
+b,frozen_radial_0p5 4x AP,47.364,jetson_clocklocked_gen1_20cap (Table S11),results.4x.AP.frozen_radial_0p5
+b,frozen_radial_0p5 12x AP,36.675,jetson_clocklocked_gen1_20cap (Table S11),results.12x.AP.frozen_radial_0p5
+b,trained_floor_only 1x AP,47.716,jetson_clocklocked_gen1_20cap (Table S11),results.1x.AP.trained_floor_only
+b,trained_floor_only 4x AP,47.578,jetson_clocklocked_gen1_20cap (Table S11),results.4x.AP.trained_floor_only
+b,trained_floor_only 12x AP,37.42,jetson_clocklocked_gen1_20cap (Table S11),results.12x.AP.trained_floor_only
+b,chunked_reset 1x AP,46.868,jetson_clocklocked_gen1_20cap (Table S11),results.1x.AP.chunked_reset
+b,chunked_reset 4x AP,45.026,jetson_clocklocked_gen1_20cap (Table S11),results.4x.AP.chunked_reset
+b,chunked_reset 12x AP,36.862,jetson_clocklocked_gen1_20cap (Table S11),results.12x.AP.chunked_reset
+b,raw_noreset 1x AP,17.156,jetson_clocklocked_gen1_20cap (Table S11),results.1x.AP.raw_noreset
+b,raw_noreset 4x AP,14.908,jetson_clocklocked_gen1_20cap (Table S11),results.4x.AP.raw_noreset
+b,raw_noreset 12x AP,14.413,jetson_clocklocked_gen1_20cap (Table S11),results.12x.AP.raw_noreset
+c,LEOD-RVT-S query_cut_gain_AP,3.52,jetson_1mpx_query_time_replay (Table S14 Panel C),query_cut_minus_fixed_grid_AP
+c,LEOD-RVT-S query_cut_ci95,"[2.07, 5.18]",jetson_1mpx_query_time_replay (Table S14 Panel C),ci95
+c,RVT-S query_cut_gain_AP,2.91,jetson_1mpx_query_time_replay (Table S14 Panel C),query_cut_minus_fixed_grid_AP
+c,RVT-S query_cut_ci95,"[1.42, 4.66]",jetson_1mpx_query_time_replay (Table S14 Panel C),ci95
+c,RVT-T query_cut_gain_AP,2.49,jetson_1mpx_query_time_replay (Table S14 Panel C),query_cut_minus_fixed_grid_AP
+c,RVT-T query_cut_ci95,"[0.93, 4.14]",jetson_1mpx_query_time_replay (Table S14 Panel C),ci95
+c,S5-ViT-S query_cut_gain_AP,2.4,jetson_1mpx_query_time_replay (Table S14 Panel C),query_cut_minus_fixed_grid_AP
+c,S5-ViT-S query_cut_ci95,"[0.92, 4.03]",jetson_1mpx_query_time_replay (Table S14 Panel C),ci95
+d,bit-deficit on-time %,85.198,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.bit-deficit.ontime_pct_of_closed
+d,bit-deficit served p95 ms,46.893,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.bit-deficit.served_lat_ms.p95
+d,bit-deficit served p99 ms,56.988,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.bit-deficit.served_lat_ms.p99
+d,bit-deficit common-label deadline AP,32.486,jetson_live_9stream_fleet_common (Table S14 Panel D),policies.bit-deficit.AP_deadline
+d,event-count on-time %,66.887,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.event-count.ontime_pct_of_closed
+d,event-count served p95 ms,49.194,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.event-count.served_lat_ms.p95
+d,event-count served p99 ms,63.468,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.event-count.served_lat_ms.p99
+d,event-count common-label deadline AP,32.691,jetson_live_9stream_fleet_common (Table S14 Panel D),policies.event-count.AP_deadline
+d,uniform on-time %,63.03,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.uniform.ontime_pct_of_closed
+d,uniform served p95 ms,65.574,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.uniform.served_lat_ms.p95
+d,uniform served p99 ms,70.1,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.uniform.served_lat_ms.p99
+d,uniform common-label deadline AP,30.783,jetson_live_9stream_fleet_common (Table S14 Panel D),policies.uniform.AP_deadline
+d,full-batch on-time %,2.434,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.full-batch.ontime_pct_of_closed
+d,full-batch served p95 ms,106.442,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.full-batch.served_lat_ms.p95
+d,full-batch served p99 ms,109.898,jetson_live_9stream_fleet_30s (Table S14 Panel D),policies.full-batch.served_lat_ms.p99
+d,full-batch common-label deadline AP,25.989,jetson_live_9stream_fleet_common (Table S14 Panel D),policies.full-batch.AP_deadline
+d,bit-deficit - full-batch | deadline dAP,6.497,jetson_live_9stream_fleet_common (Table S14 Panel D),bit-deficit minus full-batch
+d,bit-deficit - uniform | deadline dAP,1.703,jetson_live_9stream_fleet_common (Table S14 Panel D),bit-deficit minus uniform
+d,live_imx636_single served p99 ms,22.273,jetson_live_imx636_and_ros2 (Note 3),live_imx636_single.served_only_ms.p99
+d,live_ros2_single served p99 ms,23.027,jetson_live_imx636_and_ros2 (Note 3),live_ros2_single.served_only_ms.p99

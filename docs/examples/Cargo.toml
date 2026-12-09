@@ -1,0 +1,346 @@
+[package]
+name = "unievent-examples"
+version = "0.0.0"
+edition = "2021"
+rust-version = "1.91.0"
+license = "Apache-2.0"
+publish = false
+
+[workspace]
+
+[features]
+test-seams = ["unievent-backend/seam", "unievent-backend-genx320/seam", "unievent-session/seam", "unievent-record/seam"]
+
+[dependencies]
+serde_json = "1"
+unievent-datasets = { path = "../../crates/unievent-datasets" }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+unievent-contract = { path = "../../crates/unievent-contract" }
+unievent-core = { path = "../../crates/unievent-core" }
+unievent-stream = { path = "../../crates/unievent-stream" }
+unievent-raw = { path = "../../crates/unievent-raw" }
+unievent-aedat = { path = "../../crates/unievent-aedat" }
+unievent-hdf5 = { path = "../../crates/unievent-hdf5" }
+unievent-record = { path = "../../crates/unievent-record" }
+unievent-filter-k = { path = "../../crates/unievent-filter-k" }
+unievent-repr = { path = "../../crates/unievent-repr" }
+unievent-codec = { path = "../../crates/unievent-codec" }
+unievent-clock = { path = "../../crates/unievent-clock" }
+unievent-evidence = { path = "../../crates/unievent-evidence" }
+unievent-evt = { path = "../../crates/unievent-evt", features = ["alloc"] }
+unievent-lz4 = { path = "../../crates/unievent-lz4" }
+unievent-backend-video = { path = "../../crates/unievent-backend-video" }
+unievent-profile = { path = "../../crates/unievent-profile" }
+unievent-capture = { path = "../../crates/unievent-capture" }
+unievent-backend = { path = "../../crates/unievent-backend" }
+unievent-backend-synthetic = { path = "../../crates/unievent-backend-synthetic" }
+unievent-backend-replay = { path = "../../crates/unievent-backend-replay" }
+unievent-backend-genx320 = { path = "../../crates/unievent-backend-genx320" }
+unievent-session = { path = "../../crates/unievent-session" }
+
+[[bin]]
+name = "bench_compare_1"
+path = "src/bench_compare_1.rs"
+
+[[bin]]
+name = "read_raw"
+path = "src/read_raw.rs"
+
+[[bin]]
+name = "read_dat"
+path = "src/read_dat.rs"
+
+[[bin]]
+name = "read_aedat4"
+path = "src/read_aedat4.rs"
+
+[[bin]]
+name = "read_hdf5"
+path = "src/read_hdf5.rs"
+
+[[bin]]
+name = "read_archive"
+path = "src/read_archive.rs"
+
+[[bin]]
+name = "filter_events"
+path = "src/filter_events.rs"
+
+[[bin]]
+name = "build_repr"
+path = "src/build_repr.rs"
+
+[[bin]]
+name = "count_events"
+path = "src/count_events.rs"
+
+[[bin]]
+name = "loss_ledger"
+path = "src/loss_ledger.rs"
+
+# start
+[[bin]]
+name = "first_file_1"
+path = "src/first_file_1.rs"
+
+[[bin]]
+name = "first_live_1"
+path = "src/first_live_1.rs"
+
+[[bin]]
+name = "install_pi5_1"
+path = "src/install_pi5_1.rs"
+
+# concepts
+[[bin]]
+name = "completion_1"
+path = "src/completion_1.rs"
+
+[[bin]]
+name = "completion_2"
+path = "src/completion_2.rs"
+
+[[bin]]
+name = "completion_3"
+path = "src/completion_3.rs"
+
+[[bin]]
+name = "live_buffers_1"
+path = "src/live_buffers_1.rs"
+
+[[bin]]
+name = "clocks_epochs_1"
+path = "src/clocks_epochs_1.rs"
+
+[[bin]]
+name = "clocks_epochs_2"
+path = "src/clocks_epochs_2.rs"
+
+[[bin]]
+name = "clocks_epochs_3"
+path = "src/clocks_epochs_3.rs"
+
+[[bin]]
+name = "loss_ledger_1"
+path = "src/loss_ledger_1.rs"
+
+# live
+[[bin]]
+name = "live_camera_1"
+path = "src/live_camera_1.rs"
+
+[[bin]]
+name = "record_1"
+path = "src/record_1.rs"
+
+[[bin]]
+name = "replay_1"
+path = "src/replay_1.rs"
+
+[[bin]]
+name = "replay_2"
+path = "src/replay_2.rs"
+
+[[bin]]
+name = "replay_3"
+path = "src/replay_3.rs"
+
+[[bin]]
+name = "unattended_1"
+path = "src/unattended_1.rs"
+
+# platforms
+[[bin]]
+name = "support_1"
+path = "src/support_1.rs"
+
+[[bin]]
+name = "linux_live_1"
+path = "src/linux_live_1.rs"
+
+[[bin]]
+name = "linux_live_2"
+path = "src/linux_live_2.rs"
+
+[[bin]]
+name = "embedded_fpga_1"
+path = "src/embedded_fpga_1.rs"
+
+# runtime_ref
+[[bin]]
+name = "errors_runtime_1"
+path = "src/errors_runtime_1.rs"
+
+[[bin]]
+name = "errors_runtime_2"
+path = "src/errors_runtime_2.rs"
+
+[[bin]]
+name = "errors_runtime_3"
+path = "src/errors_runtime_3.rs"
+
+[[bin]]
+name = "cause_codes_1"
+path = "src/cause_codes_1.rs"
+
+[[bin]]
+name = "configuration_1"
+path = "src/configuration_1.rs"
+
+[[bin]]
+name = "configuration_2"
+path = "src/configuration_2.rs"
+
+# api_ref
+[[bin]]
+name = "rust_api_1"
+path = "src/rust_api_1.rs"
+
+[[bin]]
+name = "rust_api_2"
+path = "src/rust_api_2.rs"
+
+[[bin]]
+name = "rust_api_3"
+path = "src/rust_api_3.rs"
+
+[[bin]]
+name = "rust_api_4"
+path = "src/rust_api_4.rs"
+
+[[bin]]
+name = "rust_api_5"
+path = "src/rust_api_5.rs"
+
+[[bin]]
+name = "rust_api_6"
+path = "src/rust_api_6.rs"
+
+[[bin]]
+name = "rust_api_7"
+path = "src/rust_api_7.rs"
+
+[[bin]]
+name = "rust_api_8"
+path = "src/rust_api_8.rs"
+
+[[bin]]
+name = "rust_api_9"
+path = "src/rust_api_9.rs"
+
+[[bin]]
+name = "rust_api_10"
+path = "src/rust_api_10.rs"
+
+[[bin]]
+name = "rust_api_11"
+path = "src/rust_api_11.rs"
+
+[[bin]]
+name = "rust_api_12"
+path = "src/rust_api_12.rs"
+
+[[bin]]
+name = "contract_wire_1"
+path = "src/contract_wire_1.rs"
+
+[[bin]]
+name = "contract_wire_2"
+path = "src/contract_wire_2.rs"
+
+# contrib
+[[bin]]
+name = "data_flow_1"
+path = "src/data_flow_1.rs"
+
+[[bin]]
+name = "backend_1"
+path = "src/backend_1.rs"
+
+[[bin]]
+name = "read_archive_2"
+path = "src/read_archive_2.rs"
+
+[[bin]]
+name = "errors_storage_1"
+path = "src/errors_storage_1.rs"
+
+[[bin]]
+name = "events_aos_1"
+path = "src/events_aos_1.rs"
+
+[[bin]]
+name = "filter_transitions_1"
+path = "src/filter_transitions_1.rs"
+
+[[bin]]
+name = "repr_sparse_1"
+path = "src/repr_sparse_1.rs"
+
+[[bin]]
+name = "read_dat_2"
+path = "src/read_dat_2.rs"
+
+[[bin]]
+name = "read_aedat4_2"
+path = "src/read_aedat4_2.rs"
+
+[[bin]]
+name = "read_hdf5_2"
+path = "src/read_hdf5_2.rs"
+
+[[bin]]
+name = "errors_readers_1"
+path = "src/errors_readers_1.rs"
+
+[[bin]]
+name = "read_dataset_aedat2"
+path = "src/read_dataset_aedat2.rs"
+
+[[bin]]
+name = "read_dataset_aedat3"
+path = "src/read_dataset_aedat3.rs"
+
+[[bin]]
+name = "read_dataset_atis"
+path = "src/read_dataset_atis.rs"
+
+[[bin]]
+name = "read_dataset_dsec"
+path = "src/read_dataset_dsec.rs"
+
+[[bin]]
+name = "read_dataset_mvsec"
+path = "src/read_dataset_mvsec.rs"
+
+[[bin]]
+name = "read_dataset_m3ed"
+path = "src/read_dataset_m3ed.rs"
+
+[[bin]]
+name = "read_dataset_rvt"
+path = "src/read_dataset_rvt.rs"
+
+[[bin]]
+name = "read_dataset_npy"
+path = "src/read_dataset_npy.rs"
+
+[[bin]]
+name = "read_dataset_npz"
+path = "src/read_dataset_npz.rs"
+
+[[bin]]
+name = "read_dataset_rosbag"
+path = "src/read_dataset_rosbag.rs"
+
+[[bin]]
+name = "read_dataset_mcap"
+path = "src/read_dataset_mcap.rs"
+
+[[bin]]
+name = "read_dataset_db3"
+path = "src/read_dataset_db3.rs"
+
+[[bin]]
+name = "simulate_1"
+path = "src/simulate_1.rs"

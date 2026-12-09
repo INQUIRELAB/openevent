@@ -1,0 +1,76 @@
+{
+ "name": "poker-dvs",
+ "version": "v1",
+ "task": "classification",
+ "loader": "classification",
+ "status": "ok",
+ "blocker": null,
+ "registry": "poker-dvs",
+ "splits": {
+  "test": {
+   "registry": [
+    "test"
+   ]
+  }
+ },
+ "decode": {
+  "columns": "txyp",
+  "geometry": [
+   35,
+   35
+  ]
+ },
+ "clock": {
+  "time_unit": "us",
+  "evidence": null
+ },
+ "geometry": {
+  "value": [
+   35,
+   35
+  ],
+  "evidence": {
+   "source": "Tonic 1.7 (secondary loader) tonic/datasets/pokerdvs.py",
+   "quote": "sensor_size = (35, 35, 2)"
+  }
+ },
+ "polarity": {
+  "stored": "0/1",
+  "evidence": {
+   "source": "Tonic 1.7 (secondary loader) tonic/datasets/pokerdvs.py",
+   "quote": "dtype t, x, y, p int"
+  }
+ },
+ "labels": {
+  "source": "archive member folder",
+  "member": "pips_test/(?P<label>cl|he|di|sp)/\\d+\\.npy",
+  "classes": [
+   "cl",
+   "he",
+   "di",
+   "sp"
+  ],
+  "names": [
+   "clubs",
+   "hearts",
+   "diamonds",
+   "spades"
+  ],
+  "evidence": {
+   "source": "Tonic 1.7 (secondary loader) tonic/datasets/pokerdvs.py",
+   "quote": "classes = [\"cl\", \"he\", \"di\", \"sp\"]"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "http://www2.imse-cnm.csic.es/caviar/POKERDVS.html",
+  "citation": "Serrano-Gotarredona and Linares-Barranco, Poker-DVS and MNIST-DVS. Their history, how they were made, and other details. Front. Neurosci. 9:481, 2015 (unverified)"
+ },
+ "unverified": [
+  "geometry, class order, time unit: only Tonic (secondary) was read; the publisher page refused the connection",
+  "citation"
+ ]
+}

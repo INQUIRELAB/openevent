@@ -1,0 +1,189 @@
+
+/* ===== Calm Studio page overrides. These rules come last and override the base layout. ===== */
+/* top bar: three headline numbers, three capture buttons, Details, More */
+#srcBtn .lab{display:none}
+.btn kbd{display:none}
+.actions #ringMB{display:none}
+#btnTheme,#btnHelp{display:none}
+#headline{display:flex;align-items:center;flex:0 1 auto;min-width:0;overflow-x:auto;scrollbar-width:thin}
+.hn{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 12px;border:0;border-left:1px solid var(--line);background:transparent;color:var(--ink2);font:500 12.5px/1 var(--font);white-space:nowrap;flex:none}
+.hn:first-child{border-left:0}
+.hn:hover{background:var(--hover);color:var(--ink)}
+.hn b{font:500 14px/1 var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}
+.hn .sq{width:8px;height:8px;background:currentColor;flex:none}
+#hnLoss b{font:600 12.5px/1 var(--font)}
+.hn.ok,.hn.ok b{color:var(--ok)}.hn.warn,.hn.warn b{color:var(--warn)}.hn.bad,.hn.bad b{color:var(--bad)}
+#top:has(#sysChip:not([hidden])) #hnLoss{display:none}
+#btnInsp{display:inline-flex;padding:0 11px}
+#wWrap{flex:0 1 330px}#wWrap .lab{width:auto;white-space:nowrap}
+#btnInsp .t{font:500 13px/1 var(--font)}
+#revTop{display:none}
+@media (max-height:780px){#revTop{display:inline-flex}}
+@media (max-width:1199px){#headline{display:none}#btnInsp .t{display:none}#btnInsp{padding:0 9px}}
+@media (max-width:700px){#btnMore{display:none}}
+
+/* view bar: View, Noise, Setup, and the one slider */
+#modeSeg,#xmodeBtn,#themeBtn,#isoBtn{display:none!important}
+#modeBtn{display:inline-flex!important}
+.vbar{gap:8px}
+.vbar .vlab,#presetBtn .plab{color:var(--ink2);font:500 11.5px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase}
+#modeBtnTxt,#noiseBtnTxt,#presetName{font-weight:600}
+#noiseBtn[aria-expanded=true],#modeBtn[aria-expanded=true]{background:var(--accfill);border-color:var(--acc)}
+#noiseBtn.cust #noiseBtnTxt{color:var(--warn)}
+@container vc (max-width:1080px){.vbar .vlab{display:none}#noiseBtn::before{content:"Noise";color:var(--ink2);font:500 11.5px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase}}
+@container vc (max-width:640px){#presetBtn{display:none}}
+
+/* picture tools: five icons and a More menu */
+#toolMore{border-top:1px solid var(--line)}
+.menu .mi{align-items:flex-start}
+.menu .mi::before{margin-top:5px}
+.menu .mi .mt{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.menu .mi .md{font:400 12px/1.35 var(--font);color:var(--ink2);white-space:normal}
+.menu .mi[disabled]{opacity:.45;pointer-events:none}
+.menu{max-width:min(380px,calc(100vw - 16px))}
+
+/* Details panel */
+#cRate>header{gap:8px}
+#cRate>header .seg{display:none}
+#scaleBtn{margin-left:auto;gap:5px;height:24px;padding:0 6px 0 8px;font:500 11.5px/1 var(--mono);color:var(--ink2)}
+#scaleBtn svg{width:12px;height:12px}
+#insp .crow .lab,#insp .slw .lab{width:96px}
+#insp .gleg i{white-space:normal}
+#cTech .m .lab{text-transform:none;letter-spacing:0;font:500 12px/1.2 var(--font)}
+#cTech>header .lab{text-transform:uppercase}
+#lgErc,#lgErcL{display:none}
+#cLedger.erc #lgErc,#cLedger.erc #lgErcL{display:block}
+.card .cx{margin-left:auto}
+.card>header .stat+.cx{margin-left:2px}
+.card>header .tgl{margin-left:auto}
+.card>header .tgl+.cx{margin-left:2px}
+
+/* timeline: transport, one Loop control, one Speed control */
+.tgrp.ab,.speed{position:relative}
+.tlpop{position:absolute;bottom:calc(100% + 10px);left:0;z-index:36;width:320px;background:var(--panel);border:1px solid var(--line2);box-shadow:var(--shadow);padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;white-space:normal}
+.tlpop.right{left:auto;right:0}
+.tlpop p{margin:0;color:var(--ink2);font:400 12.5px/1.4 var(--font)}
+.tlpop .lrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tlpop .lrow .btn{flex:none}
+.tlpop .read{font:500 12px/1.3 var(--mono);color:var(--ink)}
+.tlpop .spcap{display:flex;justify-content:space-between;font:500 11px var(--mono);color:var(--ink2)}
+#loopBtn[aria-expanded=true],#speedBtn[aria-expanded=true]{background:var(--accfill);border-color:var(--acc)}
+#loopWrap #tClr,#loopWrap #tLoop .t{display:inline-flex!important}
+#loopWrap #tLoop{padding:0 9px}
+#speedBtn{gap:8px;height:32px}
+#speedBtn .lab{font-size:11.5px}
+#speedBtn .num{font-size:15px;color:var(--ink)}
+#speedBtn .sub{font:500 11.5px var(--mono);color:var(--ink2)}
+#speedBtn .sub.warn{color:var(--warn)}
+#speedPop{width:360px}
+#speedPop .spwrap{width:100%}
+#speedPop .sl{width:100%!important;display:block!important}
+#speedPop .sticks{display:block!important}
+#speedPop #spReal{align-self:flex-start;display:inline-flex!important}
+#speedPop #spReal .t{display:inline!important}#speedPop #spReal .t2{display:none!important}
+#speedPop .sticks button.mid{display:block!important}
+#speedPop .sticks button[data-v="0.01"]{display:block!important}
+#speedPop .sticks button .l1{display:inline}#speedPop .sticks button .l2{display:none}
+@container tl (max-width:1060px){#loopBtn .t{display:inline}}
+@container tl (max-width:900px){#loopBtn .t{display:none}#loopBtn{padding:0 9px}#speedBtn .lab{display:none}}
+@container tl (max-width:790px){.speed{display:flex}#speedBtn .sub{display:none}}
+.speed.off #speedBtn{opacity:.55}
+
+/* views page */
+.vwhead #vwSim:not(.sim),.vwhead #vwSt.ok{display:none}
+.vwhead #vwFps:not(.warn){display:none}
+.vwhead .vwsub{color:var(--ink2)}
+.rset .rk{display:none}
+.rset .step{border-color:transparent}
+.rset .step button{color:var(--ink2)}
+.rep:hover .rset .step,.rep:focus-within .rset .step{border-color:var(--line2)}
+.rep:hover .rset .step button,.rep:focus-within .rset .step button{color:var(--ink)}
+.rep{position:relative}
+.rep .rf{position:absolute;left:0;right:0;bottom:0;height:24px;border-top:0;background:color-mix(in srgb,var(--panel) 90%,transparent);opacity:0;transition:opacity .12s;pointer-events:none}
+.rep:hover .rf,.rep:focus-within .rf{opacity:1}
+.vwgrid.nofoot .rf{display:flex}
+@media (hover:none){.rset .step{border-color:var(--line2)}.rep .rf{opacity:1}}
+.vwkey{display:inline-flex;align-items:center;gap:14px;font:500 12px var(--mono);color:var(--ink2);white-space:nowrap}
+.vwkey i{display:inline-block;width:9px;height:9px;margin-right:6px;vertical-align:-1px}
+@container (max-width:900px){.vwkey{display:none}}
+@media (max-width:1199px){.vwkey{display:none}}
+
+/* list screens */
+.rcols{--rc:24px 72px minmax(160px,1fr) 70px 80px 76px 166px}
+.rcols .cp{display:none}
+@media (max-width:1199px){.rcols{--rc:24px 72px minmax(150px,1fr) 70px 130px}.rcols .ce{display:none}}
+@media (max-width:700px){.rcols{--rc:20px 56px minmax(0,1fr) 112px}}
+.store .meter{width:110px}
+
+/* noise control: the popover under the Noise button and the Noise tab in Settings share these */
+.noisectl{display:flex;flex-direction:column}
+.nrad{display:grid;grid-template-columns:16px 1fr;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;position:relative}
+.nrad input{appearance:none;-webkit-appearance:none;width:16px;height:16px;border:1px solid var(--line2);background:transparent;margin:2px 0 0;cursor:pointer;display:grid;place-items:center}
+.nrad input::after{content:"";width:8px;height:8px;background:var(--acc);transform:scale(0);transition:transform .08s}
+.nrad input:checked{border-color:var(--acc)}
+.nrad input:checked::after{transform:scale(1)}
+.nrad input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.nrad .nt{display:flex;flex-direction:column;gap:2px}
+.nrad .nt b{font:600 13px/1.25 var(--font)}
+.nrad .nt span{font:400 12.5px/1.4 var(--font);color:var(--ink2)}
+.nrad:hover{background:var(--hover)}
+.nlearn{display:flex;flex-direction:column;gap:8px;padding:12px 0 2px}
+.nlearn .nrow{display:flex;gap:8px;align-items:center}
+.nlearn .nhint,.nlearn .nres span{margin:0;font:400 12.5px/1.4 var(--font);color:var(--ink2)}
+.nlearn .nres{display:flex;flex-direction:column;gap:2px}
+.nlearn .nres b{font:500 14px/1.3 var(--mono);color:var(--ink)}
+.nbar{height:4px;background:var(--line2);position:relative}
+.nbar i{position:absolute;left:0;top:0;bottom:0;background:var(--acc);width:0}
+.npop{position:fixed;z-index:61;width:380px;max-width:calc(100vw - 16px);background:var(--panel);border:1px solid var(--line2);box-shadow:var(--shadow);padding:2px 14px 12px}
+.npop .nfoot{display:flex;flex-direction:column;gap:4px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font:400 12.5px/1.4 var(--font);color:var(--ink2);align-items:flex-start}
+.npop .nrad:first-child{border-top:0}
+
+/* settings */
+#spanel .tabs{overflow-x:auto;scrollbar-width:none}
+#spanel .tabs button{flex:1 0 auto;padding:0 12px}
+.sec>header .lab{font-size:11.5px}
+.cpick{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 12px}
+.cpick .cp{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 11px;border:1px solid var(--line2);background:transparent;font:500 12.5px/1 var(--font)}
+.cpick .cp small{font:500 11.5px var(--mono);color:var(--ink2)}
+.cpick .cp[aria-pressed=true]{background:var(--accfill);border-color:var(--acc)}
+.cpick .cp:hover{background:var(--hover)}
+details.disc{margin:0 0 12px}
+details.disc>summary{cursor:pointer;font:500 13px var(--font);color:var(--acc);padding:6px 0;list-style:none}
+details.disc>summary::-webkit-details-marker{display:none}
+details.disc>summary::before{content:"+";display:inline-block;width:14px;font:500 13px var(--mono)}
+details.disc[open]>summary::before{content:"\2212"}
+.fld.row2{grid-template-columns:140px 1fr}
+@media (max-width:700px){.fld.row2{grid-template-columns:110px 1fr}#spanel .tabs button{padding:0 10px}.npop{left:8px!important;right:8px;width:auto}}
+
+.gkey{flex-wrap:wrap;gap:4px 14px}
+
+.tgrp.ab{margin-left:6px}
+
+/* ===== calm page refinements ===== */
+/* top-bar chips shrink with an ellipsis instead of running over the capture buttons; under 1500 px the free-disk headline gives way to a chip */
+#chips{flex:0 1 auto;min-width:0;overflow:hidden}
+#chips .stat{flex:0 1 auto;min-width:0;overflow:hidden}
+#chips .stat b,#chips .stat .num{min-width:0;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:1499px){#top:has(#chips>.stat:not([hidden])) #hnDisk{display:none}}
+/* Learn noise: the button itself fills like a bar while it learns */
+.btn.learning{background:linear-gradient(90deg,var(--accfill) var(--np,0%),transparent var(--np,0%));border-color:var(--acc)}
+/* Advanced rows: one plain line under the row */
+.fld .ds{grid-column:1/-1;margin:-6px 0 6px;font:400 12px/1.4 var(--font);color:var(--ink2)}
+/* replay header and the Time shown value on a phone */
+.rhead .rname{min-width:0;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:700px){#wWrap .lab{display:none}.rhead .btn .t,.rhead .rmeta{display:none}.rhead .btn{padding:0 9px}}
+@media (max-width:700px){#chips .stat{padding:0 7px;gap:5px;font-size:11px;letter-spacing:0}}
+@media (max-width:700px){
+  #top:has(#sysChip:not([hidden])) #trigChip{display:none}
+  .vbanner{flex-wrap:wrap;row-gap:6px}.vbanner span{order:3;flex:1 1 100%}.vbanner .btn{margin-left:auto}
+  .fld.nov{grid-template-columns:1fr;gap:4px}.fld.nov .seg{justify-self:stretch}.fld.nov .seg button{flex:1 1 auto;padding:0 6px}
+}
+@media (max-width:700px){.lb{grid-template-columns:minmax(0,1fr);overflow:auto}.lb .lim{padding:10px}.lb .lim img{width:100%}.lb pre{max-height:150px}}
+/* longer rate units in the Details panel: the ON and OFF numbers get their own width and never wrap */
+.srow{grid-template-columns:34px 1fr auto}
+.srow .num{white-space:nowrap}
+#cMeters .m .sub,#insp .gleg b{white-space:normal}
+#insp #thrVal{width:auto;min-width:64px;white-space:nowrap}
+/* a long unit (k events/s) gets a wider value box */
+.fld.wide{grid-template-columns:140px 1fr 150px 26px}
+@media (max-width:700px){.fld.wide{grid-template-columns:1fr 150px 26px}.fld.wide .nm{grid-column:1/-1}}

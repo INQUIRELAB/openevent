@@ -1,0 +1,78 @@
+{
+ "name": "vpr",
+ "version": "v1",
+ "task": "place recognition",
+ "loader": "places",
+ "status": "ok",
+ "blocker": null,
+ "registry": "vpr",
+ "splits": {
+  "night": {
+   "registry": [
+    "night"
+   ],
+   "events": "dvs_vpr_2020-04-27-18-13-29.bag",
+   "gps": "20200427_181204-night_concat.nmea",
+   "gps_offset_ns": 1587975221100000000,
+   "count": 1
+  }
+ },
+ "decode": {
+  "timestamp_unit": "ns"
+ },
+ "clock": {
+  "time_unit": "ns",
+  "stored": "event t is the dvs_msgs/Event ts of /dvs/events in Unix nanoseconds; GPS fixes are whole seconds after the first NMEA sentence of the dashcam log",
+  "join": "a fix at s seconds lies at s + video_beginning on the event clock, the mapping the publisher notebook applies before matching windows to fixes",
+  "evidence": {
+   "source": "https://github.com/Tobias-Fischer/ensemble-event-vpr/blob/master/correspondence_event_camera_frame_camera.py",
+   "quote": "night: 1587975221.10"
+  }
+ },
+ "geometry": {
+  "value": [
+   346,
+   260
+  ],
+  "evidence": {
+   "source": "the ROS EventArray width and height in dvs_vpr_2020-04-27-18-13-29.bag"
+  }
+ },
+ "polarity": {
+  "stored": "dvs_msgs/Event polarity"
+ },
+ "labels": {
+  "classes": [],
+  "fields": [
+   "t",
+   "latitude",
+   "longitude",
+   "gps_seconds"
+  ],
+  "source": "RMC, GGA and GLL sentences of the dashcam NMEA log, kept by the publisher rule: both coordinates change and the fix moves more than 0.0001 degrees",
+  "evidence": {
+   "source": "https://github.com/Tobias-Fischer/ensemble-event-vpr/blob/master/read_gps.py"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://zenodo.org/records/4302805",
+  "citation": "Fischer, Milford, Event-Based Visual Place Recognition With Ensembles of Temporal Windows, RA-L 2020 (unverified)"
+ },
+ "unverified": [
+  "the 120 ms window is one of the publisher fixed windows (44 to 140 ms), picked by the SDK",
+  "hot pixels listed in dvs_vpr_2020-04-27-18-13-29_hot_pixels.txt are kept",
+  "only the night traverse is profiled; the other five bags are 12.5 to 16.9 GB each",
+  "the night split fetches the whole night registry group, so the 250 MB dashcam mp4 comes with the bag"
+ ],
+ "window": {
+  "value": 120000000,
+  "evidence": {
+   "source": "https://github.com/Tobias-Fischer/ensemble-event-vpr/blob/master/Brisbane%20Event%20VPR.ipynb",
+   "quote": "fixed_event_subfolder_preview = t_120"
+  }
+ }
+}

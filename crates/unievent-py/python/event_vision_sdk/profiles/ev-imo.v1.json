@@ -1,0 +1,60 @@
+{
+ "name": "ev-imo",
+ "version": "v1",
+ "task": "motion segmentation",
+ "loader": "segmentation",
+ "status": "ok",
+ "blocker": null,
+ "registry": "ev-imo",
+ "splits": {
+  "eval_box": {
+   "registry": [
+    "eval_box_npz"
+   ],
+   "member": "eval/box/npz/seq_\\d+\\.npz",
+   "count": 6
+  }
+ },
+ "decode": {},
+ "clock": {
+  "time_unit": "us",
+  "stored": "float32 seconds in events[:, 0]; seconds with 6 decimals in the meta frames ts",
+  "conversion": "rounded to the nearest microsecond; a sequence where rounding merges two distinct stored event times is refused",
+  "evidence": {
+   "source": "https://better-flow.github.io/evimo/docs/ground-truth-format.html",
+   "measured": "seq_00: largest offset from a whole microsecond 0.0596 us; 1644242 distinct stored times, 1644242 after rounding"
+  }
+ },
+ "geometry": {
+  "value": [
+   346,
+   260
+  ],
+  "evidence": {
+   "source": "meta res_x 260, res_y 346 and mask shape (68, 260, 346) in eval/box/npz/seq_00.npz"
+  }
+ },
+ "polarity": {
+  "stored": "0/1 as float32 in events[:, 3]",
+  "evidence": null
+ },
+ "labels": {
+  "classes": [],
+  "source": "mask and depth arrays of each npz, one per meta frame, returned as stored"
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://better-flow.github.io/evimo/",
+  "citation": "Mitrokhin et al., EV-IMO, IROS 2019 (unverified)"
+ },
+ "unverified": [
+  "the 50 ms window is the SDK's choice, not a publisher protocol",
+  "the meaning of the stored mask values is not read from the publisher page"
+ ],
+ "window": {
+  "value": 50000
+ }
+}

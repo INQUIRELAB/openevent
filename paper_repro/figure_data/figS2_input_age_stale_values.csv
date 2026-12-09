@@ -1,0 +1,74 @@
+panel,label,value,source,field
+a,ALL RVT-T 40ms_loss_AP,4.0341,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.ALL:RVT-T
+a,ALL RVT-S 40ms_loss_AP,4.6057,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.ALL:RVT-S
+a,ALL RVT-B 40ms_loss_AP,5.2285,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.ALL:RVT-B
+a,ALL LEOD-RVT-S 40ms_loss_AP,5.2816,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.ALL:LEOD-S
+a,ALL S5-ViT-S 40ms_loss_AP,5.5773,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.ALL:S5-S
+a,ALL S5-ViT-B 40ms_loss_AP,5.8283,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.ALL:S5-B
+a,ALL SAST 40ms_loss_AP,5.6079,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.ALL:SAST
+a,ALL SAST-CB 40ms_loss_AP,5.1279,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.ALL:SAST-CB
+a,Q4 RVT-T 40ms_loss_AP,7.7598,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.Q4:RVT-T
+a,Q4 RVT-S 40ms_loss_AP,9.4685,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.Q4:RVT-S
+a,Q4 RVT-B 40ms_loss_AP,9.5924,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.Q4:RVT-B
+a,Q4 LEOD-RVT-S 40ms_loss_AP,9.3564,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.Q4:LEOD-S
+a,Q4 S5-ViT-S 40ms_loss_AP,10.9995,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.Q4:S5-S
+a,Q4 S5-ViT-B 40ms_loss_AP,11.3913,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.Q4:S5-B
+a,Q4 SAST 40ms_loss_AP,11.3409,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.Q4:SAST
+a,Q4 SAST-CB 40ms_loss_AP,10.1348,1mpx_input_age_40ms_shift_120 (Note 2),loss_mpx.AP.Q4:SAST-CB
+b,RVT-T Gen1 ALL recovery_pct,82.2,gen1_query_time_recovery_470 (Note 2),cohorts.ALL.detectors.RVT-T.recovery_pct
+b,RVT-S Gen1 ALL recovery_pct,98.4,gen1_query_time_recovery_470 (Note 2),cohorts.ALL.detectors.RVT-S.recovery_pct
+b,RVT-B Gen1 ALL recovery_pct,93.0,gen1_query_time_recovery_470 (Note 2),cohorts.ALL.detectors.RVT-B.recovery_pct
+b,LEOD-RVT-S Gen1 ALL recovery_pct,89.5,gen1_query_time_recovery_470 (Note 2),cohorts.ALL.detectors.LEOD-RVT-S.recovery_pct
+b,LEOD-RVT-B Gen1 ALL recovery_pct,93.7,gen1_query_time_recovery_470 (Note 2),cohorts.ALL.detectors.LEOD-RVT-B.recovery_pct
+b,S5-ViT-S Gen1 ALL recovery_pct,91.3,gen1_query_time_recovery_470 (Note 2),cohorts.ALL.detectors.S5-ViT-S.recovery_pct
+b,S5-ViT-B Gen1 ALL recovery_pct,90.4,gen1_query_time_recovery_470 (Note 2),cohorts.ALL.detectors.S5-ViT-B.recovery_pct
+c,p90_cap_class1 50 ms certified,7,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.50.certified
+c,p90_cap_class1 50 ms reversed,7,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.50.reversed
+c,p90_cap_class1 50 ms unresolved,1,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.50.unresolved
+c,p90_cap_class1 100 ms certified,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.100.certified
+c,p90_cap_class1 100 ms reversed,15,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.100.reversed
+c,p90_cap_class1 100 ms unresolved,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.100.unresolved
+c,p90_cap_class1 200 ms certified,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.200.certified
+c,p90_cap_class1 200 ms reversed,15,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.200.reversed
+c,p90_cap_class1 200 ms unresolved,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.200.unresolved
+c,p90_cap_class1 250 ms certified,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.250.certified
+c,p90_cap_class1 250 ms reversed,15,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.250.reversed
+c,p90_cap_class1 250 ms unresolved,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.250.unresolved
+c,p90_cap_class1 500 ms certified,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.500.certified
+c,p90_cap_class1 500 ms reversed,15,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.500.reversed
+c,p90_cap_class1 500 ms unresolved,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class1.500.unresolved
+c,p90_cap_class2 50 ms certified,7,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.50.certified
+c,p90_cap_class2 50 ms reversed,6,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.50.reversed
+c,p90_cap_class2 50 ms unresolved,2,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.50.unresolved
+c,p90_cap_class2 100 ms certified,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.100.certified
+c,p90_cap_class2 100 ms reversed,11,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.100.reversed
+c,p90_cap_class2 100 ms unresolved,4,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.100.unresolved
+c,p90_cap_class2 200 ms certified,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.200.certified
+c,p90_cap_class2 200 ms reversed,15,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.200.reversed
+c,p90_cap_class2 200 ms unresolved,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.200.unresolved
+c,p90_cap_class2 250 ms certified,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.250.certified
+c,p90_cap_class2 250 ms reversed,15,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.250.reversed
+c,p90_cap_class2 250 ms unresolved,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.250.unresolved
+c,p90_cap_class2 500 ms certified,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.500.certified
+c,p90_cap_class2 500 ms reversed,15,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.500.reversed
+c,p90_cap_class2 500 ms unresolved,0,"1mpx_chord_manski_bounds_120 (Table S10, Note 7)",results.p90_cap_class2.500.unresolved
+d,rel_chunk <0.1s recall_pct,93.32,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rel_chunk.<0.1s
+d,rel_chunk 0.1-0.5s recall_pct,58.15,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rel_chunk.0.1-0.5s
+d,rel_chunk 0.5-1.0s recall_pct,45.76,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rel_chunk.0.5-1.0s
+d,rel_chunk >1.0s_combined recall_pct,39.51,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rel_chunk.>1.0s_combined
+d,rolling_500ms <0.1s recall_pct,93.97,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rolling_500ms.<0.1s
+d,rolling_500ms 0.1-0.5s recall_pct,61.68,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rolling_500ms.0.1-0.5s
+d,rolling_500ms 0.5-1.0s recall_pct,50.44,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rolling_500ms.0.5-1.0s
+d,rolling_500ms >1.0s_combined recall_pct,37.13,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rolling_500ms.>1.0s_combined
+d,rad_tau0p25_ncr <0.1s recall_pct,93.34,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rad_tau0p25_ncr.<0.1s
+d,rad_tau0p25_ncr 0.1-0.5s recall_pct,59.01,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rad_tau0p25_ncr.0.1-0.5s
+d,rad_tau0p25_ncr 0.5-1.0s recall_pct,48.54,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rad_tau0p25_ncr.0.5-1.0s
+d,rad_tau0p25_ncr >1.0s_combined recall_pct,37.88,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.rad_tau0p25_ncr.>1.0s_combined
+d,stateless_s5 <0.1s recall_pct,89.39,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.stateless_s5.<0.1s
+d,stateless_s5 0.1-0.5s recall_pct,45.33,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.stateless_s5.0.1-0.5s
+d,stateless_s5 0.5-1.0s recall_pct,40.94,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.stateless_s5.0.5-1.0s
+d,stateless_s5 >1.0s_combined recall_pct,29.58,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.stateless_s5.>1.0s_combined
+d,dc_excl_0p10_ncr <0.1s recall_pct,51.68,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.<0.1s
+d,dc_excl_0p10_ncr 0.1-0.5s recall_pct,23.77,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.0.1-0.5s
+d,dc_excl_0p10_ncr 0.5-1.0s recall_pct,19.96,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.0.5-1.0s
+d,dc_excl_0p10_ncr >1.0s_combined recall_pct,14.88,"1mpx_silence_age_recall_s5vit_s (Table S9, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.>1.0s_combined

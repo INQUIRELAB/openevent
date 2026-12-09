@@ -1,0 +1,41 @@
+[package]
+name = "unievent-open"
+description = "One opener for every event file: content detection and a checked whole-file decode per format"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "prophesee", "aedat", "hdf5", "decoder"]
+categories = ["computer-vision", "parser-implementations"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+serde_json = "1"
+sha2 = "0.10"
+libloading = "0.8"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+unievent-core = { workspace = true }
+unievent-evidence = { path = "../unievent-evidence", features = ["std"] }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-raw = { workspace = true }
+unievent-repr = { workspace = true }
+unievent-stream = { workspace = true, features = ["std"] }
+unievent-aedat = { workspace = true }
+unievent-hdf5 = { workspace = true }
+unievent-datasets = { path = "../unievent-datasets" }
+unievent-contract = { path = "../unievent-contract" }
+unievent-record = { path = "../unievent-record" }
+unievent-backend-genx320 = { path = "../unievent-backend-genx320" }
+unievent-backend = { path = "../unievent-backend" }
+unievent-backend-synthetic = { path = "../unievent-backend-synthetic" }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization", "Win32_Storage_FileSystem", "Win32_System_JobObjects", "Win32_System_Threading"] }
+
+[package.metadata.release]
+publish = true

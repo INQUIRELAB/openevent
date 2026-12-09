@@ -1,0 +1,2360 @@
+{
+ "dataset": "Prophesee Gen1 automotive detection",
+ "split": "official test",
+ "n_stems": 470,
+ "shared_parent": "17-04-04_11-00-13",
+ "shared_parent_note": "This parent recording also appears in the official train split; its 5 test stems are kept in the 470-stem population and dropped in the 465-stem sensitivity population.",
+ "n_stems_shared_parent": 5,
+ "stems": [
+  {
+   "stem": "17-04-04_11-00-13_cut_15_122500000_182500000",
+   "parent": "17-04-04_11-00-13",
+   "shared_parent_with_train": true
+  },
+  {
+   "stem": "17-04-04_11-00-13_cut_15_183500000_243500000",
+   "parent": "17-04-04_11-00-13",
+   "shared_parent_with_train": true
+  },
+  {
+   "stem": "17-04-04_11-00-13_cut_15_244500000_304500000",
+   "parent": "17-04-04_11-00-13",
+   "shared_parent_with_train": true
+  },
+  {
+   "stem": "17-04-04_11-00-13_cut_15_500000_60500000",
+   "parent": "17-04-04_11-00-13",
+   "shared_parent_with_train": true
+  },
+  {
+   "stem": "17-04-04_11-00-13_cut_15_61500000_121500000",
+   "parent": "17-04-04_11-00-13",
+   "shared_parent_with_train": true
+  },
+  {
+   "stem": "17-04-11_15-13-23_122500000_182500000",
+   "parent": "17-04-11_15-13-23",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-11_15-13-23_244500000_304500000",
+   "parent": "17-04-11_15-13-23",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-11_15-13-23_500000_60500000",
+   "parent": "17-04-11_15-13-23",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-11_15-13-23_61500000_121500000",
+   "parent": "17-04-11_15-13-23",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-12_19-21-02_122500000_182500000",
+   "parent": "17-04-12_19-21-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-12_19-21-02_244500000_304500000",
+   "parent": "17-04-12_19-21-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-12_19-21-02_305500000_365500000",
+   "parent": "17-04-12_19-21-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-12_19-21-02_366500000_426500000",
+   "parent": "17-04-12_19-21-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-12_19-21-02_427500000_487500000",
+   "parent": "17-04-12_19-21-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-12_19-21-02_500000_60500000",
+   "parent": "17-04-12_19-21-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-12_19-21-02_61500000_121500000",
+   "parent": "17-04-12_19-21-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1037500000_1097500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1098500000_1158500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1159500000_1219500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1220500000_1280500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_122500000_182500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1281500000_1341500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1342500000_1402500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1403500000_1463500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1464500000_1524500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1525500000_1585500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1586500000_1646500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1647500000_1707500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1708500000_1768500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1769500000_1829500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1830500000_1890500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_183500000_243500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1891500000_1951500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_1952500000_2012500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2013500000_2073500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2074500000_2134500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2135500000_2195500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2196500000_2256500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2257500000_2317500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2318500000_2378500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2379500000_2439500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2440500000_2500500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_244500000_304500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2501500000_2561500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2562500000_2622500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2623500000_2683500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2684500000_2744500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2745500000_2805500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2806500000_2866500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2867500000_2927500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2928500000_2988500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_2989500000_3049500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3050500000_3110500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_305500000_365500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3111500000_3171500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3172500000_3232500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3233500000_3293500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3294500000_3354500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3355500000_3415500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3416500000_3476500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3477500000_3537500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3538500000_3598500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3599500000_3659500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3660500000_3720500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_366500000_426500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3721500000_3781500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3782500000_3842500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3843500000_3903500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3904500000_3964500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_3965500000_4025500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4026500000_4086500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4087500000_4147500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4148500000_4208500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4209500000_4269500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4270500000_4330500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_427500000_487500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4331500000_4391500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4392500000_4452500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4453500000_4513500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4514500000_4574500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4575500000_4635500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4636500000_4696500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4697500000_4757500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4758500000_4818500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4819500000_4879500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4880500000_4940500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_488500000_548500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_4941500000_5001500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_500000_60500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_5002500000_5062500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_5063500000_5123500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_5185500000_5245500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_5246500000_5306500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_549500000_609500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_610500000_670500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_61500000_121500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_671500000_731500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_732500000_792500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_793500000_853500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_854500000_914500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_915500000_975500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-13_15-05-43_976500000_1036500000",
+   "parent": "17-04-13_15-05-43",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_122500000_182500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_183500000_243500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_244500000_304500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_305500000_365500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_366500000_426500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_427500000_487500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_488500000_548500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_500000_60500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_549500000_609500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_610500000_670500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_61500000_121500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_671500000_731500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_732500000_792500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_793500000_853500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_854500000_914500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_14-59-17_976500000_1036500000",
+   "parent": "17-04-14_14-59-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_15-29-53_122500000_182500000",
+   "parent": "17-04-14_15-29-53",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_15-29-53_500000_60500000",
+   "parent": "17-04-14_15-29-53",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-14_15-29-53_61500000_121500000",
+   "parent": "17-04-14_15-29-53",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1037500000_1097500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1098500000_1158500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1159500000_1219500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1220500000_1280500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_122500000_182500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1281500000_1341500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1342500000_1402500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1403500000_1463500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1464500000_1524500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1525500000_1585500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1586500000_1646500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1647500000_1707500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1708500000_1768500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1769500000_1829500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_183500000_243500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1891500000_1951500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_1952500000_2012500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2013500000_2073500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2074500000_2134500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2135500000_2195500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2196500000_2256500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2257500000_2317500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2318500000_2378500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2379500000_2439500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2440500000_2500500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_244500000_304500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2501500000_2561500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2562500000_2622500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2623500000_2683500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2684500000_2744500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2745500000_2805500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2806500000_2866500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2867500000_2927500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2928500000_2988500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_2989500000_3049500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_3050500000_3110500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_305500000_365500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_3111500000_3171500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_366500000_426500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_427500000_487500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_488500000_548500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_500000_60500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_549500000_609500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_610500000_670500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_61500000_121500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_671500000_731500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_732500000_792500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_793500000_853500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_854500000_914500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_915500000_975500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_06-54-28_976500000_1036500000",
+   "parent": "17-04-21_06-54-28",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1037500000_1097500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1098500000_1158500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1159500000_1219500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1220500000_1280500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_122500000_182500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1281500000_1341500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1342500000_1402500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1403500000_1463500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1464500000_1524500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1525500000_1585500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1586500000_1646500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1647500000_1707500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1708500000_1768500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1769500000_1829500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1830500000_1890500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_183500000_243500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1891500000_1951500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_1952500000_2012500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2013500000_2073500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2074500000_2134500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2135500000_2195500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2196500000_2256500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2257500000_2317500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2318500000_2378500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2379500000_2439500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2440500000_2500500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_244500000_304500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2501500000_2561500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2562500000_2622500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2623500000_2683500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2684500000_2744500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2745500000_2805500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2806500000_2866500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2867500000_2927500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2928500000_2988500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_2989500000_3049500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3050500000_3110500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_305500000_365500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3111500000_3171500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3172500000_3232500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3233500000_3293500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3294500000_3354500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3355500000_3415500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3416500000_3476500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3477500000_3537500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3538500000_3598500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3599500000_3659500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3660500000_3720500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3721500000_3781500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_3782500000_3842500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_427500000_487500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_488500000_548500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_500000_60500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_549500000_609500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_610500000_670500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_61500000_121500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_671500000_731500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_732500000_792500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_793500000_853500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_854500000_914500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_915500000_975500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-04-21_09-48-10_976500000_1036500000",
+   "parent": "17-04-21_09-48-10",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-06-97_12-14-33_122500000_182500000",
+   "parent": "17-06-97_12-14-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-06-97_12-14-33_244500000_304500000",
+   "parent": "17-06-97_12-14-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-06-97_12-14-33_305500000_365500000",
+   "parent": "17-06-97_12-14-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-06-97_12-14-33_366500000_426500000",
+   "parent": "17-06-97_12-14-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-06-97_12-14-33_427500000_487500000",
+   "parent": "17-06-97_12-14-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-06-97_12-14-33_500000_60500000",
+   "parent": "17-06-97_12-14-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-06-97_12-14-33_61500000_121500000",
+   "parent": "17-06-97_12-14-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_1037500000_1097500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_1098500000_1158500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_1159500000_1219500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_1220500000_1280500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_122500000_182500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_1281500000_1341500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_1342500000_1402500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_1403500000_1463500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_1464500000_1524500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_1525500000_1585500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_183500000_243500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_244500000_304500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_305500000_365500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_366500000_426500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_427500000_487500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_488500000_548500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_500000_60500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_549500000_609500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_610500000_670500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_61500000_121500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_671500000_731500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_732500000_792500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_793500000_853500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_854500000_914500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_915500000_975500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-07-20_976500000_1036500000",
+   "parent": "17-08-23_17-07-20",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_122500000_182500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_183500000_243500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_244500000_304500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_305500000_365500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_366500000_426500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_427500000_487500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_488500000_548500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_500000_60500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_549500000_609500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_610500000_670500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_61500000_121500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-35-58_671500000_731500000",
+   "parent": "17-08-23_17-35-58",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1037500000_1097500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1098500000_1158500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1159500000_1219500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1220500000_1280500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_122500000_182500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1281500000_1341500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1342500000_1402500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1403500000_1463500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1464500000_1524500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1525500000_1585500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1586500000_1646500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1647500000_1707500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1708500000_1768500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_1769500000_1829500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_183500000_243500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_244500000_304500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_305500000_365500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_366500000_426500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_427500000_487500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_488500000_548500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_549500000_609500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_610500000_670500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_61500000_121500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_671500000_731500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_732500000_792500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_793500000_853500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_854500000_914500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_915500000_975500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-23_17-50-46_976500000_1036500000",
+   "parent": "17-08-23_17-50-46",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_122500000_182500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_183500000_243500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_244500000_304500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_305500000_365500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_366500000_426500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_427500000_487500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_488500000_548500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_500000_60500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_549500000_609500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_610500000_670500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_61500000_121500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_671500000_731500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_732500000_792500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-08-24_15-42-17_793500000_853500000",
+   "parent": "17-08-24_15-42-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_122500000_182500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_244500000_304500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_305500000_365500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_366500000_426500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_427500000_487500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_488500000_548500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_500000_60500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_549500000_609500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_610500000_670500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_61500000_121500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_671500000_731500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_732500000_792500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-06_13-18-33_793500000_853500000",
+   "parent": "17-10-06_13-18-33",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_122500000_182500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_244500000_304500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_305500000_365500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_366500000_426500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_427500000_487500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_488500000_548500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_500000_60500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_549500000_609500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_610500000_670500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_61500000_121500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_671500000_731500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_732500000_792500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-11_16-10-39_793500000_853500000",
+   "parent": "17-10-11_16-10-39",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-10-47_122500000_182500000",
+   "parent": "17-10-12_16-10-47",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-10-47_244500000_304500000",
+   "parent": "17-10-12_16-10-47",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-10-47_305500000_365500000",
+   "parent": "17-10-12_16-10-47",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-10-47_366500000_426500000",
+   "parent": "17-10-12_16-10-47",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-10-47_427500000_487500000",
+   "parent": "17-10-12_16-10-47",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-10-47_488500000_548500000",
+   "parent": "17-10-12_16-10-47",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-10-47_500000_60500000",
+   "parent": "17-10-12_16-10-47",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-10-47_61500000_121500000",
+   "parent": "17-10-12_16-10-47",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1037500000_1097500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1098500000_1158500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1159500000_1219500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1220500000_1280500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_122500000_182500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1281500000_1341500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1342500000_1402500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1403500000_1463500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1464500000_1524500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1525500000_1585500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1586500000_1646500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1647500000_1707500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1708500000_1768500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1769500000_1829500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1830500000_1890500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_183500000_243500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1891500000_1951500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_1952500000_2012500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2013500000_2073500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2074500000_2134500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2135500000_2195500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2196500000_2256500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2257500000_2317500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2318500000_2378500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2379500000_2439500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2440500000_2500500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_244500000_304500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2501500000_2561500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2562500000_2622500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2623500000_2683500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2684500000_2744500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2745500000_2805500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2806500000_2866500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2867500000_2927500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2928500000_2988500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_2989500000_3049500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_3050500000_3110500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_305500000_365500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_3111500000_3171500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_3172500000_3232500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_3233500000_3293500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_366500000_426500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_427500000_487500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_488500000_548500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_500000_60500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_549500000_609500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_610500000_670500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_61500000_121500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_671500000_731500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_732500000_792500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_793500000_853500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_854500000_914500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_915500000_975500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-12_16-51-41_976500000_1036500000",
+   "parent": "17-10-12_16-51-41",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_1037500000_1097500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_1098500000_1158500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_1159500000_1219500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_1220500000_1280500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_122500000_182500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_1281500000_1341500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_1342500000_1402500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_1403500000_1463500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_1464500000_1524500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_1525500000_1585500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_1586500000_1646500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_183500000_243500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_244500000_304500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_305500000_365500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_366500000_426500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_427500000_487500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_488500000_548500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_500000_60500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_549500000_609500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_610500000_670500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_671500000_731500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_732500000_792500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_793500000_853500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_854500000_914500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_915500000_975500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_15-47-17_976500000_1036500000",
+   "parent": "17-10-18_15-47-17",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_1037500000_1097500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_1098500000_1158500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_1159500000_1219500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_1220500000_1280500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_122500000_182500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_1281500000_1341500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_1342500000_1402500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_1403500000_1463500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_183500000_243500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_244500000_304500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_305500000_365500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_366500000_426500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_427500000_487500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_488500000_548500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_500000_60500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_549500000_609500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_610500000_670500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_61500000_121500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_671500000_731500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_732500000_792500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_793500000_853500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_854500000_914500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_17-12-44_976500000_1036500000",
+   "parent": "17-10-18_17-12-44",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_18-24-24_122500000_182500000",
+   "parent": "17-10-18_18-24-24",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_18-24-24_244500000_304500000",
+   "parent": "17-10-18_18-24-24",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_18-24-24_305500000_365500000",
+   "parent": "17-10-18_18-24-24",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_18-24-24_500000_60500000",
+   "parent": "17-10-18_18-24-24",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "17-10-18_18-24-24_61500000_121500000",
+   "parent": "17-10-18_18-24-24",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "18-03-29_13-15-02_122500000_182500000",
+   "parent": "18-03-29_13-15-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "18-03-29_13-15-02_183500000_243500000",
+   "parent": "18-03-29_13-15-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "18-03-29_13-15-02_244500000_304500000",
+   "parent": "18-03-29_13-15-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "18-03-29_13-15-02_305500000_365500000",
+   "parent": "18-03-29_13-15-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "18-03-29_13-15-02_500000_60500000",
+   "parent": "18-03-29_13-15-02",
+   "shared_parent_with_train": false
+  },
+  {
+   "stem": "18-03-29_13-15-02_61500000_121500000",
+   "parent": "18-03-29_13-15-02",
+   "shared_parent_with_train": false
+  }
+ ]
+}

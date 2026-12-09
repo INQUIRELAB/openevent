@@ -1,0 +1,21 @@
+[package]
+name = "unievent-gpu"
+description = "Raw Prophesee EVT 3.0 and DAT words to the RVT stacked histogram on the GPU, with CUDA and NVRTC loaded at run time"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+keywords = ["event-camera", "prophesee", "cuda", "gpu", "neuromorphic"]
+categories = ["computer-vision", "multimedia::video"]
+include = ["/src/**", "/LICENSE-*"]
+
+[dependencies]
+libloading = "0.8"
+
+[dev-dependencies]
+unievent-corners = { path = "../unievent-corners" }
+
+[package.metadata.release]
+publish = true

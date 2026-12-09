@@ -1,0 +1,28 @@
+[package]
+name = "unievent-c"
+description = "C interface: one header (event_vision_sdk.h) with opaque handles over open, stream, read, write, convert and the loss ledger"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+include = ["/src/**", "/include/**", "/examples/**", "/build.rs", "/install.sh", "/cbindgen.toml", "/event_vision_sdk.pc.in", "/LICENSE-*"]
+
+[lib]
+name = "event_vision_sdk"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+unievent-core = { workspace = true }
+unievent-stream = { workspace = true }
+unievent-evidence = { path = "../unievent-evidence", features = ["std"] }
+unievent-evt = { workspace = true, features = ["alloc"] }
+unievent-raw = { workspace = true }
+unievent-aedat = { workspace = true }
+unievent-hdf5 = { workspace = true }
+unievent-open = { path = "../unievent-open" }
+
+[dev-dependencies]
+sha2 = "0.10"
+cbindgen = { version = "0.29", default-features = false }

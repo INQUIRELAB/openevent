@@ -1,0 +1,86 @@
+{
+ "name": "fred",
+ "version": "v1",
+ "task": "detection",
+ "loader": "detection",
+ "status": "ok",
+ "blocker": null,
+ "registry": "fred",
+ "splits": {
+  "train": {
+   "registry": [
+    "train"
+   ]
+  },
+  "test": {
+   "registry": [
+    "test"
+   ]
+  }
+ },
+ "decode": {},
+ "clock": {
+  "time_unit": "us",
+  "labels": "coordinates.txt time in seconds from recording start, rounded to microseconds",
+  "evidence": {
+   "source": "same README",
+   "quote": "time relative to the start of the recording in 'seconds.microseconds'"
+  }
+ },
+ "geometry": {
+  "value": [
+   1280,
+   720
+  ],
+  "evidence": {
+   "source": "read from the file header by ue.open (21/Event/events.hdf5)"
+  }
+ },
+ "polarity": {
+  "stored": "as decoded from the ECF HDF5",
+  "evidence": null
+ },
+ "labels": {
+  "source": "coordinates.txt per sequence: time: x1, y1, x2, y2, id, class",
+  "classes": [
+   "drone"
+  ],
+  "note": "v1 detects one class 'drone'; the drone model column is not used",
+  "evidence": {
+   "source": "https://github.com/miccunifi/FRED (README)",
+   "quote": "time: x1, y1, x2, y2, id, class"
+  }
+ },
+ "representation": {
+  "kind": "stacked_histogram",
+  "params": {
+   "bins": 10,
+   "window_us": 50000,
+   "downsample": 2
+  }
+ },
+ "source": {
+  "page": "https://github.com/miccunifi/FRED",
+  "citation": "FRED: The Florence RGB-Event Drone Dataset. arXiv:2506.05163, 2025 (author list not read: unverified).",
+  "reader_reference": "verified against reference reader suite",
+  "split_evidence": {
+   "source": "https://github.com/miccunifi/FRED"
+  }
+ },
+ "unverified": [
+  "sensor model and resolution at the publisher (1280x720 is the file header)",
+  "polarity coding",
+  "author list"
+ ],
+ "detection": {
+  "window_us": 50000,
+  "bins": 10,
+  "preset": "rvt",
+  "downsample": 2,
+  "every": 5,
+  "filter": "rvt",
+  "layout": "fred",
+  "events_member": "(?P<rec>\\d+)/Event/events\\.hdf5",
+  "labels_member": "(?P<rec>\\d+)/coordinates\\.txt"
+ }
+}

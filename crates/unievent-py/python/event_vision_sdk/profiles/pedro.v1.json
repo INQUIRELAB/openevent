@@ -1,0 +1,100 @@
+{
+ "name": "pedro",
+ "version": "v1",
+ "task": "detection",
+ "loader": "detection",
+ "status": "ok",
+ "blocker": null,
+ "registry": "pedro",
+ "splits": {
+  "train": {
+   "registry": [
+    "numpy",
+    "yolo"
+   ],
+   "count": 19228,
+   "events_member": "numpy/train/(?P<rec>frame\\d+)\\.npy",
+   "labels_member": "yolo/train/(?P<rec>frame\\d+)\\.txt"
+  },
+  "val": {
+   "registry": [
+    "numpy",
+    "yolo"
+   ],
+   "count": 3950,
+   "events_member": "numpy/val/(?P<rec>frame\\d+)\\.npy",
+   "labels_member": "yolo/val/(?P<rec>frame\\d+)\\.txt"
+  },
+  "test": {
+   "registry": [
+    "numpy",
+    "yolo"
+   ],
+   "count": 3823,
+   "events_member": "numpy/test/(?P<rec>frame\\d+)\\.npy",
+   "labels_member": "yolo/test/(?P<rec>frame\\d+)\\.txt"
+  }
+ },
+ "detection": {
+  "layout": "yolo_frames",
+  "events_member": "",
+  "labels_member": ""
+ },
+ "decode": {
+  "columns": [
+   "t",
+   "x",
+   "y",
+   "p"
+  ],
+  "geometry": [
+   346,
+   260
+  ],
+  "time_unit": "us"
+ },
+ "clock": {
+  "time_unit": "us",
+  "evidence": {
+   "source": "numpy/*/frame*.npy",
+   "quote": "column 0 is a microsecond timestamp (1672932172785744)"
+  }
+ },
+ "geometry": {
+  "value": [
+   346,
+   260
+  ],
+  "evidence": {
+   "source": "https://github.com/SSIGPRO/PEDRo-Event-Based-Dataset",
+   "quote": "DAVIS346 (346 x 260)"
+  }
+ },
+ "polarity": {
+  "stored": "column 3, 0 or 1",
+  "evidence": null
+ },
+ "labels": {
+  "source": "YOLO text per frame: class cx cy w h, normalised to the frame",
+  "classes": [
+   "person"
+  ],
+  "evidence": {
+   "source": "https://zenodo.org/records/13331985",
+   "quote": "person detection"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "source": {
+  "page": "https://zenodo.org/records/13331985",
+  "citation": "Boretti, Bich, Palmieri, Zanella, Vitale, Corsini. PEDRo: an Event-based Dataset for Person Detection in Robotics. CVPR Workshops 2023.",
+  "split": "the authors' train, val and test folders (info.txt lists the recordings in each)"
+ },
+ "unverified": [
+  "citation author list",
+  "geometry quote wording"
+ ]
+}

@@ -1,0 +1,37 @@
+panel,label,value,source,field
+a,Gen1 S5-ViT-S periodic_resets AP,46.551,gen1_s5vit_s_released_470 (Table S1),periodic_resets
+a,Gen1 S5-ViT-S no_memory_reset AP,14.651,gen1_s5vit_s_released_470 (Table S1),no_memory_reset
+a,Gen1 S5-ViT-S fixed_weight_decay_cap AP,47.191,gen1_s5vit_s_released_470 (Table S1),fixed_weight_decay_cap
+a,Gen1 S5-ViT-B periodic_resets AP,47.715,"gen1_s5vit_b_released_470 (Table S1, S3)",periodic_resets
+a,Gen1 S5-ViT-B no_memory_reset AP,21.908,"gen1_s5vit_b_released_470 (Table S1, S3)",no_memory_reset
+a,Gen1 S5-ViT-B fixed_weight_decay_cap AP,48.338,"gen1_s5vit_b_released_470 (Table S1, S3)",fixed_weight_decay_cap
+a,Gen1 S4D/ZOH periodic_resets AP,47.011,"gen1_s4d_zoh_stable_470 (Table S1, S3)",periodic_resets
+a,Gen1 S4D/ZOH no_memory_reset AP,19.984,"gen1_s4d_zoh_stable_470 (Table S1, S3)",no_memory_reset
+a,Gen1 S4D/ZOH fixed_weight_decay_cap AP,47.676,"gen1_s4d_zoh_stable_470 (Table S1, S3)",fixed_weight_decay_cap
+a,Gen1 selective periodic_resets AP,47.125,gen1_selective_step_control_470 (Table S1),periodic_resets
+a,Gen1 selective no_memory_reset AP,19.952,gen1_selective_step_control_470 (Table S1),no_memory_reset
+a,Gen1 selective fixed_weight_decay_cap AP,47.76,gen1_selective_step_control_470 (Table S1),fixed_weight_decay_cap
+a,1 Mpx S5-ViT-S periodic_resets AP,46.591,"vision_radial_cap_10curve_sweep (Table S1, S8)",periodic_resets
+a,1 Mpx S5-ViT-S no_memory_reset AP,1.53,"vision_radial_cap_10curve_sweep (Table S1, S8)",no_memory_reset
+a,1 Mpx S5-ViT-S fixed_weight_decay_cap AP,46.769,"vision_radial_cap_10curve_sweep (Table S1, S8)",fixed_weight_decay_cap
+a,1 Mpx S5-ViT-B periodic_resets AP,47.804,"vision_radial_cap_10curve_sweep (Table S1, S8)",periodic_resets
+a,1 Mpx S5-ViT-B no_memory_reset AP,2.13,"vision_radial_cap_10curve_sweep (Table S1, S8)",no_memory_reset
+a,1 Mpx S5-ViT-B fixed_weight_decay_cap AP,48.11,"vision_radial_cap_10curve_sweep (Table S1, S8)",fixed_weight_decay_cap
+b,Gen1 S5-S 150ms cap_minus_resets_AP,1.875,gen1_offgrid_radial_minus_resets (Table S1),delta_AP
+b,Gen1 S5-S 4x_irreg cap_minus_resets_AP,1.234,gen1_offgrid_radial_minus_resets (Table S1),delta_AP
+b,Gen1 S5-B 150ms cap_minus_resets_AP,1.433,"gen1_s5vit_b_released_470 (Table S1, S3)",delta_AP
+b,Gen1 S5-B 4x_irreg cap_minus_resets_AP,1.079,"gen1_s5vit_b_released_470 (Table S1, S3)",delta_AP
+b,1 Mpx S5-S 4x_irreg cap_minus_resets_AP,3.617,"vision_radial_cap_10curve_sweep (Table S1, S8)",delta_AP
+b,1 Mpx S5-B 4x_irreg cap_minus_resets_AP,2.41,"vision_radial_cap_10curve_sweep (Table S1, S8)",delta_AP
+c,Small 10ms rolling_minus_500ms_reset_AP,1.753,"1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.EQ_s5vit_s_120.modes.rate_10ms.diff
+c,Small 10ms ci95,"[1.143, 2.39]","1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.EQ_s5vit_s_120.modes.rate_10ms.ci95
+c,Small 150ms rolling_minus_500ms_reset_AP,2.239,"1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.EQ_s5vit_s_120.modes.rate_150ms.diff
+c,Small 150ms ci95,"[1.651, 2.605]","1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.EQ_s5vit_s_120.modes.rate_150ms.ci95
+c,Small 4x_irreg rolling_minus_500ms_reset_AP,1.915,"1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.SW_s5vit_s_120.modes.overload_4x_irreg.diff
+c,Small 4x_irreg ci95,"[1.487, 2.302]","1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.SW_s5vit_s_120.modes.overload_4x_irreg.ci95
+c,Base 10ms rolling_minus_500ms_reset_AP,0.273,"1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.EQ_s5vit_b_120.modes.rate_10ms.diff
+c,Base 10ms ci95,"[-0.468, 0.775]","1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.EQ_s5vit_b_120.modes.rate_10ms.ci95
+c,Base 150ms rolling_minus_500ms_reset_AP,2.575,"1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.EQ_s5vit_b_120.modes.rate_150ms.diff
+c,Base 150ms ci95,"[1.78, 2.965]","1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.EQ_s5vit_b_120.modes.rate_150ms.ci95
+c,Base 4x_irreg rolling_minus_500ms_reset_AP,2.208,"1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.SW_s5vit_b_120.modes.overload_4x_irreg.diff
+c,Base 4x_irreg ci95,"[1.467, 2.633]","1mpx_s5vit_rolling_and_cap_120 (Table S7, S8)",cohorts.SW_s5vit_b_120.modes.overload_4x_irreg.ci95

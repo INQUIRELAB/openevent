@@ -1,0 +1,25 @@
+# Cargo and book output, including standalone documentation examples.
+target/
+/docs/book/
+
+# Local Python environments and caches.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime recordings and local diagnostics.
+*.raw
+*.dat
+*.h5
+*.aedat4
+*.log
+*.pid
+*.tmp
+!crates/unievent-backend-genx320/fixtures/hand_wave2_slice.raw
+!crates/unievent-py/python/event_vision_sdk/fixtures/sample_moving_box.raw
+!apps/studio/tests/fixtures/hand_wave2_6chunks.raw
+!crates/unievent-aedat/fixtures/sample_small.aedat4
+!crates/unievent-raw/fixtures/fault_detect_evt3_control.raw
+!crates/unievent-raw/fixtures/fault_detect_evt3_duplicate_chunk.raw

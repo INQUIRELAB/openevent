@@ -1,0 +1,78 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/unievent-datasets",
+    "crates/unievent-ros2",
+    "crates/unievent-open",
+    "crates/unievent-clock",
+    "crates/unievent-core",
+    "crates/unievent-stream",
+    "crates/unievent-evidence",
+    "crates/unievent-contract",
+    "crates/unievent-evt",
+    "crates/unievent-raw",
+    "crates/unievent-aedat",
+    "crates/unievent-parallel",
+    "crates/unievent-lz4",
+    "crates/unievent-hdf5",
+    "crates/unievent-repr",
+    "crates/unievent-filter-k",
+    "crates/unievent-profile",
+    "crates/unievent-capture",
+    "crates/unievent-cli",
+    "crates/unievent-backend",
+    "crates/unievent-backend-synthetic",
+    "crates/unievent-backend-replay",
+    "crates/unievent-backend-net",
+    "crates/unievent-backend-video",
+    "crates/unievent-backend-genx320",
+    "crates/unievent-backend-imx636",
+    "crates/unievent-usb-host",
+    "crates/unievent-codec",
+    "crates/unievent-store",
+    "crates/unievent-record",
+    "crates/unievent-session",
+    "crates/unievent-conformance",
+    "crates/unievent-py",
+    "crates/unievent-c",
+    "crates/unievent-show",
+    "apps/studio",
+    "crates/unievent-perf",
+    "crates/unievent-gpu",
+    "crates/unievent-rvt-cpu",
+    "crates/unievent-corners",
+    "crates/unievent-sim-gpu",
+    "xtask",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.91.0"
+license = "Apache-2.0"
+repository = "https://github.com/INQUIRELAB/openevent"
+readme = "README.md"
+publish = false
+authors = ["INQUIRE Lab, University of Oklahoma"]
+
+[workspace.dependencies]
+unievent-core = { path = "crates/unievent-core", default-features = false }
+unievent-stream = { path = "crates/unievent-stream" }
+unievent-evt = { path = "crates/unievent-evt", default-features = false }
+unievent-raw = { path = "crates/unievent-raw" }
+unievent-aedat = { path = "crates/unievent-aedat" }
+unievent-hdf5 = { path = "crates/unievent-hdf5" }
+unievent-repr = { path = "crates/unievent-repr" }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+
+[profile.bench]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+
+[profile.dev.package.sha2]
+opt-level = 3

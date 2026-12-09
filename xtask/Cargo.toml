@@ -1,0 +1,12 @@
+[package]
+name = "xtask"
+version = "0.0.0"
+edition = "2021"
+license.workspace = true
+publish = false
+
+[dependencies]
+cargo_metadata = "0.23"
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }

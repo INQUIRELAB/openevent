@@ -1,0 +1,158 @@
+{
+ "name": "ced",
+ "version": "v1",
+ "task": "reconstruction",
+ "loader": "frames",
+ "status": "ok",
+ "blocker": null,
+ "registry": "ced",
+ "splits": {
+  "simple_carpet": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_carpet.bag"
+  },
+  "simple_carpet_fast": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_carpet_fast.bag"
+  },
+  "simple_color_keyboard_1": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_color_keyboard_1.bag"
+  },
+  "simple_color_keyboard_2": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_color_keyboard_2.bag"
+  },
+  "simple_color_keyboard_3": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_color_keyboard_3.bag"
+  },
+  "simple_flowers_infrared": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_flowers_infrared.bag"
+  },
+  "simple_fruit": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_fruit.bag"
+  },
+  "simple_fruit_fast": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_fruit_fast.bag"
+  },
+  "simple_jenga_1": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_jenga_1.bag"
+  },
+  "simple_jenga_2": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_jenga_2.bag"
+  },
+  "simple_jenga_destroy": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_jenga_destroy.bag"
+  },
+  "simple_objects": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_objects.bag"
+  },
+  "simple_objects_dynamic": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_objects_dynamic.bag"
+  },
+  "simple_rabbits": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_rabbits.bag"
+  },
+  "simple_wires_1": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_wires_1.bag"
+  },
+  "simple_wires_2": {
+   "registry": [
+    "all"
+   ],
+   "member": "simple_wires_2.bag"
+  }
+ },
+ "decode": {
+  "timestamp_unit": "ns"
+ },
+ "clock": {
+  "time_unit": "ns",
+  "labels": "sensor_msgs/Image header stamps, ns",
+  "evidence": {
+   "source": "CED_simple.zip bags",
+   "quote": "dvs_msgs/EventArray and sensor_msgs/Image in the same bag"
+  }
+ },
+ "geometry": {
+  "value": [
+   346,
+   260
+  ],
+  "evidence": {
+   "source": "https://rpg.ifi.uzh.ch/CED.html",
+   "quote": "Color DAVIS346, 346 x 260"
+  }
+ },
+ "polarity": {
+  "stored": "ROS dvs_msgs polarity bool as 0/1",
+  "evidence": null
+ },
+ "labels": {
+  "source": "camera frame on the ROS image topic in the same bag; the target of each sample is the frame, the input is the events in the 50 ms before it",
+  "topic": "/dvs/image_raw",
+  "classes": [],
+  "evidence": {
+   "source": "simple_carpet.bag",
+   "quote": "/dvs/image_raw sensor_msgs/Image"
+  }
+ },
+ "representation": {
+  "kind": "count_image",
+  "params": {}
+ },
+ "window": {
+  "value": 50000000,
+  "unit": "ns"
+ },
+ "source": {
+  "page": "https://rpg.ifi.uzh.ch/CED.html",
+  "citation": "Scheerlinck, Rebecq, Stoffregen, Barnes, Mahony, Scaramuzza. CED: Color Event Camera Dataset. CVPR Workshops 2019.",
+  "split": "one split per sequence of the simple set"
+ },
+ "unverified": [
+  "citation author list",
+  "geometry quote wording"
+ ]
+}
