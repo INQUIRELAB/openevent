@@ -422,6 +422,9 @@ class RVTBackend(_Backend):
         return (det[:, :4] * self.downsample).astype(np.float32), (det[:, 4] * det[:, 5]).astype(np.float32), det[:, 6].astype(np.int32)
 
     def step(self, x, y, p, t, end, dt, window):
+        if getattr(self, "_oe_allow_offgrid", False):
+            from ._radial_and_rolling import _cap_stepped_s5_for_dt
+            _cap_stepped_s5_for_dt(self, dt)
         return self.detect(self.tensor(x, y, p, t, end, window))
 
     def spectral_report(self):
@@ -768,10 +771,15 @@ class CausalModel:
             if t_end_us is not None and (isinstance(t_end_us, bool) or not isinstance(t_end_us, (int, np.integer)) or int(t_end_us) != end):
                 raise ValueError(f"t_end_us {t_end_us} breaks the clock: the previous end {self._end} plus dt_us {dt} is {end}")
         c = self.card
-        if c.clock == "fixed":
+        offgrid = bool(getattr(self._backend, "_oe_allow_offgrid", False))
+        if c.clock == "fixed" and not offgrid:
             window = c.nominal_window_us if window_us is None else _whole(window_us, "window_us")
             if dt != c.nominal_dt_us or window != c.nominal_window_us:
                 raise ValueError(f"{c.name} runs on a fixed {c.nominal_dt_us} us clock with a {c.nominal_window_us} us window; got dt_us={dt}, window_us={window}")
+        elif offgrid:
+            window = min(dt, c.nominal_window_us) if window_us is None else _whole(window_us, "window_us")
+            if window > dt:
+                raise ValueError(f"window_us {window} exceeds dt_us {dt}; a causal step looks back at most one tick")
         else:
             window = dt if window_us is None else _whole(window_us, "window_us")
             if window > dt:

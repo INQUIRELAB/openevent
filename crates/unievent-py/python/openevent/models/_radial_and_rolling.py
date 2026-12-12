@@ -49,20 +49,54 @@ def fp16_pole_check(a):
 
 
 def _stepped_s5(module):
-    model = getattr(module, "_backend", None)
-    model = getattr(model, "model", module)
+    backend = getattr(module, "_backend", module)
+    model = getattr(backend, "model", module)
     mods = model.modules() if hasattr(model, "modules") else []
     return [m for m in mods if hasattr(m, "_lr") and hasattr(m, "_li") and hasattr(m, "_br") and hasattr(m, "_bi")]
 
 
-def cap_s5_radial_poles(module, tau_s, dt_s=0.05):
+def _cap_stepped_s5_for_dt(backend, dt_us):
+    """Update discrete poles of a capped S5 backend for an elapsed step ``dt_us``, keeping nominal input gain fixed."""
+    dt_us = int(dt_us)
+    if getattr(backend, "_oe_last_dt_us", None) == dt_us:
+        return
+    tau_s = getattr(backend, "_oe_tau_s", None)
+    if tau_s is None:
+        return
+    import torch
+    dt_s = dt_us / 1_000_000.0
+    card = getattr(backend, "card", None)
+    nom_dt_s = (card.nominal_dt_us / 1_000_000.0) if card is not None else float(getattr(backend, "_oe_nom_dt_s", 0.05))
+    scale = dt_s / nom_dt_s
+    layers = _stepped_s5(backend)
+    with torch.no_grad():
+        for m in layers:
+            ssm = getattr(m, "seq", None)
+            if ssm is not None and hasattr(ssm, "Lambda") and hasattr(ssm, "log_step") and callable(getattr(ssm, "discretize", None)):
+                b_tilde, _ = ssm.get_BC_tilde()
+                lam, _ = ssm.discretize(ssm.Lambda, b_tilde, torch.exp(ssm.log_step) * scale)
+                a = torch.view_as_complex(lam.detach().double().contiguous())
+            else:
+                nr = getattr(m, "_oe_nom_lr", m._lr)
+                ni = getattr(m, "_oe_nom_li", m._li)
+                a = torch.complex(nr.double(), ni.double())
+            capped = apply_discrete_radial_cap(a, dt_s, tau_s)
+            m._lr.copy_(capped.real.to(m._lr.dtype))
+            m._li.copy_(capped.imag.to(m._li.dtype))
+            m._oe_radial_capped = True
+    backend._oe_last_dt_us = dt_us
+
+
+def cap_s5_radial_poles(module, tau_s, dt_s=0.05, *, allow_offgrid=False):
     """Apply the radial cap ``|a| <= exp(-dt_s / tau_s)`` in place to every stepped S5 layer of ``module``.
 
     ``module`` is a ``CausalModel`` from ``openevent.models.load`` or a torch module whose S5 layers carry the discrete
     pole buffers ``_lr``/``_li`` and coupling buffers ``_br``/``_bi``. Only the poles change, and periodic chunk resets
     of a ``CausalModel`` loaded with ``streaming='published'`` are switched off, so the capped model streams reset-free.
-    Returns a report with the number of layers and capped poles, the largest magnitude after the cap, the float16 check of
-    the capped poles and ``chunk_reset_cleared``."""
+    Passing ``allow_offgrid=True`` also allows a fixed-clock S5 ``CausalModel`` to step at arbitrary positive ``dt_us``
+    (e.g. 10 ms, 150 ms or irregular sparse overload), rescaling each layer's discrete poles for the elapsed step while
+    keeping its nominal input coupling fixed. Returns a report with the number of layers and capped poles, the largest
+    magnitude after the cap, the float16 check of the capped poles, ``chunk_reset_cleared`` and ``allow_offgrid``."""
     import torch
     layers = _stepped_s5(module)
     if not layers:
@@ -72,11 +106,19 @@ def cap_s5_radial_poles(module, tau_s, dt_s=0.05):
     cleared = bool(getattr(backend, "chunk", None))
     if backend is not None and hasattr(backend, "chunk"):
         backend.chunk = None
+    if backend is not None:
+        backend._oe_tau_s = float(tau_s)
+        backend._oe_nom_dt_s = float(dt_s)
+        backend._oe_allow_offgrid = bool(allow_offgrid)
+        backend._oe_last_dt_us = int(round(float(dt_s) * 1_000_000.0))
     n_poles = n_capped = 0
     worst = 0.0
     fp16 = {"n_poles": 0, "max_abs": 0.0, "n_ge_1": 0}
     with torch.no_grad():
         for m in layers:
+            if not hasattr(m, "_oe_nom_lr"):
+                m.register_buffer("_oe_nom_lr", m._lr.detach().clone(), persistent=False)
+                m.register_buffer("_oe_nom_li", m._li.detach().clone(), persistent=False)
             a = torch.complex(m._lr.double(), m._li.double())
             capped = apply_discrete_radial_cap(a, dt_s, tau_s)
             n_poles += int(a.numel())
@@ -89,7 +131,7 @@ def cap_s5_radial_poles(module, tau_s, dt_s=0.05):
             f = fp16_pole_check(live)
             fp16 = {"n_poles": fp16["n_poles"] + f["n_poles"], "max_abs": max(fp16["max_abs"], f["max_abs"]), "n_ge_1": fp16["n_ge_1"] + f["n_ge_1"]}
     return {"n_layers": len(layers), "n_poles": n_poles, "n_capped": n_capped, "radius": rho, "tau_s": float(tau_s), "dt_s": float(dt_s),
-            "max_abs_a": worst, "fp16": fp16, "chunk_reset_cleared": cleared}
+            "max_abs_a": worst, "fp16": fp16, "chunk_reset_cleared": cleared, "allow_offgrid": bool(allow_offgrid)}
 
 
 def _expm1c(z):

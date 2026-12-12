@@ -2,7 +2,7 @@
 
 This page builds OpenEvent (`event-vision-sdk`) from source on an x86-64 Linux
 machine, installs the `event-vision-sdk` command, and reads a file that ships
-with the repository. Prebuilt Python wheels are also published on
+with the repository. Tagged source and reproduction releases live on
 [GitHub Releases](https://github.com/INQUIRELAB/openevent/releases).
 
 The commands below were run on Ubuntu 22.04 (x86-64) with Rust 1.98.1 and

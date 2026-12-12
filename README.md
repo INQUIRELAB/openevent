@@ -57,21 +57,13 @@ is a strong half-sequence default. A 0.5 s training-free decay cap restores **47
 
 | | Tested and supported |
 | --- | --- |
-| Operating systems | Linux x86_64/aarch64 (`manylinux_2_28`), macOS and Windows prebuilt wheels via release CI; Jetson Orin from source ([Jetson guide](docs/src/getting-started/install-jetson.md)) |
+| Operating systems | Linux x86_64/aarch64, Jetson Orin, macOS and Windows (source builds via `maturin`; tagged releases on GitHub) |
 | Python | CPython 3.9 or newer (one abi3 wheel covers all versions) |
 | Required | NumPy 1.23 or newer |
 | Rust (source builds) | 1.91.0 or newer, plus a C compiler |
 | Optional | CUDA GPU, PyTorch 2.4.1 or newer, TensorRT (edge serving), ROS 2 with `rclpy` (live topics only; bags need no ROS install) |
 
-**Prebuilt wheel.** Download the wheel from the [Releases page](https://github.com/INQUIRELAB/openevent/releases) and install it. The distribution is named `event-vision-sdk`; you import `openevent`.
-
-```sh
-pip install ./event_vision_sdk-1.0.0-cp39-abi3-manylinux_2_28_x86_64.whl
-```
-
-A plain install into a fresh virtual environment takes a few seconds and pulls only NumPy.
-
-**From source.**
+**From source (recommended).**
 
 ```sh
 git clone https://github.com/INQUIRELAB/openevent.git
@@ -80,9 +72,9 @@ pip install "maturin>=1.9,<2"
 maturin develop --release
 ```
 
-The release profile uses fat LTO, so the first build takes several minutes. The [x86 Linux guide](docs/src/getting-started/install-x86.md) lists the native prerequisites.
+The release profile uses fat LTO, so the first build takes several minutes. The [x86 Linux guide](docs/src/getting-started/install-x86.md) and [Jetson guide](docs/src/getting-started/install-jetson.md) list the native prerequisites. Tagged source and reproduction releases (plus prebuilt wheels as platform builds are published) live on the [Releases page](https://github.com/INQUIRELAB/openevent/releases). The Python distribution is named `event-vision-sdk`; you import `openevent`.
 
-**Extras.** Quote the name so the shell does not read the brackets: `pip install "./event_vision_sdk-1.0.0-cp39-abi3-manylinux_2_28_x86_64.whl[zoo]"`.
+**Extras.** Quote the name so the shell does not read the brackets, for example `pip install -e ".[zoo]"` from `crates/unievent-py`:
 
 | Extra | Adds |
 | --- | --- |
@@ -151,7 +143,7 @@ for w in oe.stream("drive.raw", window_ms=50):
     detections = model.step(w, w.t_end_us - w.t_start_us, t_end_us=w.t_end_us)
 ```
 
-`step` takes the elapsed time since the previous window, so the same weights run at any clock. Released S5-ViT cards keep their published reset schedule (every 21 windows on Gen1, every 10 windows on 1 Mpx) under the default `streaming="published"`; `oe.models.cap_s5_radial_poles(model, tau_s=0.5)` caps the poles and switches those resets off, and both Anytime cards stream reset-free. Pretrained weight bundles and their SHA-256 checksums are distributed via the [Releases page](https://github.com/INQUIRELAB/openevent/releases) and the companion archival deposit (expected under `~/.cache/openevent/bundles/<card>/weights.pt`).
+For Anytime cards (`clock="anytime"`), `step` takes the elapsed time since the previous window so the same weights run at any clock. Released fixed-clock cards (`clock="fixed"`, including the four released S5-ViT cards) strictly validate their published 50 ms clock by default and keep their published chunk-reset cadence (21 windows on Gen1, 10 on 1 Mpx) under `streaming="published"`. Calling `oe.models.cap_s5_radial_poles(model, tau_s=0.5)` caps every discrete pole in place and switches those resets off; passing `allow_offgrid=True` also unlocks arbitrary positive step intervals (`10 ms`, `150 ms`, irregular sparse overload), rescaling each layer's discrete poles for the elapsed step while keeping nominal input gain fixed. Upstream detector checkpoints are obtained from the original repositories named in `card.source` (placed under `~/.cache/openevent/bundles/<card>/weights.pt`) and verified locally against `card.weights_sha256` before loading; tagged source and source-data archives live on the [Releases page](https://github.com/INQUIRELAB/openevent/releases).
 
 ### 4. Live streams, serving and the physical-clock benchmark
 
@@ -172,7 +164,7 @@ openevent bench --help
 
 `openevent bench --model M1,M2 --dataset gen1 --clock jetson25w` runs causal replay on a modeled device and reports COCO AP with partial-identification bounds; its JSON and Markdown outputs are byte-identical on repeat runs. With `--motion-envelope` it computes conservative outer brackets by interval arithmetic on box overlap and area from a centre-acceleration and log-size-rate bound. The exact four-corner and five-knot brackets of Supplementary Fig. S2c and Supplementary Table S10 and the search for track-consistent reversal witnesses are not part of `openevent bench`; they live in [`paper_repro/note7/`](paper_repro/note7/) with the validation calibration `motion_envelope_val.json`. On all 120 official 1 Mpx test recordings with validation-calibrated 90th-percentile motion bounds, that search reverses all 15 detector orderings (0 certified / 15 reversed / 0 unresolved) at 100 to 500 ms label intervals under the chord-centred Class 1 witnesses, and at 200 to 500 ms under the piecewise-smooth Class 2 witnesses. More examples: [`examples/python/`](examples/python/), [`examples/ten_lines/`](examples/ten_lines/), [`examples/recipes/`](examples/recipes/).
 
-Reset-free memory controls for S5 detectors live in `openevent.models`: `cap_s5_radial_poles(model, tau_s=0.5)` caps every discrete pole at `|a| <= exp(-dt/tau)` without touching the input coupling, and `RollingHorizonS5` integrates each mode over the last `T` of elapsed time with closed-form taps on any clock. `openevent.bench.nonvision_stream` generates the synthetic multi-timescale regression streams used to test the decay cap away from vision.
+Reset-free memory controls for S5 detectors live in `openevent.models`: `cap_s5_radial_poles(model, tau_s=0.5, allow_offgrid=True)` caps every discrete pole at `|a| <= exp(-dt/tau)` without touching the input coupling (and enables off-grid step sizes on fixed-clock S5 cards), and `RollingHorizonS5` integrates each mode over the last `T` of elapsed time with closed-form taps on any clock. `openevent.bench.nonvision_stream` generates the synthetic multi-timescale regression streams used to test the decay cap away from vision.
 
 ## Key Benchmarks
 

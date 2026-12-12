@@ -275,3 +275,83 @@ def test_spectral_reports_executed_capped_poles_after_radial_cap():
     assert after.rho_discrete_nominal <= rho * (1 + 1e-6)
     assert after.rho_zoh <= rho * (1 + 1e-6)
     assert after.discretizer == "radial_cap"
+
+
+def test_fixed_s5_cards_reject_offgrid_by_default_and_accept_after_allow_offgrid():
+    torch = pytest.importorskip("torch")
+    from openevent.models import info
+    from openevent.models._adapters import CausalModel
+    from openevent.models._radial_and_rolling import _cap_stepped_s5_for_dt
+
+    class MockTustinSSM(torch.nn.Module):
+        def __init__(self, lam_c, dt_val=0.05):
+            super().__init__()
+            self.Lambda = torch.nn.Parameter(torch.stack([lam_c.real, lam_c.imag], dim=-1).float())
+            self.log_step = torch.nn.Parameter(torch.full((lam_c.numel(),), math.log(dt_val), dtype=torch.float32))
+
+        def get_BC_tilde(self):
+            return torch.ones_like(self.Lambda), torch.ones_like(self.Lambda)
+
+        def discretize(self, Lambda, B_tilde, step):
+            lam = torch.view_as_complex(Lambda.double())
+            z = lam * step.double()
+            a = (1.0 + 0.5 * z) / (1.0 - 0.5 * z)
+            return torch.view_as_real(a).float(), B_tilde
+
+    class S5Layer(torch.nn.Module):
+        def __init__(self, lam_c, dt_val=0.05):
+            super().__init__()
+            self.seq = MockTustinSSM(lam_c, dt_val)
+            a, b = self.seq.discretize(self.seq.Lambda, *self.seq.get_BC_tilde()[:1], torch.exp(self.seq.log_step))
+            a_c = torch.view_as_complex(a)
+            b_c = torch.view_as_complex(b)
+            for k, v in (("lr", a_c.real), ("li", a_c.imag), ("br", b_c.real), ("bi", b_c.imag)):
+                self.register_buffer("_" + k, v.detach().float().clone())
+
+    class DummyBackend:
+        def __init__(self, card, net):
+            self.card = card
+            self.model = net
+            self.chunk = card.chunk
+
+        def reset(self):
+            pass
+
+    lam = torch.complex(
+        torch.tensor([0.5, -0.05, -0.4, -3.0], dtype=torch.float64),
+        torch.tensor([0.1, 0.2, -0.3, 0.0], dtype=torch.float64),
+    )
+    for card_name in ("s5vit-s-gen1", "s5vit-b-gen1", "s5vit-s-1mpx", "s5vit-b-1mpx"):
+        card = info(card_name)
+        layer = S5Layer(lam)
+        br0, bi0 = layer._br.clone(), layer._bi.clone()
+        backend = DummyBackend(card, torch.nn.Sequential(layer))
+        cm = CausalModel.__new__(CausalModel)
+        cm.card = card
+        cm._backend = backend
+        cm._end = 0
+
+        # Unmodified fixed-clock S5 card rejects off-grid dt_us
+        assert cm._clock(50_000, None, None) == (50_000, 50_000, 50_000)
+        for bad_dt in (10_000, 150_000, 200_000):
+            with pytest.raises(ValueError, match="fixed 50000 us clock"):
+                cm._clock(bad_dt, None, None)
+
+        # Enabling off-grid via cap_s5_radial_poles unlocks 10 ms, 150 ms, and 200 ms (4x sparse)
+        tau_s = 0.5 if card.dataset == "gen1" else 0.25
+        rep = cap_s5_radial_poles(cm, tau_s=tau_s, dt_s=0.05, allow_offgrid=True)
+        assert rep["allow_offgrid"] is True and rep["chunk_reset_cleared"] is True
+        assert cm._clock(10_000, None, None) == (10_000, 10_000, 10_000)
+        assert cm._clock(150_000, None, None) == (150_000, 150_000, 50_000)
+        assert cm._clock(200_000, None, 50_000) == (200_000, 200_000, 50_000)
+        with pytest.raises(ValueError, match="exceeds dt_us"):
+            cm._clock(10_000, None, 50_000)
+
+        # Per-step rescaling keeps every pole within exp(-dt / tau_s) and leaves b fixed
+        for dt_us in (10_000, 150_000, 200_000, 50_000):
+            _cap_stepped_s5_for_dt(backend, dt_us)
+            live = torch.complex(layer._lr.double(), layer._li.double())
+            rho = math.exp(-(dt_us / 1_000_000.0) / tau_s)
+            assert float(live.abs().max()) <= rho * (1 + 1e-6)
+            assert fp16_pole_check(live)["n_ge_1"] == 0
+            assert torch.equal(layer._br, br0) and torch.equal(layer._bi, bi0)

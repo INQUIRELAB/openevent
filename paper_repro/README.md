@@ -44,8 +44,8 @@ See [`note7/README.md`](note7/README.md) for the two trajectory classes, the cal
 
 Twenty-two Model Zoo cards pin a checkpoint SHA-256. Table S18 scores 26 configurations; the three Gen1 ReYOLOv8 rows and three EvRT-DETR rows (R18 on Gen1, R18 and R50 on 1 Mpx) were scored with the upstream released weights, which have cards listed for completeness (EvRT-DETR) or no Gen1 card (ReYOLOv8).
 
-## Wheel
+## Installation and releases
 
-Prebuilt `manylinux_2_28` wheels and SHA-256 checksums for OpenEvent `1.0.0` are published with the tagged release on the [Releases page](https://github.com/INQUIRELAB/openevent/releases), or can be built from source with `maturin develop --release`.
+Build OpenEvent `1.0.0` from source in `crates/unievent-py` with `maturin develop --release`. Tagged source and figure-data release archives (plus prebuilt wheels as platform builds are published) are available on the [Releases page](https://github.com/INQUIRELAB/openevent/releases). Upstream detector checkpoints are obtained from the original authors' repositories listed in `openevent.models.info(card).source` and verified locally against each card's pinned SHA-256.
 
 The datasets themselves are not redistributed. Gen1 and 1 Mpx come from Prophesee under their own licenses; the split files list the recording names to score.
