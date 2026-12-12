@@ -1,8 +1,8 @@
 panel,label,value,source,field
-a,AP_ncr.lhp_only mean,19.006,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.lhp_only.mean
-a,AP_ncr.lhp_only sd,0.543,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.lhp_only.sd
-a,AP_ncr.decay_floor mean,47.648,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.decay_floor.mean
-a,AP_ncr.decay_floor sd,0.121,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.decay_floor.sd
+a,No-reset AP stability-only mean,19.006,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.lhp_only.mean
+a,No-reset AP stability-only sd,0.543,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.lhp_only.sd
+a,No-reset AP trained decay limit mean,47.648,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.decay_floor.mean
+a,No-reset AP trained decay limit sd,0.121,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.decay_floor.sd
 a,floor_minus_lhp_ncr mean,28.642,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.floor_minus_lhp_ncr.mean
 a,floor_minus_lhp_ncr sd,0.423,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.floor_minus_lhp_ncr.sd
 a,free L=11 resets AP,47.14,gen1_training_window_sweep_470 (Table S4),ap.hl_L11_c21.aligned_50ms.AP_470
@@ -106,4 +106,22 @@ c,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=2.0 tau/T=4.0000,0.8970065255671028,"
 c,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=4.0 tau/T=8.0000,0.7144287539274247,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
 c,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=10.0 tau/T=20.0000,0.36719262507336947,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
 c,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=30.0 tau/T=60.0000,0.07350757863480993,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
-c,plateau_tau_over_T_0p5 min_norm,1.0043,vision_tau_over_T_spread_analysis (Note 1),plateau_tau_over_T_0p5.summary.rule_norm_min
+c,operational near-half default min normalised AP,1.0043,vision_tau_over_T_spread_analysis (Note 1),plateau_tau_over_T_0p5.summary.rule_norm_min
+a,stability_only seed 42 reset-free AP,19.609,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.42.AP_ncr.lhp_only
+a,stability_only seed 43 reset-free AP,18.556,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.43.AP_ncr.lhp_only
+a,stability_only seed 44 reset-free AP,18.852,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.44.AP_ncr.lhp_only
+a,trained_decay_limit seed 42 reset-free AP,47.776,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.42.AP_ncr.decay_floor
+a,trained_decay_limit seed 43 reset-free AP,47.535,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.43.AP_ncr.decay_floor
+a,trained_decay_limit seed 44 reset-free AP,47.632,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.44.AP_ncr.decay_floor
+b,L=5 seed 42 reset-free AP,7.374,gen1_3seed_detach_control_470 (Table S4),per_seed.42.AP_ncr.L05_lfo
+b,L=5 seed 43 reset-free AP,5.173,gen1_3seed_detach_control_470 (Table S4),per_seed.43.AP_ncr.L05_lfo
+b,L=5 seed 44 reset-free AP,8.101,gen1_3seed_detach_control_470 (Table S4),per_seed.44.AP_ncr.L05_lfo
+b,L=84 truncated to 5 steps seed 42 reset-free AP,36.346,gen1_3seed_detach_control_470 (Table S4),per_seed.42.AP_ncr.L84_detach5_lfo
+b,L=84 truncated to 5 steps seed 43 reset-free AP,35.268,gen1_3seed_detach_control_470 (Table S4),per_seed.43.AP_ncr.L84_detach5_lfo
+b,L=84 truncated to 5 steps seed 44 reset-free AP,35.593,gen1_3seed_detach_control_470 (Table S4),per_seed.44.AP_ncr.L84_detach5_lfo
+b,L=84 full backpropagation seed 42 reset-free AP,38.227,gen1_3seed_detach_control_470 (Table S4),per_seed.42.AP_ncr.L84_lfo
+b,L=84 full backpropagation seed 43 reset-free AP,37.901,gen1_3seed_detach_control_470 (Table S4),per_seed.43.AP_ncr.L84_lfo
+b,L=84 full backpropagation seed 44 reset-free AP,37.967,gen1_3seed_detach_control_470 (Table S4),per_seed.44.AP_ncr.L84_lfo
+b,forward_context_share_pct seed 42,93.9,gen1_3seed_detach_control_470 (Table S4),per_seed.42.forward_share_pct
+b,forward_context_share_pct seed 43,92.0,gen1_3seed_detach_control_470 (Table S4),per_seed.43.forward_share_pct
+b,forward_context_share_pct seed 44,92.1,gen1_3seed_detach_control_470 (Table S4),per_seed.44.forward_share_pct

@@ -1,19 +1,19 @@
 panel,label,value,source,field
-a,s5_static_radial0p5 full batch AP,30.17,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_static_radial0p5|full_batch.pooled_AP
-a,s5_static_radial0p5 capped uniform AP,31.424,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_static_radial0p5|capped_uniform.pooled_AP
-a,s5_static_radial0p5 Bit-Deficit AP,32.866,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_static_radial0p5|bit_deficit.pooled_AP
-a,s5_trained_floor_only full batch AP,30.9,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_trained_floor_only|full_batch.pooled_AP
-a,s5_trained_floor_only capped uniform AP,32.99,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_trained_floor_only|capped_uniform.pooled_AP
-a,s5_trained_floor_only Bit-Deficit AP,33.583,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_trained_floor_only|bit_deficit.pooled_AP
-a,s5_anytime_affine full batch AP,34.037,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_anytime_affine|full_batch.pooled_AP
-a,s5_anytime_affine capped uniform AP,35.984,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_anytime_affine|capped_uniform.pooled_AP
-a,s5_anytime_affine Bit-Deficit AP,36.243,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_anytime_affine|bit_deficit.pooled_AP
-a,rvt_s_fixed50 full batch AP,31.799,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_s_fixed50|full_batch.pooled_AP
-a,rvt_s_fixed50 capped uniform AP,32.355,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_s_fixed50|capped_uniform.pooled_AP
-a,rvt_s_fixed50 Bit-Deficit AP,33.034,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_s_fixed50|bit_deficit.pooled_AP
-a,rvt_anytime_zohcap full batch AP,35.1,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_anytime_zohcap|full_batch.pooled_AP
-a,rvt_anytime_zohcap capped uniform AP,36.362,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_anytime_zohcap|capped_uniform.pooled_AP
-a,rvt_anytime_zohcap Bit-Deficit AP,37.153,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_anytime_zohcap|bit_deficit.pooled_AP
+a,S5 0.5 s decay cap Full batch AP,30.17,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_static_radial0p5|full_batch.pooled_AP
+a,S5 0.5 s decay cap Uniform cap AP,31.424,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_static_radial0p5|capped_uniform.pooled_AP
+a,S5 0.5 s decay cap Priority + cap AP,32.866,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_static_radial0p5|bit_deficit.pooled_AP
+a,S5 trained decay limit Full batch AP,30.9,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_trained_floor_only|full_batch.pooled_AP
+a,S5 trained decay limit Uniform cap AP,32.99,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_trained_floor_only|capped_uniform.pooled_AP
+a,S5 trained decay limit Priority + cap AP,33.583,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_trained_floor_only|bit_deficit.pooled_AP
+a,S5 Anytime Full batch AP,34.037,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_anytime_affine|full_batch.pooled_AP
+a,S5 Anytime Uniform cap AP,35.984,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_anytime_affine|capped_uniform.pooled_AP
+a,S5 Anytime Priority + cap AP,36.243,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.s5_anytime_affine|bit_deficit.pooled_AP
+a,RVT-S Full batch AP,31.799,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_s_fixed50|full_batch.pooled_AP
+a,RVT-S Uniform cap AP,32.355,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_s_fixed50|capped_uniform.pooled_AP
+a,RVT-S Priority + cap AP,33.034,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_s_fixed50|bit_deficit.pooled_AP
+a,RVT-S Anytime Full batch AP,35.1,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_anytime_zohcap|full_batch.pooled_AP
+a,RVT-S Anytime Uniform cap AP,36.362,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_anytime_zohcap|capped_uniform.pooled_AP
+a,RVT-S Anytime Priority + cap AP,37.153,gen1_12cam_jetson_timed_fleets (Table S13),fleets.regimes.r4x12.cells.rvt_anytime_zohcap|bit_deficit.pooled_AP
 b,RVT-B 2.4x uncharged_gain_AP,4.467,1mpx_rvt_b_overload_propagation_120 (Table S12),2.4x.uncharged
 b,RVT-B 2.4x charged_gain_AP,4.261,1mpx_rvt_b_overload_propagation_120 (Table S12),2.4x.charged
 b,RVT-B 3.0x uncharged_gain_AP,7.228,1mpx_rvt_b_overload_propagation_120 (Table S12),3.0x.uncharged
@@ -71,3 +71,23 @@ d,1Mpx_RVT-T tonic delta_AP,-18.2027,1mpx_rvt_t_input_mismatch_120 (Table S17),c
 d,1Mpx_RVT-T win10ms delta_AP,-14.4132,1mpx_rvt_t_input_mismatch_120 (Table S17),conds.win10ms.delta_AP
 d,1Mpx_RVT-T ds_cv2 delta_AP,-16.1763,1mpx_rvt_t_input_mismatch_120 (Table S17),conds.ds_cv2.delta_AP
 d,1Mpx_RVT-T ds_coord delta_AP,-4.3352,1mpx_rvt_t_input_mismatch_120 (Table S17),conds.ds_coord.delta_AP
+a,S5 0.5 s decay cap Priority + cap - Full batch dAP,2.696,"gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_static_radial0p5: bit_deficit - full_batch.dAP
+a,S5 0.5 s decay cap Priority + cap - Full batch ci95,"[0.359, 6.03]","gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_static_radial0p5: bit_deficit - full_batch.CI95
+a,S5 0.5 s decay cap Priority + cap - Uniform cap dAP,1.442,"gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_static_radial0p5: bit_deficit - capped_uniform.dAP
+a,S5 0.5 s decay cap Priority + cap - Uniform cap ci95,"[-0.034, 3.41]","gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_static_radial0p5: bit_deficit - capped_uniform.CI95
+a,S5 trained decay limit Priority + cap - Full batch dAP,2.683,"gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_trained_floor_only: bit_deficit - full_batch.dAP
+a,S5 trained decay limit Priority + cap - Full batch ci95,"[0.1, 5.572]","gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_trained_floor_only: bit_deficit - full_batch.CI95
+a,S5 trained decay limit Priority + cap - Uniform cap dAP,0.593,"gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_trained_floor_only: bit_deficit - capped_uniform.dAP
+a,S5 trained decay limit Priority + cap - Uniform cap ci95,"[-0.967, 2.737]","gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_trained_floor_only: bit_deficit - capped_uniform.CI95
+a,S5 Anytime Priority + cap - Full batch dAP,2.206,"gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_anytime_affine: bit_deficit - full_batch.dAP
+a,S5 Anytime Priority + cap - Full batch ci95,"[0.023, 4.673]","gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_anytime_affine: bit_deficit - full_batch.CI95
+a,S5 Anytime Priority + cap - Uniform cap dAP,0.259,"gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_anytime_affine: bit_deficit - capped_uniform.dAP
+a,S5 Anytime Priority + cap - Uniform cap ci95,"[-0.945, 1.499]","gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.s5_anytime_affine: bit_deficit - capped_uniform.CI95
+a,RVT-S Priority + cap - Full batch dAP,1.235,"gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.rvt_s_fixed50: bit_deficit - full_batch.dAP
+a,RVT-S Priority + cap - Full batch ci95,"[-0.636, 3.398]","gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.rvt_s_fixed50: bit_deficit - full_batch.CI95
+a,RVT-S Priority + cap - Uniform cap dAP,0.679,"gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.rvt_s_fixed50: bit_deficit - capped_uniform.dAP
+a,RVT-S Priority + cap - Uniform cap ci95,"[-1.17, 3.285]","gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.rvt_s_fixed50: bit_deficit - capped_uniform.CI95
+a,RVT-S Anytime Priority + cap - Full batch dAP,2.053,"gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.rvt_anytime_zohcap: bit_deficit - full_batch.dAP
+a,RVT-S Anytime Priority + cap - Full batch ci95,"[-0.086, 4.809]","gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.rvt_anytime_zohcap: bit_deficit - full_batch.CI95
+a,RVT-S Anytime Priority + cap - Uniform cap dAP,0.791,"gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.rvt_anytime_zohcap: bit_deficit - capped_uniform.dAP
+a,RVT-S Anytime Priority + cap - Uniform cap ci95,"[-1.719, 3.972]","gen1_12cam_jetson_timed_fleets (Fig. S3a, Table S13)",fleets.regimes.r4x12.key_contrasts.rvt_anytime_zohcap: bit_deficit - capped_uniform.CI95

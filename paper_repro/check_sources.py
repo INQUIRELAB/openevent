@@ -69,31 +69,31 @@ try:
 
     F2 = "fig2_overfill_anatomy_values.csv"
     check("Fig. 2b matched 50 ms-trained Gen1 resets -> no reset -> all capped",
-          (r(val(F2, "c1C_c21_reset whole_AP_470"), 1),
-           r(val(F2, "c1C_raw_ncr whole_AP_470"), 1),
-           r(val(F2, "c1C_uc_all_rad0p5 whole_AP_470"), 1)),
+          (r(val(F2, "finetuned_periodic_resets whole_AP_470"), 1),
+           r(val(F2, "finetuned_reset_free whole_AP_470"), 1),
+           r(val(F2, "finetuned_all_modes_cap_0p5s whole_AP_470"), 1)),
           ("48.1", "15.5", "48.8"))
 
     F3 = "fig3_cause_default_values.csv"
     check("Fig. 3a 3-seed L=11 left-half-plane vs 0.475 s decay floor",
-          (r(val(F3, "AP_ncr.lhp_only mean"), 2), r(val(F3, "AP_ncr.decay_floor mean"), 2)),
+          (r(val(F3, "No-reset AP stability-only mean"), 2), r(val(F3, "No-reset AP trained decay limit mean"), 2)),
           ("19.01", "47.65"))
     check("Fig. 3b 3-seed forward-context & S5-block transplant shares (%)",
           (r(val(F3, "forward_context_share_pct mean"), 2), r(val(F3, "s5_transplant_share_pct mean"), 2)),
           ("92.64", "92.57"))
     check("Fig. 3c tau/T = 0.5 minimum normalised AP across 10 vision curves",
-          r(val(F3, "plateau_tau_over_T_0p5 min_norm"), 3), "1.004")
+          r(val(F3, "operational near-half default min normalised AP"), 3), "1.004")
 
     F5 = "fig5_jetson_edge_values.csv"
     check("Fig. 5b clock-locked Jetson radial cap 1x/4x/12x",
-          tuple(r(val(F5, f"frozen_radial_0p5 {m} AP"), 2) for m in ("1x", "4x", "12x")), ("47.81", "47.36", "36.68"))
+          tuple(r(val(F5, f"0.5 s decay cap {m} AP"), 2) for m in ("1x", "4x", "12x")), ("47.81", "47.36", "36.68"))
     check("Fig. 5b clock-locked Jetson floor-only 1x/4x/12x",
-          tuple(r(val(F5, f"trained_floor_only {m} AP"), 2) for m in ("1x", "4x", "12x")), ("47.72", "47.58", "37.42"))
+          tuple(r(val(F5, f"trained decay limit {m} AP"), 2) for m in ("1x", "4x", "12x")), ("47.72", "47.58", "37.42"))
     check("Fig. 5d live 9-stream Bit-Deficit on time (%) and common-label AP",
-          (r(val(F5, "bit-deficit on-time %"), 1), r(val(F5, "bit-deficit common-label deadline AP"), 2)),
+          (r(val(F5, "Priority + cap on-time %"), 1), r(val(F5, "Priority + cap common-label deadline AP"), 2)),
           ("85.2", "32.49"))
     check("Fig. 5d Bit-Deficit minus full batch / uniform (AP)",
-          (r(val(F5, "bit-deficit - full-batch | deadline dAP"), 2), r(val(F5, "bit-deficit - uniform | deadline dAP"), 2)),
+          (r(val(F5, "Priority + cap - Full batch | deadline dAP"), 2), r(val(F5, "Priority + cap - Uniform cap | deadline dAP"), 2)),
           ("6.50", "1.70"))
 
     F6 = "fig6_engine_conformance_values.csv"
@@ -117,14 +117,14 @@ try:
     check("Supplementary Fig. S2b Gen1 all-470 query recovery (%) over 7 detectors",
           (len(rec), r(min(rec), 1), r(max(rec), 1)), (7, "82.2", "98.4"))
     check("Supplementary Fig. S2c 1 Mpx Class 1 at 50 ms certified/reversed/unresolved",
-          tuple(val(FS2, f"p90_cap_class1 50 ms {k}") for k in ("certified", "reversed", "unresolved")), ("7", "7", "1"))
+          tuple(val(FS2, f"Class 1 (p90 cap) 50 ms {k}") for k in ("certified", "reversed", "unresolved")), ("7", "7", "1"))
     for t in (100, 200, 250, 500):
         check(f"Supplementary Fig. S2c 1 Mpx Class 1 at {t} ms certified/reversed/unresolved",
-              tuple(val(FS2, f"p90_cap_class1 {t} ms {k}") for k in ("certified", "reversed", "unresolved")), ("0", "15", "0"))
+              tuple(val(FS2, f"Class 1 (p90 cap) {t} ms {k}") for k in ("certified", "reversed", "unresolved")), ("0", "15", "0"))
 
     FS3 = "figS3_fleet_server_mismatch_values.csv"
     check("Supplementary Fig. S3a 12-camera S5 radial: full batch / capped uniform / Bit-Deficit",
-          tuple(r(val(FS3, f"s5_static_radial0p5 {k} AP"), 2) for k in ("full batch", "capped uniform", "Bit-Deficit")),
+          tuple(r(val(FS3, f"S5 0.5 s decay cap {k} AP"), 2) for k in ("Full batch", "Uniform cap", "Priority + cap")),
           ("30.17", "31.42", "32.87"))
     check("Supplementary Fig. S3d maximum silent mismatch loss (AP)",
           r(val(FS3, "1Mpx_RVT-B allon delta_AP"), 1), "-22.2")
