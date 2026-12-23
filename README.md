@@ -143,7 +143,7 @@ for w in oe.stream("drive.raw", window_ms=50):
     detections = model.step(w, w.t_end_us - w.t_start_us, t_end_us=w.t_end_us)
 ```
 
-Fixed-clock S5-ViT cards validate their 50 ms schedule by default and keep their published chunk-reset cadence under `streaming="published"`. Calling `oe.models.cap_s5_radial_poles(model, tau_s=0.5, allow_offgrid=True)` caps every discrete pole at `|a| <= exp(-dt/tau)` in place, disables resets and enables arbitrary positive step intervals (`10 ms`, `150 ms`, sparse overload). `RollingHorizonS5` keeps only the last `T` of elapsed physical time with closed-form taps, and `openevent.bench.nonvision_stream` generates the deterministic multi-timescale synthetic regression streams.
+Fixed-clock S5-ViT cards validate their 50 ms schedule by default and keep their published chunk-reset cadence under `streaming="published"`. Calling `oe.models.cap_s5_radial_poles(model, tau_s=0.5, allow_offgrid=True)` caps every discrete pole at `|a| <= exp(-dt/tau)` in place, disables resets and enables arbitrary positive step intervals (`10 ms`, `150 ms`, sparse overload) with step-wise nominal Tustin input gains. `RollingHorizonS5` keeps only the last `T` of elapsed physical time with closed-form taps, and `openevent.bench.nonvision_stream` generates the deterministic multi-timescale synthetic regression streams.
 
 ### 4. Live streams and CLI
 

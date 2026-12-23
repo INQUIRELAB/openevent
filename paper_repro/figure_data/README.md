@@ -1,6 +1,6 @@
 # OpenEvent source data
 
-This folder holds the source measurements for Figures 1 to 6, Supplementary Figures S1 to S3, and the primary statistical tables. `../SHA256SUMS` covers every file here and in `../splits/`. To verify checksums and headline numbers, run `python -B paper_repro/check_sources.py` from the repository root or `sha256sum -c SHA256SUMS` from `paper_repro/`.
+This folder holds the source measurements for Figures 1 to 6, Supplementary Figures S1 to S3, and the primary statistical tables. `SHA256SUMS` covers every other file here and in the subfolders. To check them, run `sha256sum -c SHA256SUMS` from this folder.
 
 ## Files by display item
 
@@ -11,8 +11,8 @@ This folder holds the source measurements for Figures 1 to 6, Supplementary Figu
 | Figure 2b, Table S7 | `blind8_audit/`, described below. |
 | Figure 2c,d, Table S1 | `fig2cd_overfill_anatomy_values.csv`. |
 | Table 2, Supplementary Note 1 | `carried_state_18k_mixed.json` holds the 18,000-step half-streaming retraining with working memory: AP by schedule and stream time, paired intervals and stability audits. `table2_rvts_carry_controls.json` holds the released and zero-state fine-tuned RVT-S paired contrasts. `corrected_rescoring_values.json` also records the earlier 6,000-step all-streaming run (`44.60` vs `44.01` AP without box border clamping). `upstream_s5vit_reproduction.json` holds the runs inside the released S5-ViT repository before and after the one-line correction. `sslad_eventssm_boundary_audit.json` holds the frozen SSLA-Det prediction, mode counts and all SSLA-Det and EventSSM conditions. |
-| Figure 3, Tables 1, S3, S4 | `fig3_cause_default_values.csv`, `fig3a_mode_decay_rates.csv`, `lane2_lhp_forward_context.json` and `lane3_multiduration_heldout.json`. |
-| Figure 4, Tables 1, S3, S8, S9 | `fig4_generality_clocks_values.csv`, `m2_frames.npz`, `m2_late_recall_summary.json`, `corrected_rescoring_values.json` and `lane3_etram_nondriving.json`. |
+| Figure 3, Tables 1, S3, S4 | `fig3a_mode_decay_rates.csv` (Fig. 3b 720-mode decay rates; filename retained for compatibility), `fig3_cause_default_values.csv` (Fig. 3c--e), `lane2_lhp_forward_context.json` and `lane3_multiduration_heldout.json`. |
+| Figure 4, Tables 1, S3, S8, S9 | `fig4_generality_clocks_values.csv` (Fig. 4b--d), `m2_frames.npz`, `m2_late_recall_summary.json`, `corrected_rescoring_values.json` and `lane3_etram_nondriving.json`. |
 | Figure 5a, Table S16 | `fig5_26config_manifest.csv` lists all 26 detector configurations (25 released checkpoints; SAST-CB reuses SAST-base weights) with recording counts, evaluator, published AP, unrounded OpenEvent AP and checkpoint SHA-256. `fig5_engine_values.csv` holds the plotted values. |
 | Figure 5b,c, Table S17 | `fig5_engine_values.csv` also holds layout loading and file outcomes. PASS counts files whose ordered event tuples are identical. The two DSEC files marked OFFSET agree after applying the time offset stored in the file. OpenEvent read 495 files: 493 exact and 2 with that offset. Other libraries were tested on 493 distinct files. |
 | Figures 5d, S3b,d, Table S14 | `lane4b_streaming_decoders_default_malloc.json`. In `results`, `dec` is decoding alone and `cpur` is decoding into a reused tensor. Each ratio divides the OpenEvent median windows per second by the OpenEB median. `cpu` is a separate control with fresh allocation. |
@@ -23,7 +23,7 @@ This folder holds the source measurements for Figures 1 to 6, Supplementary Figu
 | Figure S3a, Table S15 | `figS3_swap.csv`. |
 | Figure S3c,e | `figS3_reader_and_seek_values.csv`. |
 
-`../splits/` contains the official Gen1 and 1 Mpx test lists.
+`splits/` contains the official Gen1 and 1 Mpx test lists.
 
 ## Memory-lifetime audit (`blind8_audit/`)
 

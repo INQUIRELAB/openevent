@@ -1,62 +1,62 @@
 panel,label,value,source,field
-a,Gen1 S5-ViT-S periodic_resets AP,46.551,gen1_s5vit_s_released_470 (Table S1),periodic_resets
-a,Gen1 S5-ViT-S no_memory_reset AP,14.651,gen1_s5vit_s_released_470 (Table S1),no_memory_reset
-a,Gen1 S5-ViT-S fixed_weight_decay_cap AP,47.191,gen1_s5vit_s_released_470 (Table S1),fixed_weight_decay_cap
-a,Gen1 S5-ViT-B periodic_resets AP,47.715,"gen1_s5vit_b_released_470 (Table S1, S3)",periodic_resets
-a,Gen1 S5-ViT-B no_memory_reset AP,21.908,"gen1_s5vit_b_released_470 (Table S1, S3)",no_memory_reset
-a,Gen1 S5-ViT-B fixed_weight_decay_cap AP,48.338,"gen1_s5vit_b_released_470 (Table S1, S3)",fixed_weight_decay_cap
-a,Gen1 S4D/ZOH periodic_resets AP,47.011,"gen1_s4d_zoh_stable_470 (Table S1, S3)",periodic_resets
-a,Gen1 S4D/ZOH no_memory_reset AP,19.984,"gen1_s4d_zoh_stable_470 (Table S1, S3)",no_memory_reset
-a,Gen1 S4D/ZOH fixed_weight_decay_cap AP,47.676,"gen1_s4d_zoh_stable_470 (Table S1, S3)",fixed_weight_decay_cap
-a,Gen1 selective periodic_resets AP,47.125,gen1_selective_step_control_470 (Table S1),periodic_resets
-a,Gen1 selective no_memory_reset AP,19.952,gen1_selective_step_control_470 (Table S1),no_memory_reset
-a,Gen1 selective fixed_weight_decay_cap AP,47.76,gen1_selective_step_control_470 (Table S1),fixed_weight_decay_cap
-a,1 Mpx S5-ViT-S periodic_resets AP,46.591,vision_radial_cap_10curve_sweep (Table S8),periodic_resets
-a,1 Mpx S5-ViT-S no_memory_reset AP,1.53,vision_radial_cap_10curve_sweep (Table S8),no_memory_reset
-a,1 Mpx S5-ViT-S fixed_weight_decay_cap AP,46.769,vision_radial_cap_10curve_sweep (Table S8),fixed_weight_decay_cap
-a,1 Mpx S5-ViT-B periodic_resets AP,47.804,vision_radial_cap_10curve_sweep (Table S8),periodic_resets
-a,1 Mpx S5-ViT-B no_memory_reset AP,2.13,vision_radial_cap_10curve_sweep (Table S8),no_memory_reset
-a,1 Mpx S5-ViT-B fixed_weight_decay_cap AP,48.11,vision_radial_cap_10curve_sweep (Table S8),fixed_weight_decay_cap
-b,Gen1 S5-S 150ms cap_minus_resets_AP,1.875,"gen1_offgrid_radial_minus_resets (Table S1, S3)",delta_AP
-b,Gen1 S5-S 4x_irreg cap_minus_resets_AP,1.234,"gen1_offgrid_radial_minus_resets (Table S1, S3)",delta_AP
-b,Gen1 S5-B 150ms cap_minus_resets_AP,1.433,"gen1_s5vit_b_released_470 (Table S1, S3)",delta_AP
-b,Gen1 S5-B 4x_irreg cap_minus_resets_AP,1.079,"gen1_s5vit_b_released_470 (Table S1, S3)",delta_AP
-b,1 Mpx S5-S 4x_irreg cap_minus_resets_AP,3.617,vision_radial_cap_10curve_sweep (Table S8),delta_AP
-b,1 Mpx S5-B 4x_irreg cap_minus_resets_AP,2.41,vision_radial_cap_10curve_sweep (Table S8),delta_AP
-c,Small 10ms rolling_minus_500ms_reset_AP,1.753,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_s_120.modes.rate_10ms.diff
-c,Small 10ms ci95,"[1.143, 2.39]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_s_120.modes.rate_10ms.ci95
-c,Small 150ms rolling_minus_500ms_reset_AP,2.239,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_s_120.modes.rate_150ms.diff
-c,Small 150ms ci95,"[1.651, 2.605]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_s_120.modes.rate_150ms.ci95
-c,Small 4x_irreg rolling_minus_500ms_reset_AP,1.915,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.SW_s5vit_s_120.modes.overload_4x_irreg.diff
-c,Small 4x_irreg ci95,"[1.487, 2.302]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.SW_s5vit_s_120.modes.overload_4x_irreg.ci95
-c,Base 10ms rolling_minus_500ms_reset_AP,0.273,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_b_120.modes.rate_10ms.diff
-c,Base 10ms ci95,"[-0.468, 0.775]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_b_120.modes.rate_10ms.ci95
-c,Base 150ms rolling_minus_500ms_reset_AP,2.575,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_b_120.modes.rate_150ms.diff
-c,Base 150ms ci95,"[1.78, 2.965]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_b_120.modes.rate_150ms.ci95
-c,Base 4x_irreg rolling_minus_500ms_reset_AP,2.208,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.SW_s5vit_b_120.modes.overload_4x_irreg.diff
-c,Base 4x_irreg ci95,"[1.467, 2.633]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.SW_s5vit_b_120.modes.overload_4x_irreg.ci95
-b,Gen1 S5-B 150ms ci95,"[1.041, 1.736]","gen1_s5vit_b_released_470 (Table S1, S3)",pairs.decay_cap_0p5s_minus_periodic_resets.rate_150ms.ci95
-b,Gen1 S5-B 4x_irreg ci95,"[0.824, 1.263]","gen1_s5vit_b_released_470 (Table S1, S3)",pairs.decay_cap_0p5s_minus_periodic_resets.overload_4x_fullgap.ci95
-b,1 Mpx S5-S 4x_irreg ci95,"[2.55, 4.133]",vision_radial_cap_10curve_sweep (Table S8),mpx.s.overload_4x_irreg.paired.decay_cap_0p249s_minus_periodic_resets.ci95
-b,1 Mpx S5-B 4x_irreg ci95,"[1.901, 2.928]",vision_radial_cap_10curve_sweep (Table S8),mpx.b.overload_4x_irreg.paired.decay_cap_0p249s_minus_periodic_resets.ci95
-b,Gen1 S5-S 150ms ci95,"[1.279, 2.248]",gen1_s5vit_s_released_paired_capture_bootstrap_470 (Table S3),paired_capture_bootstrap.rel_s_c21_minus_rel_s_fixed_rad_0p5.rate_150ms.470.CI95 (sign flipped to cap minus resets)
-b,Gen1 S5-S 4x sparse ci95,"[0.761, 1.493]",gen1_s5vit_s_released_paired_capture_bootstrap_470 (Table S3),paired_capture_bootstrap.rel_s_c21_minus_rel_s_fixed_rad_0p5.overload_4x_fullgap.470.CI95 (sign flipped to cap minus resets)
-a,eTraM Static (L=10) periodic_resets AP,25.20,lane3_etram_nondriving.json (Table 1),models.ft_L10.ap.periodic_L10.all
-a,eTraM Static (L=10) no_memory_reset AP,0.48,lane3_etram_nondriving.json (Table 1),models.ft_L10.ap.raw.all
-a,eTraM Static (L=10) fixed_weight_decay_cap AP,25.73,lane3_etram_nondriving.json (Table 1),models.ft_L10.ap.cap_0.25s.all
-a,eTraM Static (L=21) periodic_resets AP,23.92,lane3_etram_nondriving.json (Table 1),models.ft_L21.ap.periodic_L21.all
-a,eTraM Static (L=21) no_memory_reset AP,0.62,lane3_etram_nondriving.json (Table 1),models.ft_L21.ap.raw.all
-a,eTraM Static (L=21) fixed_weight_decay_cap AP,24.75,lane3_etram_nondriving.json (Table 1),models.ft_L21.ap.cap_0.525s.all
-a,Gen1 Mamba-2 (SSD) periodic_resets AP,41.8396,corrected_rescoring_values.json,mamba2.aligned_50ms.reset_550ms
-a,Gen1 Mamba-2 (SSD) no_memory_reset AP,2.6696,corrected_rescoring_values.json,mamba2.aligned_50ms.reset_free
-a,Gen1 Mamba-2 (SSD) fixed_weight_decay_cap AP,43.339,corrected_rescoring_values.json,mamba2.aligned_50ms.cap_0p5s
-a,Gen1 SMamba periodic_resets AP,48.068,corrected_rescoring_values.json,smamba_gen1.periodic.ap
-a,Gen1 SMamba no_memory_reset AP,51.58,corrected_rescoring_values.json,smamba_gen1.reset_free.ap
-a,1 Mpx SMamba (val) periodic_resets AP,38.5045,blind8_lifetime_audit.csv,AP_periodic
-a,1 Mpx SMamba (val) no_memory_reset AP,45.2141,blind8_lifetime_audit.csv,AP_unbroken
-b,Gen1 Mamba-2 (SSD) 50ms cap_minus_resets_AP,1.4994,corrected_rescoring_values.json,mamba2.aligned_50ms.cap_minus_reset
-b,Gen1 Mamba-2 (SSD) 150ms cap_minus_resets_AP,0.9958,corrected_rescoring_values.json,mamba2.coarse_150ms.cap_minus_reset
-b,Gen1 Mamba-2 (SSD) 4x_sparse cap_minus_resets_AP,1.7694,corrected_rescoring_values.json,mamba2.sparse_4x.cap_minus_reset
-b,Gen1 Mamba-2 (SSD) 50ms ci95,"[1.1945, 1.7898]",corrected_rescoring_values.json,mamba2.aligned_50ms.cap_minus_reset_ci95
-b,Gen1 Mamba-2 (SSD) 150ms ci95,"[0.7767, 1.2421]",corrected_rescoring_values.json,mamba2.coarse_150ms.cap_minus_reset_ci95
-b,Gen1 Mamba-2 (SSD) 4x_sparse ci95,"[1.2697, 2.0297]",corrected_rescoring_values.json,mamba2.sparse_4x.cap_minus_reset_ci95
+b,Gen1 S5-ViT-S periodic_resets AP,46.551,gen1_s5vit_s_released_470 (Table S1),periodic_resets
+b,Gen1 S5-ViT-S no_memory_reset AP,14.651,gen1_s5vit_s_released_470 (Table S1),no_memory_reset
+b,Gen1 S5-ViT-S fixed_weight_decay_cap AP,47.191,gen1_s5vit_s_released_470 (Table S1),fixed_weight_decay_cap
+b,Gen1 S5-ViT-B periodic_resets AP,47.715,"gen1_s5vit_b_released_470 (Table S1, S3)",periodic_resets
+b,Gen1 S5-ViT-B no_memory_reset AP,21.908,"gen1_s5vit_b_released_470 (Table S1, S3)",no_memory_reset
+b,Gen1 S5-ViT-B fixed_weight_decay_cap AP,48.338,"gen1_s5vit_b_released_470 (Table S1, S3)",fixed_weight_decay_cap
+b,Gen1 S4D/ZOH periodic_resets AP,47.011,"gen1_s4d_zoh_stable_470 (Table S1, S3)",periodic_resets
+b,Gen1 S4D/ZOH no_memory_reset AP,19.984,"gen1_s4d_zoh_stable_470 (Table S1, S3)",no_memory_reset
+b,Gen1 S4D/ZOH fixed_weight_decay_cap AP,47.676,"gen1_s4d_zoh_stable_470 (Table S1, S3)",fixed_weight_decay_cap
+b,Gen1 selective periodic_resets AP,47.125,"gen1_selective_step_control_470 (Table S1, supp. control)",periodic_resets
+b,Gen1 selective no_memory_reset AP,19.952,"gen1_selective_step_control_470 (Table S1, supp. control)",no_memory_reset
+b,Gen1 selective fixed_weight_decay_cap AP,47.76,"gen1_selective_step_control_470 (Table S1, supp. control)",fixed_weight_decay_cap
+b,1 Mpx S5-ViT-S periodic_resets AP,46.591,vision_radial_cap_10curve_sweep (Table S9),periodic_resets
+b,1 Mpx S5-ViT-S no_memory_reset AP,1.53,vision_radial_cap_10curve_sweep (Table S9),no_memory_reset
+b,1 Mpx S5-ViT-S fixed_weight_decay_cap AP,46.769,vision_radial_cap_10curve_sweep (Table S9),fixed_weight_decay_cap
+b,1 Mpx S5-ViT-B periodic_resets AP,47.804,vision_radial_cap_10curve_sweep (Table S9),periodic_resets
+b,1 Mpx S5-ViT-B no_memory_reset AP,2.13,vision_radial_cap_10curve_sweep (Table S9),no_memory_reset
+b,1 Mpx S5-ViT-B fixed_weight_decay_cap AP,48.11,vision_radial_cap_10curve_sweep (Table S9),fixed_weight_decay_cap
+c,Gen1 S5-S 150ms cap_minus_resets_AP,1.875,"gen1_offgrid_radial_minus_resets (Table S1, S3)",delta_AP
+c,Gen1 S5-S 4x_irreg cap_minus_resets_AP,1.234,"gen1_offgrid_radial_minus_resets (Table S1, S3)",delta_AP
+c,Gen1 S5-B 150ms cap_minus_resets_AP,1.433,"gen1_s5vit_b_released_470 (Table S1, S3)",delta_AP
+c,Gen1 S5-B 4x_irreg cap_minus_resets_AP,1.079,"gen1_s5vit_b_released_470 (Table S1, S3)",delta_AP
+c,1 Mpx S5-S 4x_irreg cap_minus_resets_AP,3.617,vision_radial_cap_10curve_sweep (Table S9),delta_AP
+c,1 Mpx S5-B 4x_irreg cap_minus_resets_AP,2.41,vision_radial_cap_10curve_sweep (Table S9),delta_AP
+d,Small 10ms rolling_minus_500ms_reset_AP,1.753,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_s_120.modes.rate_10ms.diff
+d,Small 10ms ci95,"[1.143, 2.39]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_s_120.modes.rate_10ms.ci95
+d,Small 150ms rolling_minus_500ms_reset_AP,2.239,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_s_120.modes.rate_150ms.diff
+d,Small 150ms ci95,"[1.651, 2.605]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_s_120.modes.rate_150ms.ci95
+d,Small 4x_irreg rolling_minus_500ms_reset_AP,1.915,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.SW_s5vit_s_120.modes.overload_4x_irreg.diff
+d,Small 4x_irreg ci95,"[1.487, 2.302]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.SW_s5vit_s_120.modes.overload_4x_irreg.ci95
+d,Base 10ms rolling_minus_500ms_reset_AP,0.273,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_b_120.modes.rate_10ms.diff
+d,Base 10ms ci95,"[-0.468, 0.775]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_b_120.modes.rate_10ms.ci95
+d,Base 150ms rolling_minus_500ms_reset_AP,2.575,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_b_120.modes.rate_150ms.diff
+d,Base 150ms ci95,"[1.78, 2.965]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.EQ_s5vit_b_120.modes.rate_150ms.ci95
+d,Base 4x_irreg rolling_minus_500ms_reset_AP,2.208,1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.SW_s5vit_b_120.modes.overload_4x_irreg.diff
+d,Base 4x_irreg ci95,"[1.467, 2.633]",1mpx_s5vit_rolling_and_cap_120 (Table S8),cohorts.SW_s5vit_b_120.modes.overload_4x_irreg.ci95
+c,Gen1 S5-B 150ms ci95,"[1.041, 1.736]","gen1_s5vit_b_released_470 (Table S1, S3)",pairs.decay_cap_0p5s_minus_periodic_resets.rate_150ms.ci95
+c,Gen1 S5-B 4x_irreg ci95,"[0.824, 1.263]","gen1_s5vit_b_released_470 (Table S1, S3)",pairs.decay_cap_0p5s_minus_periodic_resets.overload_4x_fullgap.ci95
+c,1 Mpx S5-S 4x_irreg ci95,"[2.55, 4.133]",vision_radial_cap_10curve_sweep (Table S9),mpx.s.overload_4x_irreg.paired.decay_cap_0p249s_minus_periodic_resets.ci95
+c,1 Mpx S5-B 4x_irreg ci95,"[1.901, 2.928]",vision_radial_cap_10curve_sweep (Table S9),mpx.b.overload_4x_irreg.paired.decay_cap_0p249s_minus_periodic_resets.ci95
+c,Gen1 S5-S 150ms ci95,"[1.279, 2.248]",gen1_s5vit_s_released_paired_capture_bootstrap_470 (Table S3),paired_capture_bootstrap.rel_s_c21_minus_rel_s_fixed_rad_0p5.rate_150ms.470.CI95 (sign flipped to cap minus resets)
+c,Gen1 S5-S 4x sparse ci95,"[0.761, 1.493]",gen1_s5vit_s_released_paired_capture_bootstrap_470 (Table S3),paired_capture_bootstrap.rel_s_c21_minus_rel_s_fixed_rad_0p5.overload_4x_fullgap.470.CI95 (sign flipped to cap minus resets)
+b,eTraM Static (L=10) periodic_resets AP,25.20,lane3_etram_nondriving.json (Table 1),models.ft_L10.ap.periodic_L10.all
+b,eTraM Static (L=10) no_memory_reset AP,0.48,lane3_etram_nondriving.json (Table 1),models.ft_L10.ap.raw.all
+b,eTraM Static (L=10) fixed_weight_decay_cap AP,25.73,lane3_etram_nondriving.json (Table 1),models.ft_L10.ap.cap_0.25s.all
+b,eTraM Static (L=21) periodic_resets AP,23.92,lane3_etram_nondriving.json (Table 1),models.ft_L21.ap.periodic_L21.all
+b,eTraM Static (L=21) no_memory_reset AP,0.62,lane3_etram_nondriving.json (Table 1),models.ft_L21.ap.raw.all
+b,eTraM Static (L=21) fixed_weight_decay_cap AP,24.75,lane3_etram_nondriving.json (Table 1),models.ft_L21.ap.cap_0.525s.all
+b,Gen1 Mamba-2 (SSD) periodic_resets AP,41.8396,corrected_rescoring_values.json,mamba2.aligned_50ms.reset_550ms
+b,Gen1 Mamba-2 (SSD) no_memory_reset AP,2.6696,corrected_rescoring_values.json,mamba2.aligned_50ms.reset_free
+b,Gen1 Mamba-2 (SSD) fixed_weight_decay_cap AP,43.339,corrected_rescoring_values.json,mamba2.aligned_50ms.cap_0p5s
+b,Gen1 SMamba periodic_resets AP,48.068,corrected_rescoring_values.json,smamba_gen1.periodic.ap
+b,Gen1 SMamba no_memory_reset AP,51.58,corrected_rescoring_values.json,smamba_gen1.reset_free.ap
+b,1 Mpx SMamba (val) periodic_resets AP,38.5045,blind8_lifetime_audit.csv,AP_periodic
+b,1 Mpx SMamba (val) no_memory_reset AP,45.2141,blind8_lifetime_audit.csv,AP_unbroken
+c,Gen1 Mamba-2 (SSD) 50ms cap_minus_resets_AP,1.4994,corrected_rescoring_values.json,mamba2.aligned_50ms.cap_minus_reset
+c,Gen1 Mamba-2 (SSD) 150ms cap_minus_resets_AP,0.9958,corrected_rescoring_values.json,mamba2.coarse_150ms.cap_minus_reset
+c,Gen1 Mamba-2 (SSD) 4x_sparse cap_minus_resets_AP,1.7694,corrected_rescoring_values.json,mamba2.sparse_4x.cap_minus_reset
+c,Gen1 Mamba-2 (SSD) 50ms ci95,"[1.1945, 1.7898]",corrected_rescoring_values.json,mamba2.aligned_50ms.cap_minus_reset_ci95
+c,Gen1 Mamba-2 (SSD) 150ms ci95,"[0.7767, 1.2421]",corrected_rescoring_values.json,mamba2.coarse_150ms.cap_minus_reset_ci95
+c,Gen1 Mamba-2 (SSD) 4x_sparse ci95,"[1.2697, 2.0297]",corrected_rescoring_values.json,mamba2.sparse_4x.cap_minus_reset_ci95

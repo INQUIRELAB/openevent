@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.2
+
+Aligned off-grid S5-ViT input coupling in the Python SDK with Supplementary Note 5, updated README figures with the final publication panels, and cleaned figure source-data panel labels (*OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*). The core Rust workspace and Python `event-vision-sdk` package remain at `1.0.0`.
+
+- Updated `openevent.models._radial_and_rolling._cap_stepped_s5_for_dt` and `tests/test_radial_and_rolling.py` so off-grid `allow_offgrid=True` steps recompute step-wise nominal bilinear Tustin input gains alongside the radial pole cap, matching `paper_repro/operators/discrete_radial_cap.py` and Supplementary Note 5.
+- Updated `assets/fig1_overview.png` and `assets/fig3_cause_default.png` to the final publication figures (biological retina/neuron overview strip, straight radial pole projections, and updated Fig. 3 panels).
+- Cleaned `paper_repro/figure_data/fig3a_mode_decay_rates.csv` (1,440 mode rows only, removing 104 legacy rows) and aligned panel letters in `fig3a_mode_decay_rates.csv`, `fig3_cause_default_values.csv`, and `fig4_generality_clocks_values.csv` with the final manuscript figures.
+
 ## 1.1.1
 
 Synced final publication figures and source-data additions aligned with the revised manuscript (*OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*). The core Rust workspace and Python `event-vision-sdk` package remain at `1.0.0`.

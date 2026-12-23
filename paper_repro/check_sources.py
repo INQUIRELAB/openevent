@@ -134,10 +134,14 @@ chk(
 
 
 with (root / "figure_data/fig3a_mode_decay_rates.csv").open(encoding="utf-8") as _f:
-    _lam = [float(r["x"]) for r in csv.DictReader(_f) if r["label"].startswith("s5vit_s_finetuned_50ms pole_ecdf")]
+    _all_3a = list(csv.DictReader(_f))
+    _lam = [float(r["x"]) for r in _all_3a if r["label"].startswith("s5vit_s_finetuned_50ms pole_ecdf")]
 chk(
-    "Fig. 3a 720 learned modes (80 growing, 629 slow stable)",
-    len(_lam) == 720
+    "Fig. 3b 720 learned modes (80 growing, 629 slow stable; 1,440 clean rows)",
+    len(_all_3a) == 1440
+    and all(r["panel"] == "b" for r in _all_3a)
+    and not any("smamba" in r["label"].lower() for r in _all_3a)
+    and len(_lam) == 720
     and sum(v > 0 for v in _lam) == 80
     and sum(-1.0 / 1.05 < v <= 0 for v in _lam) == 629,
 )

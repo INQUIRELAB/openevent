@@ -294,9 +294,13 @@ def test_fixed_s5_cards_reject_offgrid_by_default_and_accept_after_allow_offgrid
 
         def discretize(self, Lambda, B_tilde, step):
             lam = torch.view_as_complex(Lambda.double())
-            z = lam * step.double()
-            a = (1.0 + 0.5 * z) / (1.0 - 0.5 * z)
-            return torch.view_as_real(a).float(), B_tilde
+            b_t = torch.view_as_complex(B_tilde.double())
+            s = step.double()
+            z = lam * s
+            inv = 1.0 / (1.0 - 0.5 * z)
+            a = inv * (1.0 + 0.5 * z)
+            b_bar = (inv * s) * b_t
+            return torch.view_as_real(a).float(), torch.view_as_real(b_bar).float()
 
     class S5Layer(torch.nn.Module):
         def __init__(self, lam_c, dt_val=0.05):
@@ -347,11 +351,25 @@ def test_fixed_s5_cards_reject_offgrid_by_default_and_accept_after_allow_offgrid
         with pytest.raises(ValueError, match="exceeds dt_us"):
             cm._clock(10_000, None, 50_000)
 
-        # Per-step rescaling keeps every pole within exp(-dt / tau_s) and leaves b fixed
+        # Per-step rescaling keeps every pole within exp(-dt / tau_s) and updates b to the step-wise nominal Tustin gain
+        b_tilde_c = torch.view_as_complex(layer.seq.get_BC_tilde()[0].double())
+        nom_step = torch.exp(layer.seq.log_step.double())
         for dt_us in (10_000, 150_000, 200_000, 50_000):
             _cap_stepped_s5_for_dt(backend, dt_us)
             live = torch.complex(layer._lr.double(), layer._li.double())
-            rho = math.exp(-(dt_us / 1_000_000.0) / tau_s)
+            live_b = torch.complex(layer._br.double(), layer._bi.double())
+            dt_s = dt_us / 1_000_000.0
+            rho = math.exp(-dt_s / tau_s)
             assert float(live.abs().max()) <= rho * (1 + 1e-6)
             assert fp16_pole_check(live)["n_ge_1"] == 0
-            assert torch.equal(layer._br, br0) and torch.equal(layer._bi, bi0)
+            s_k = nom_step * (dt_s / 0.05)
+            z_k = lam * s_k
+            exp_a = apply_discrete_radial_cap((1.0 + 0.5 * z_k) / (1.0 - 0.5 * z_k), dt_s, tau_s)
+            exp_b = (s_k / (1.0 - 0.5 * z_k)) * b_tilde_c
+            torch.testing.assert_close(live, exp_a, rtol=1e-5, atol=1e-6)
+            torch.testing.assert_close(live_b, exp_b, rtol=1e-5, atol=1e-6)
+            if dt_us == 50_000:
+                torch.testing.assert_close(layer._br, br0, rtol=1e-6, atol=1e-6)
+                torch.testing.assert_close(layer._bi, bi0, rtol=1e-6, atol=1e-6)
+            else:
+                assert not torch.allclose(layer._br, br0)
