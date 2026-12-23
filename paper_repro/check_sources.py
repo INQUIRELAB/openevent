@@ -1,4 +1,5 @@
 """Offline integrity and headline verification for paper_repro."""
+import csv
 import hashlib
 import json
 import pathlib
@@ -129,6 +130,24 @@ chk(
             ("m2x12", "baked_raw_noreset", 19.79),
         ]
     ),
+)
+
+
+with (root / "figure_data/fig3a_mode_decay_rates.csv").open(encoding="utf-8") as _f:
+    _lam = [float(r["x"]) for r in csv.DictReader(_f) if r["label"].startswith("s5vit_s_finetuned_50ms pole_ecdf")]
+chk(
+    "Fig. 3a 720 learned modes (80 growing, 629 slow stable)",
+    len(_lam) == 720
+    and sum(v > 0 for v in _lam) == 80
+    and sum(-1.0 / 1.05 < v <= 0 for v in _lam) == 629,
+)
+
+m2_rec = js("figure_data/m2_late_recall_summary.json")
+chk(
+    "Fig. 4a Mamba-2 late recall (2,489 views: 0.00% -> 78.31%)",
+    m2_rec["n_late_views"] == 2489
+    and m2_rec["mean_view_recall_reset_free"] == 0.0
+    and near(m2_rec["mean_view_recall_cap_0p5s_pct"], 78.31, 0.02),
 )
 
 print(f"Summary: {len(lines)} checksums, {sum(checks)}/{len(checks)} headline checks")

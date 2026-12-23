@@ -216,7 +216,7 @@ ATIS (N-MNIST `.bin`) · NumPy `.npy` · NumPy archive `.npz` · AEDAT 2.0 DAVIS
 
 ## Reproduce the Paper
 
-The paper is *OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*. [`paper_repro/`](paper_repro/) holds 38 verified source-data files (36 files in `figure_data/` covering Figs. 1 to 6 and Supplementary Figs. S1 to S3, plus the official Gen1 `n=470` and 1 Mpx `n=120` test split lists in `splits/`), standalone runnable operators, the `git apply`-verified upstream S5-ViT carry patch and self-test, the SSLA-Det state-carry hook points patch, the offline preregistration verifier, the causal Availability AP selector, and the single-arm streaming decoder benchmark:
+The paper is *OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*. [`paper_repro/`](paper_repro/) holds 41 verified source-data files (39 files in `figure_data/` covering Figs. 1 to 6 and Supplementary Figs. S1 to S3, plus the official Gen1 `n=470` and 1 Mpx `n=120` test split lists in `splits/`), standalone runnable operators, the `git apply`-verified upstream S5-ViT carry patch and self-test, the SSLA-Det state-carry hook points patch, the offline preregistration verifier, the causal Availability AP selector, and the single-arm streaming decoder benchmark:
 
 ```sh
 python -B paper_repro/check_sources.py

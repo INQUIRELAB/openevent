@@ -10,9 +10,9 @@ This folder holds the source measurements for Figures 1 to 6, Supplementary Figu
 | Figure 2a, Tables 1, S2 | `fig2a_reset_audit_values.csv`, `corrected_rescoring_values.json` and, for SSLA-Det, `sslad_eventssm_boundary_audit.json`. An empty interval means that the comparison is a point estimate. |
 | Figure 2b, Table S7 | `blind8_audit/`, described below. |
 | Figure 2c,d, Table S1 | `fig2cd_overfill_anatomy_values.csv`. |
-| Table 2, Supplementary Note 1 | `carried_state_18k_mixed.json` holds the 18,000-step half-streaming retraining with working memory: AP by schedule and stream time, paired intervals and stability audits. `table2_rvts_carry_controls.json` holds the released and zero-state fine-tuned RVT-S paired contrasts. `corrected_rescoring_values.json` also records the earlier 6,000-step all-streaming run (`44.60` vs `44.01` AP without box border clamping). `upstream_s5vit_reproduction.json` holds the runs inside the released S5-ViT repository before and after the one-line correction. `sslad_eventssm_boundary_audit.json` holds the frozen SSLA-Det prediction, mode counts and all SSLA-Det and EventSSM arms. |
-| Figure 3, Tables 1, S3, S4 | `fig3_cause_default_values.csv`, `lane2_lhp_forward_context.json` and `lane3_multiduration_heldout.json`. |
-| Figure 4, Tables 1, S3, S8, S9 | `fig4_generality_clocks_values.csv`, `corrected_rescoring_values.json` and `lane3_etram_nondriving.json`. |
+| Table 2, Supplementary Note 1 | `carried_state_18k_mixed.json` holds the 18,000-step half-streaming retraining with working memory: AP by schedule and stream time, paired intervals and stability audits. `table2_rvts_carry_controls.json` holds the released and zero-state fine-tuned RVT-S paired contrasts. `corrected_rescoring_values.json` also records the earlier 6,000-step all-streaming run (`44.60` vs `44.01` AP without box border clamping). `upstream_s5vit_reproduction.json` holds the runs inside the released S5-ViT repository before and after the one-line correction. `sslad_eventssm_boundary_audit.json` holds the frozen SSLA-Det prediction, mode counts and all SSLA-Det and EventSSM conditions. |
+| Figure 3, Tables 1, S3, S4 | `fig3_cause_default_values.csv`, `fig3a_mode_decay_rates.csv`, `lane2_lhp_forward_context.json` and `lane3_multiduration_heldout.json`. |
+| Figure 4, Tables 1, S3, S8, S9 | `fig4_generality_clocks_values.csv`, `m2_frames.npz`, `m2_late_recall_summary.json`, `corrected_rescoring_values.json` and `lane3_etram_nondriving.json`. |
 | Figure 5a, Table S16 | `fig5_26config_manifest.csv` lists all 26 detector configurations (25 released checkpoints; SAST-CB reuses SAST-base weights) with recording counts, evaluator, published AP, unrounded OpenEvent AP and checkpoint SHA-256. `fig5_engine_values.csv` holds the plotted values. |
 | Figure 5b,c, Table S17 | `fig5_engine_values.csv` also holds layout loading and file outcomes. PASS counts files whose ordered event tuples are identical. The two DSEC files marked OFFSET agree after applying the time offset stored in the file. OpenEvent read 495 files: 493 exact and 2 with that offset. Other libraries were tested on 493 distinct files. |
 | Figures 5d, S3b,d, Table S14 | `lane4b_streaming_decoders_default_malloc.json`. In `results`, `dec` is decoding alone and `cpur` is decoding into a reused tensor. Each ratio divides the OpenEvent median windows per second by the OpenEB median. `cpu` is a separate control with fresh allocation. |
@@ -41,7 +41,7 @@ Protocol clarification. A note on conditional predictions in the sealed file say
 
 ## Three-duration decay-cap sweep (`lane3_multiduration_heldout.json`, `lane3_discrete_vs_continuous_26arms.csv`)
 
-Three strict-stability models (L = 10, 21, 60) were scored on 465 parent-disjoint Gen1 test recordings from 20 parent captures. The cap is the exact discrete rule |a| = min(|a|, exp(-dt/tau)). For all 26 capped arms the JSON records the largest multiplier after capping (`max_abs_a_s1_after`) and the bound (`rho_max`); they agree to within 64-bit rounding. `lane3_discrete_vs_continuous_26arms.csv` pairs all 26 discrete-cap arms against the prior continuous-time decay limit (+0.041 to +0.441 AP on 26/26 arms). Intervals use 1,000 paired draws over captures.
+Three strict-stability models (L = 10, 21, 60) were scored on 465 parent-disjoint Gen1 test recordings from 20 parent captures. The cap is the exact discrete rule |a| = min(|a|, exp(-dt/tau)). For all 26 capped conditions the JSON records the largest multiplier after capping (`max_abs_a_s1_after`) and the bound (`rho_max`); they agree to within 64-bit rounding. `lane3_discrete_vs_continuous_26arms.csv` pairs all 26 discrete-cap conditions against the prior continuous-time decay limit (+0.041 to +0.441 AP on 26/26 conditions). Intervals use 1,000 paired draws over captures.
 
 ## Jetson replay (`jetson_replay_20captures_scored.json`)
 
@@ -56,4 +56,4 @@ Results sit under `streaming_replay`. The mode keys are `m1` (real time), `m2` (
 | `baked_floor_only` | model trained with the 0.475 s decay limit, no cap at inference |
 | `radial0p5_unbaked`, `chunked_reset_unbaked` | cap or resets with coefficients recomputed for each elapsed gap |
 
-The paired contrasts use the same capture draws for both arms. Compute differences from the recorded values before rounding.
+The paired contrasts use the same capture draws for both conditions. Compute differences from the recorded values before rounding.

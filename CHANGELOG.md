@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1
+
+Synced final publication figures and source-data additions aligned with the revised manuscript (*OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*). The core Rust workspace and Python `event-vision-sdk` package remain at `1.0.0`.
+
+- Updated `assets/` with the redesigned Figs. 3 to 6 (720-mode decay landscape, chronological Mamba-2 street views, unified raw-byte and layout exactness summary, and live Jetson pipeline).
+- Added `paper_repro/figure_data/fig3a_mode_decay_rates.csv`, `m2_frames.npz`, and portable JSON receipt `m2_late_recall_summary.json` (all 2,489 late Gen1 Mamba-2 views: 0.00% without cap vs 78.31% with the 0.5 s cap), expanding `paper_repro/check_sources.py` to 12 headline checks and 56 SHA-256 checksums.
+
 ## 1.1.0
 
 Paper-reproduction and documentation release aligned with the final manuscript (*OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*). The core Rust workspace and Python `event-vision-sdk` package remain at `1.0.0`.

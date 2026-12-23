@@ -28,6 +28,6 @@ python -B paper_repro/verification/availability_scorer.py --selftest
 | `verification/ssla_carry.diff` | Pairs with `haohq19/ssla @ 4f6b528e` | Unified diff adding `pre_scan`/`post_scan` state-carry hook points to `MosAttention` (hook points only) | Fig. 2a; Table 1; Supp. Note 1 |
 | `verification/stream_decoder_benchmark.py` | Linux only; pairs with OpenEvent + OpenEB 5.2.0 | Single-arm worker and SHA-256 parity benchmark for single-core streaming decoding and reused-buffer CPU histograms | Fig. 5d; Fig. S3b,d; Table S14 |
 | `upstream_s5vit/` | Pairs with `uzh-rpg/ssms_event_cameras @ 7c871b55` | `git apply`-verified 1-line `diff_carry.patch`, 4-layer `selftest_carry.py`, `score_bins.py`, and `cap_ckpt.py` | Fig. 2a; Table 1; Supp. Note 1 |
-| `figure_data/` & `splits/` | Standalone | 38 verified source-data files (36 files in `figure_data/` plus the two official Gen1 and 1 Mpx test split lists in `splits/`) | Figs. 1--6; Supp. Figs. S1--S3 |
+| `figure_data/` & `splits/` | Standalone | 41 verified source-data files (39 files in `figure_data/` plus the two official Gen1 and 1 Mpx test split lists in `splits/`) | Figs. 1--6; Supp. Figs. S1--S3 |
 
 Datasets and upstream pretrained checkpoints are obtained from their original authors under their respective licenses. Fine-tuned and control checkpoints with SHA-256 digests accompany the archival Zenodo release planned upon acceptance.
