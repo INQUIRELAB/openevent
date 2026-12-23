@@ -5,22 +5,22 @@
     {
       "label": "18 file layouts",
       "value": 18,
-      "source": "Supplementary Table S19"
+      "source": "Supplementary Note 4"
     },
     {
-      "label": ">10x faster offline build",
-      "value": 10.3,
-      "source": "Supplementary Table S16 (streaming 10.30x Gen1, 18.88x 1 Mpx; batched 15.2x-20.6x)"
+      "label": "50 ms streaming windows",
+      "value": 50,
+      "source": "lane4b_streaming_decoders_default_malloc.json"
     },
     {
       "label": "50 ms deadline",
       "value": 50,
-      "source": "Fig. 5d / Supplementary Table S14"
+      "source": "Fig. 6b"
     },
     {
-      "label": "25 W 9-cam fleet",
+      "label": "25 W Jetson live S5-ViT-S",
       "value": 25,
-      "source": "Jetson Orin Nano Super 25 W, clock-locked 918 MHz"
+      "source": "Fig. 6, tracka_solo_capped_summary.json"
     }
   ],
   "panel_b": {
@@ -406,5 +406,5 @@
       71.554
     ]
   },
-  "release": "1.0.0"
+  "release": "1.1.0"
 }

@@ -1,0 +1,24 @@
+panel,label,value,source,field
+,Periodic resets <0.1s recall_pct,93.32,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rel_chunk.<0.1s
+,Periodic resets 0.1-0.5s recall_pct,58.15,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rel_chunk.0.1-0.5s
+,Periodic resets 0.5-1.0s recall_pct,45.76,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rel_chunk.0.5-1.0s
+,Periodic resets >=1 s recall_pct,39.51,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rel_chunk.>1.0s_combined
+,500 ms rolling <0.1s recall_pct,93.97,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rolling_500ms.<0.1s
+,500 ms rolling 0.1-0.5s recall_pct,61.68,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rolling_500ms.0.1-0.5s
+,500 ms rolling 0.5-1.0s recall_pct,50.44,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rolling_500ms.0.5-1.0s
+,500 ms rolling >=1 s recall_pct,37.13,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rolling_500ms.>1.0s_combined
+,0.25 s cap <0.1s recall_pct,93.34,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rad_tau0p25_ncr.<0.1s
+,0.25 s cap 0.1-0.5s recall_pct,59.01,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rad_tau0p25_ncr.0.1-0.5s
+,0.25 s cap 0.5-1.0s recall_pct,48.54,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rad_tau0p25_ncr.0.5-1.0s
+,0.25 s cap >=1 s recall_pct,37.88,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.rad_tau0p25_ncr.>1.0s_combined
+,Stateless <0.1s recall_pct,89.39,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.stateless_s5.<0.1s
+,Stateless 0.1-0.5s recall_pct,45.33,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.stateless_s5.0.1-0.5s
+,Stateless 0.5-1.0s recall_pct,40.94,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.stateless_s5.0.5-1.0s
+,Stateless >=1 s recall_pct,29.58,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.stateless_s5.>1.0s_combined
+,Fixed-margin <0.1s recall_pct,51.68,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.<0.1s
+,Fixed-margin 0.1-0.5s recall_pct,23.77,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.0.1-0.5s
+,Fixed-margin 0.5-1.0s recall_pct,19.96,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.0.5-1.0s
+,Fixed-margin >=1 s recall_pct,14.88,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.>1.0s_combined
+,Fixed-margin 1.0-5.0s recall_pct,15.93,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.1.0-5.0s
+,Fixed-margin >5.0s recall_pct,11.04,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.>5.0s
+,Fixed-margin overall recall_pct,50.81,"1mpx_silence_age_recall_s5vit_s (Table S10, Note 2)",recall_pct_by_setting.dc_excl_0p10_ncr.overall

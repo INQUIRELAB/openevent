@@ -1,0 +1,168 @@
+{
+ "description": "Outcome of the sealed prediction for two held-out 1 Mpx detectors.",
+ "sealed_utc": "2026-12-22T14:35:06Z",
+ "graded_utc": "2026-12-22T17:04:21Z",
+ "preregistration_sha256": "34faaca789bf5c546a3ff51d8d1b3ca8de7fe5072161836625b0174aefac73c1",
+ "protocol": "val60-silence-v1",
+ "criteria": [
+  {
+   "criterion": "Both held-out models satisfy Law C's regime boundary based on their silence-only tau50_sec.",
+   "met": true
+  },
+  {
+   "criterion": "Both held-out models fall inside the n=6 95% prediction interval of Law A (and point MAE across the 2 held-out models <= 1.20 AP).",
+   "met": false,
+   "observed": {
+    "errors_AP": [
+     3.3376,
+     2.969
+    ],
+    "mean_absolute_error_AP": 3.1533
+   }
+  },
+  {
+   "criterion": "Pooled n=8 Spearman rank correlation rho_S(tau50_sec, delta_ap) >= 0.75 with exact two-sided p < 0.05.",
+   "met": true,
+   "observed": {
+    "n": 8,
+    "rho": 0.946125,
+    "p_exact_two_sided": 0.00129
+   }
+  }
+ ],
+ "ratio_spearman": {
+  "n": 8,
+  "rho": 0.874267,
+  "p_exact_two_sided": 0.007937
+ },
+ "checkpoints": [
+  {
+   "checkpoint_id": "sate-1mpx",
+   "model": "SATE",
+   "dataset": "1 Mpx",
+   "supervision": "full",
+   "role": "held-out",
+   "split": "validation",
+   "n_recordings": 128,
+   "tau50_s": 60.0,
+   "tau50_censored": true,
+   "T_reset_s": 0.25,
+   "tau50_over_T_reset": 240.0,
+   "AP_unbroken": 48.0978,
+   "AP_periodic": 41.0196,
+   "delta_AP": 7.0782
+  },
+  {
+   "checkpoint_id": "smamba-1mpx",
+   "model": "SMamba",
+   "dataset": "1 Mpx",
+   "supervision": "full",
+   "role": "held-out",
+   "split": "validation",
+   "n_recordings": 128,
+   "tau50_s": 60.0,
+   "tau50_censored": true,
+   "T_reset_s": 0.25,
+   "tau50_over_T_reset": 240.0,
+   "AP_unbroken": 45.2141,
+   "AP_periodic": 38.5045,
+   "delta_AP": 6.7096
+  },
+  {
+   "checkpoint_id": "leod-rvt-s-gen1x0.10_seq-final",
+   "model": "LEOD-RVT-S (10%)",
+   "dataset": "Gen1",
+   "supervision": "10% labels",
+   "role": "prior",
+   "split": "validation",
+   "n_recordings": 429,
+   "tau50_s": 55.78990028515795,
+   "tau50_censored": false,
+   "T_reset_s": 1.05,
+   "tau50_over_T_reset": 53.133238,
+   "AP_unbroken": 42.1239,
+   "AP_periodic": 38.696,
+   "delta_AP": 3.427936
+  },
+  {
+   "checkpoint_id": "leod-rvt-b-gen1x0.01_ss-final",
+   "model": "LEOD-RVT-B (1%)",
+   "dataset": "Gen1",
+   "supervision": "1% labels",
+   "role": "prior",
+   "split": "validation",
+   "n_recordings": 429,
+   "tau50_s": 16.40618009091217,
+   "tau50_censored": false,
+   "T_reset_s": 1.05,
+   "tau50_over_T_reset": 15.624933,
+   "AP_unbroken": 41.166,
+   "AP_periodic": 38.4985,
+   "delta_AP": 2.667519
+  },
+  {
+   "checkpoint_id": "sate-gen1",
+   "model": "SATE",
+   "dataset": "Gen1",
+   "supervision": "full",
+   "role": "prior",
+   "split": "validation",
+   "n_recordings": 429,
+   "tau50_s": 4.853452321743008,
+   "tau50_censored": false,
+   "T_reset_s": 1.05,
+   "tau50_over_T_reset": 4.622336,
+   "AP_unbroken": 53.783,
+   "AP_periodic": 50.5131,
+   "delta_AP": 3.269906
+  },
+  {
+   "checkpoint_id": "hmnet-b1-tbptt-gen1",
+   "model": "HMNet-B1",
+   "dataset": "Gen1",
+   "supervision": "full",
+   "role": "prior",
+   "split": "validation",
+   "n_recordings": 429,
+   "tau50_s": 0.3876254690891677,
+   "tau50_censored": false,
+   "T_reset_s": 8.1,
+   "tau50_over_T_reset": 0.047855,
+   "AP_unbroken": 45.8797,
+   "AP_periodic": 45.0563,
+   "delta_AP": 0.823365
+  },
+  {
+   "checkpoint_id": "hmnet-l1-gen1",
+   "model": "HMNet-L1",
+   "dataset": "Gen1",
+   "supervision": "full",
+   "role": "prior",
+   "split": "validation",
+   "n_recordings": 429,
+   "tau50_s": 0.09946409298983593,
+   "tau50_censored": false,
+   "T_reset_s": 0.2,
+   "tau50_over_T_reset": 0.49732,
+   "AP_unbroken": 44.0519,
+   "AP_periodic": 44.5708,
+   "delta_AP": -0.518864
+  },
+  {
+   "checkpoint_id": "leod-rvt-s-gen4x0.01_seq-final",
+   "model": "LEOD-RVT-S (1%)",
+   "dataset": "1 Mpx",
+   "supervision": "1% labels",
+   "role": "prior",
+   "split": "validation",
+   "n_recordings": 128,
+   "tau50_s": 0.08991682593243917,
+   "tau50_censored": false,
+   "T_reset_s": 0.25,
+   "tau50_over_T_reset": 0.359667,
+   "AP_unbroken": 16.9257,
+   "AP_periodic": 16.3953,
+   "delta_AP": 0.530412
+  }
+ ]
+}

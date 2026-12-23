@@ -19,37 +19,37 @@
 <a href="#install">Install</a> ·
 <a href="#60-second-quickstart">60-Second Quickstart</a> ·
 <a href="#key-benchmarks">Key Benchmarks</a> ·
-<a href="#18-format-matrix">18-Format Matrix</a> ·
+<a href="#18-format-matrix-and-raw-byte-conformance">18-Format Matrix</a> ·
 <a href="#reproduce-the-paper">Reproduce the Paper</a> ·
 <a href="#citation">Citation</a>
 </p>
 
-<img src="assets/fig1_overview.png" width="100%" alt="OpenEvent overview: raw sensor streams, parallel GPU tensors, continuous-time memory and real-time 25 W edge serving on one physical clock"/>
+<img src="assets/fig1_overview.png" width="100%" alt="OpenEvent overview: raw sensor streams, continuous-time memory, object detection and real-time 25 W edge serving on one physical clock"/>
 
 </div>
 
-OpenEvent is one event-camera suite for the whole path a detector takes: it reads raw bytes from 18 event-camera format and layout variants through one call, hands events to PyTorch, NumPy or JAX without a copy, runs a pinned model zoo through a single causal `step()` call, and serves the same models on files, live sensors and ROS 2 topics against a physical-time deadline. A native Rust core does the decoding; the Python package is `openevent`.
+OpenEvent unites raw event-camera decoding, continuous-time memory, object detection and 25 W edge execution on one physical clock. It opens 18 event-camera format and layout variants through one call, hands events to PyTorch, NumPy or JAX without a copy, runs a pinned model zoo through a single causal `step()` call, and serves models on files, live sensors and ROS 2 topics against physical-time deadlines. A native Rust core performs decoding; the Python package is `openevent`.
 
 ## Why OpenEvent
 
-**Benchmarks hide a memory failure.** The released S5-ViT detection protocol resets state-space memory about once a second (every 21 windows of 50 ms), whereas RVT runs reset-free. A real camera never resets. Take the resets away and untouched released S5-ViT-S falls from **46.6 to 14.7 AP** (and a matched 50 ms fine-tune falls from **48.1 to 15.5 AP**) on the official Gen1 test split (470 recordings).
+**Unbroken streams expose two opposite memory failures.** In the released S5-ViT repository (`uzh-rpg/ssms_event_cameras` at commit `7c871b55`), one line in `RVT/models/layers/s5/s5_model.py` silently discards carried state at every chunk boundary, in training and scoring alike. Fixing that single line collapses released S5-ViT-S from **46.6 to 14.7 AP** on the official Gen1 test split (470 recordings) as slow modes overfill past anything seen in short training clips. Gated ConvLSTM detectors fail in the opposite direction, losing up to **7.1 AP** when periodic resets are imposed.
 
-**A half-sequence default fixes it.** Training on sequences of `L` steps leaves slow modes that the resets were hiding. Capping every discrete pole near half the native training sequence,
+**A training-free decay cap repairs state-space memory.** Capping each discrete per-step multiplier to fade at least as fast as a chosen time constant,
 
-<p align="center"><b>ρ<sub>DC</sub> = (L − 1) / (L + 1)</b>, &nbsp; with time constant &nbsp; <b>τ* ≈ LΔ/2</b> &nbsp; (half the training sequence, step Δ)</p>
+<p align="center"><b>|a<sub>k</sub>| &le; exp(&minus;&Delta;t / &tau;)</b>, &nbsp; with default &nbsp; <b>&tau; = T / 2</b> &nbsp; (half the training-sequence duration <i>T</i>)</p>
 
-is a strong half-sequence default. A 0.5 s training-free decay cap restores **47.2 AP** on unchanged released weights (**48.8 AP** on the matched fine-tune) with zero resets, and on a clock-locked 25 W Jetson Orin Nano Super the 0.5 s decay cap runs reset-free at **47.81 AP** against 46.87 AP with resets.
+restores released S5-ViT-S to **47.2 AP** with zero retraining (**48.8 AP** on a matched 50 ms fine-tune), beats an 18,000-step half-streaming retraining by **5.8 AP**, generalizes to S4D, input-selective Mamba-2, 1 Mpx, roadside eTraM streams and irregular schedules, and lifts SSLA-Det (predicted not to collapse) by **2.3 AP** over resets. On a 25 W Jetson Orin Nano Super, the capped detector holds flat memory magnitude across a 65 s live Sony IMX636 stream (6.53 ms median latency, 8.12 W mean power) and reaches **47.80 AP** against 46.87 AP with periodic resets on 20 held-out Gen1 captures.
 
-**One saved input recipe carries it end to end.** The same recipe decodes 18 format variants, builds the exact tensors released checkpoints were trained on, and drives zero-copy GPU kernels, so the number you measure offline is the number you get on the board.
+**Exact input contracts from raw bytes to inference.** Reading every OFF event as ON leaves tensor shapes intact and silently costs RVT Base **22.2 AP** on 1 Mpx. OpenEvent stores and checks each detector's input convention before inference, reproducing published accuracy within 0.5 AP for **25 of 25** released checkpoints (25 of 26 configurations across seven detector families) and matching reference event streams across all **495** audited files (493 bit-exact, 2 after DSEC's stored time offset).
 
 <table>
 <tr>
-<td width="50%"><img src="assets/fig2_overfill_anatomy.png" width="100%" alt="Removing benchmark resets collapses S5-ViT-S accuracy on Gen1"/></td>
-<td width="50%"><img src="assets/fig3_cause_default.png" width="100%" alt="Strict stability still collapses; forward context drives recovery; half the training sequence hits the plateau"/></td>
+<td width="50%"><img src="assets/fig2_reset_audit.png" width="100%" alt="Unbroken streams collapse slow state-space models and favor gated detectors; silent memory lifetime ranks reset cost"/></td>
+<td width="50%"><img src="assets/fig3_cause_default.png" width="100%" alt="Strict-stability controls isolate forward context (95.7 percent share) and validate the half-sequence decay cap"/></td>
 </tr>
 <tr>
-<td align="center"><sub>Removing periodic memory resets collapses linear state-space accuracy (Gen1, 470 recordings).</sub></td>
-<td align="center"><sub>Strict stability alone still fails; capping decay near half the training sequence repairs frozen models.</sub></td>
+<td align="center"><sub>Unbroken streams expose state-space overfill and gated reset loss; silent lifetime ranks reset cost across eight bounded checkpoints.</sub></td>
+<td align="center"><sub>Short forward context drives overfill under strict stability; capping decay near half the training duration repairs frozen weights.</sub></td>
 </tr>
 </table>
 
@@ -72,14 +72,14 @@ pip install "maturin>=1.9,<2"
 maturin develop --release
 ```
 
-The release profile uses fat LTO, so the first build takes several minutes. The [x86 Linux guide](docs/src/getting-started/install-x86.md) and [Jetson guide](docs/src/getting-started/install-jetson.md) list the native prerequisites. Tagged source and reproduction releases (plus prebuilt wheels as platform builds are published) live on the [Releases page](https://github.com/INQUIRELAB/openevent/releases). The Python distribution is named `event-vision-sdk`; you import `openevent`.
+The release profile uses fat LTO, so the first build takes several minutes. The [x86 Linux guide](docs/src/getting-started/install-x86.md) and [Jetson guide](docs/src/getting-started/install-jetson.md) list native prerequisites. Tagged source and reproduction releases live on the [Releases page](https://github.com/INQUIRELAB/openevent/releases). The Python distribution is named `event-vision-sdk`; you import `openevent`.
 
-**Extras.** Quote the name so the shell does not read the brackets, for example `pip install -e ".[zoo]"` from `crates/unievent-py`:
+**Extras.** Quote the name so the shell does not interpret brackets, for example `pip install -e ".[zoo]"` from `crates/unievent-py`:
 
 | Extra | Adds |
 | --- | --- |
 | `[torch]` | PyTorch tensors through DLPack |
-| `[zoo]` | everything the model zoo needs (PyTorch, torchvision, hydra-core, einops, SciPy, pycocotools, h5py) |
+| `[zoo]` | model zoo dependencies (PyTorch, torchvision, hydra-core, einops, SciPy, pycocotools, h5py) |
 | `[datasets]` | dataset readers (h5py, hdf5plugin, py7zr, Pillow) |
 | `[train]` | detector training and COCO scoring |
 | `[tonic]` | Tonic itself, for side-by-side checks against `openevent.compat.tonic` |
@@ -87,9 +87,9 @@ The release profile uses fat LTO, so the first build takes several minutes. The 
 
 ## 60-Second Quickstart
 
-Every snippet below runs on the recording that ships inside the wheel, so nothing needs downloading.
+Every snippet below runs on the recording bundled inside the wheel.
 
-### 1. Open any format, hand it to PyTorch, NumPy or JAX without a copy
+### 1. Open any format and hand events to PyTorch, NumPy or JAX without a copy
 
 ```python
 import numpy as np
@@ -102,13 +102,13 @@ print(len(ev), int(ev["t"][-1]))              # 28300 499888
 vox = np.from_dlpack(oe.represent(ev, "voxel_grid", bins=5, output="dlpack"))
 print(vox.shape, vox.dtype)                   # (5, 240, 304) float32
 
-x = np.from_dlpack(oe.to_dlpack(ev, "x"))     # a read-only view of the decoder's memory
+x = np.from_dlpack(oe.to_dlpack(ev, "x"))     # read-only view of decoder memory
 print(x.dtype, x.flags.writeable)             # uint16 False
 ```
 
-`torch.from_dlpack(...)` and `jax.dlpack.from_dlpack(...)` take the same objects. On the bundled file, the whole snippet runs well under a second.
+`torch.from_dlpack(...)` and `jax.dlpack.from_dlpack(...)` consume the same objects directly.
 
-### 2. Keep your Tonic pipeline, drop the per-event loops
+### 2. Keep your Tonic pipeline without per-event Python loops
 
 ```python
 import openevent as oe
@@ -122,9 +122,9 @@ transform = tonic.transforms.Compose([
 print(transform(events).shape)                # (4, 2, 240, 304)
 ```
 
-`openevent.compat.tonic` follows the Tonic 1.7 API and reproduces Tonic 1.7.0 outputs bit for bit on 128 of 128 test cases. See the [Tonic migration guide](docs/src/migration/tonic.md).
+`openevent.compat.tonic` follows the Tonic 1.7 API and matches Tonic 1.7.0 bit for bit on 128 of 128 test cases. See the [Tonic migration guide](docs/src/migration/tonic.md).
 
-### 3. Model zoo and datasets with saved input descriptions
+### 3. Model zoo and saved input contracts
 
 ```python
 import openevent as oe
@@ -135,7 +135,7 @@ print(card.sensor_wh, card.classes)           # (304, 240) ('car', 'pedestrian')
 print(oe.datasets.list())                     # ['1mpx', 'dsec', 'dsec-det', 'dvsclean', 'fred', 'gen1', 'm3ed']
 ```
 
-Cards cover RVT (T, S, B), S5-ViT (S, B), LEOD, SAST, EvRT-DETR, ReYOLOv8, SATE and the two OpenEvent Anytime detectors on Gen1, 1 Mpx, PEDRo and eTraM. Each card stores the input description its weights were trained on; 22 cards pin a checkpoint SHA-256 and load directly. Three EvRT-DETR cards (R18 on Gen1, R18 and R50 on 1 Mpx) carry no pinned digest and are listed for completeness, and ReYOLOv8 has cards only for PEDRo; the three Gen1 ReYOLOv8 rows and those three EvRT-DETR rows of Supplementary Table S18 were scored with the upstream released weights. With the `[zoo]` extra and a weight bundle under `~/.cache/openevent/bundles` (or `$OPENEVENT_BUNDLES`), a detector loads, checks its SHA-256 and runs causally:
+Cards cover RVT (T, S, B), S5-ViT (S, B), LEOD, SAST, EvRT-DETR, ReYOLOv8, SATE and the OpenEvent Anytime detectors across Gen1, 1 Mpx, PEDRo and eTraM. Twenty-two cards pin a checkpoint SHA-256 and load directly from `~/.cache/openevent/bundles` (or `$OPENEVENT_BUNDLES`). Three EvRT-DETR cards carry no pinned digest and are listed for completeness, and ReYOLOv8 cards cover PEDRo; the remaining six rows of Supplementary Table S16 were scored with upstream released weights.
 
 ```python
 model = oe.models.load("openevent-anytime-rvt-s-gen1", device="cuda")
@@ -143,18 +143,18 @@ for w in oe.stream("drive.raw", window_ms=50):
     detections = model.step(w, w.t_end_us - w.t_start_us, t_end_us=w.t_end_us)
 ```
 
-For Anytime cards (`clock="anytime"`), `step` takes the elapsed time since the previous window so the same weights run at any clock. Released fixed-clock cards (`clock="fixed"`, including the four released S5-ViT cards) strictly validate their published 50 ms clock by default and keep their published chunk-reset cadence (21 windows on Gen1, 10 on 1 Mpx) under `streaming="published"`. Calling `oe.models.cap_s5_radial_poles(model, tau_s=0.5)` caps every discrete pole in place and switches those resets off; passing `allow_offgrid=True` also unlocks arbitrary positive step intervals (`10 ms`, `150 ms`, irregular sparse overload), rescaling each layer's discrete poles for the elapsed step while keeping nominal input gain fixed. Upstream detector checkpoints are obtained from the original repositories named in `card.source` (placed under `~/.cache/openevent/bundles/<card>/weights.pt`) and verified locally against `card.weights_sha256` before loading; tagged source and source-data archives live on the [Releases page](https://github.com/INQUIRELAB/openevent/releases).
+Fixed-clock S5-ViT cards validate their 50 ms schedule by default and keep their published chunk-reset cadence under `streaming="published"`. Calling `oe.models.cap_s5_radial_poles(model, tau_s=0.5, allow_offgrid=True)` caps every discrete pole at `|a| <= exp(-dt/tau)` in place, disables resets and enables arbitrary positive step intervals (`10 ms`, `150 ms`, sparse overload). `RollingHorizonS5` keeps only the last `T` of elapsed physical time with closed-form taps, and `openevent.bench.nonvision_stream` generates the deterministic multi-timescale synthetic regression streams.
 
-### 4. Live streams, serving and the physical-clock benchmark
+### 4. Live streams and CLI
 
 ```python
 import openevent as oe
 
 for w in oe.stream(oe.sample_evt3_path(), window_ms=50, max_windows=2):
-    print(w)    # EventWindow(raw #0 [0, 50000) us, 2800 events, handoff 0 us, dropped 0)
+    print(w)
 ```
 
-`oe.stream` reads files, shared-memory rings from a live sensor (`shm://<port>`), recorded ROS 2 bags (`.mcap`, `.db3`) and live ROS 2 topics (`ros2://...`). `oe.serve(model, cameras, policy="bit-deficit", deadline_ms=50)` schedules many cameras against one deadline and reports latency, on-time share and dropped windows per camera.
+`oe.stream` reads files, shared-memory rings from a live sensor (`shm://<port>`), recorded ROS 2 bags (`.mcap`, `.db3`) and live ROS 2 topics (`ros2://...`).
 
 ```sh
 openevent info "$(python -c 'import openevent; print(openevent.sample_evt3_path())')"
@@ -162,75 +162,72 @@ openevent formats
 openevent bench --help
 ```
 
-`openevent bench --model M1,M2 --dataset gen1 --clock jetson25w` runs causal replay on a modeled device and reports COCO AP with partial-identification bounds; its JSON and Markdown outputs are byte-identical on repeat runs. With `--motion-envelope` it computes conservative outer brackets by interval arithmetic on box overlap and area from a centre-acceleration and log-size-rate bound. The exact four-corner and five-knot brackets of Supplementary Fig. S2c and Supplementary Table S10 and the search for track-consistent reversal witnesses are not part of `openevent bench`; they live in [`paper_repro/note7/`](paper_repro/note7/) with the validation calibration `motion_envelope_val.json`. On all 120 official 1 Mpx test recordings with validation-calibrated 90th-percentile motion bounds, that search reverses all 15 detector orderings (0 certified / 15 reversed / 0 unresolved) at 100 to 500 ms label intervals under the chord-centred Class 1 witnesses, and at 200 to 500 ms under the piecewise-smooth Class 2 witnesses. More examples: [`examples/python/`](examples/python/), [`examples/ten_lines/`](examples/ten_lines/), [`examples/recipes/`](examples/recipes/).
-
-Reset-free memory controls for S5 detectors live in `openevent.models`: `cap_s5_radial_poles(model, tau_s=0.5, allow_offgrid=True)` caps every discrete pole at `|a| <= exp(-dt/tau)` without touching the input coupling (and enables off-grid step sizes on fixed-clock S5 cards), and `RollingHorizonS5` integrates each mode over the last `T` of elapsed time with closed-form taps on any clock. `openevent.bench.nonvision_stream` generates the synthetic multi-timescale regression streams used to test the decay cap away from vision.
+More examples live in [`examples/python/`](examples/python/), [`examples/ten_lines/`](examples/ten_lines/) and [`examples/recipes/`](examples/recipes/).
 
 ## Key Benchmarks
 
-COCO AP on official test splits. Every number below traces to a figure source file in [`paper_repro/figure_data/`](paper_repro/figure_data/).
+COCO AP on official test splits (and clean validation splits where marked). Detection, memory-lifetime, format-audit and hardware numbers below trace directly to [`paper_repro/figure_data/`](paper_repro/figure_data/); offline GPU event-grid parity (289.2 billion values) and Tonic parity (128 of 128 tests) are documented in Supplementary Note 4 and the [Tonic migration guide](docs/src/migration/tonic.md).
 
-### Continuous-streaming memory and 25 W edge deployment
+### Continuous-streaming memory across architectures and domains
 
-| Setting | Baseline | OpenEvent |
-| --- | --- | --- |
-| Gen1 S5-ViT-S, 470 recordings, resets removed | 15.54 (50 ms-trained, no resets) · 48.13 with resets | **48.77** 0.5 s decay cap on unchanged weights · **48.90** Anytime |
-| Gen1 RVT-S, 470 recordings, 10 ms clock | 42.39 (50 ms-trained) | **43.69** Anytime, ZOH-Cap step |
-| Clock-locked 25 W Jetson Orin Nano Super (918 MHz), S5-ViT-S, 20 held-out Gen1 captures, 1× / 4× / 12× replay | 46.87 / 45.03 / 36.86 with resets · 17.16 / 14.91 / 14.41 without | **47.81 / 47.36 / 36.68** 0.5 s decay cap · **47.72 / 47.58 / 37.42** trained decay limit, both without resets |
-| Gen1 twelve-camera fleets (12 fleets, 144 clips), 4× speed, measured Jetson timing, S5 decay cap | 30.17 full batch (0.17% on time) | **31.42** capped uniform · **32.87** Bit-Deficit |
-| Live 9-stream Jetson fleet, 30 s, RVT-T 1 Mpx, 11,604 common labels | 25.99 full batch · 30.78 uniform | **32.49** Bit-Deficit, 85.2% of windows on time |
-| 1 Mpx S5-ViT-S, 120 recordings, 50 ms aligned | 46.6 (periodic resets) | **48.0** 500 ms rolling horizon |
-| 1 Mpx S5-ViT-B, 120 recordings, 50 ms aligned | 47.8 (periodic resets) | **48.8** 500 ms rolling horizon |
-| 1 Mpx S5-ViT-S / S5-ViT-B, 4× irregular overload | 31.9 / 31.9 (periodic resets) | **35.8 / 34.8** 500 ms rolling horizon |
+| Model and benchmark | Periodic resets | Reset-free | OpenEvent decay cap |
+| --- | :---: | :---: | :---: |
+| Gen1 S5-ViT-S released (`n=470`, 50 ms) | 46.55 | 14.65 | **47.19** (0.5 s cap, unchanged weights) |
+| Gen1 S5-ViT-S fine-tuned (`n=470`, 50 ms) | 48.13 | 15.54 | **48.77** (0.5 s cap, unchanged weights) |
+| Gen1 S5-ViT-B released (`n=470`, 50 ms) | 47.72 | 21.91 | **48.34** (0.5 s cap, unchanged weights) |
+| Gen1 S4D (`n=470`, stable by design, 50 ms) | 47.01 | 19.98 | **47.68** (0.5 s cap) |
+| Gen1 Mamba-2 SSD (`n=470`, input-selective, 50 ms) | 41.84 | 2.67 | **43.34** (0.5 s selective cap) |
+| Gen1 val SSLA-Det (`n=143`, 0/360 slow modes) | 34.44 | 30.55 | **36.70** (50 ms cap, +2.26 AP over resets) |
+| 1 Mpx S5-ViT-S / S5-ViT-B (`n=120`, 50 ms) | 46.6 / 47.8 | 1.5 / 2.1 | **46.8 / 48.1** (0.25 s cap) · **48.0 / 48.8** (500 ms rolling horizon) |
+| eTraM roadside S5-ViT-S `L=10` / `L=21` (`n=30`, up to 181 s) | 25.20 / 23.92 | 0.48 / 0.62 | **25.73 / 24.75** (`T/2` cap) |
+| Gen1 gated ConvLSTM controls: RVT-S / SMamba (`n=470`) | 43.23 / 48.07 | **46.50 / 51.58** | No cap needed (resets hurt by 3.27 / 3.51 AP) |
+| 25 W Jetson Orin Nano Super, S5-ViT-S, 20 Gen1 captures (1x / 4x / 12x) | 46.87 / 46.47 / 37.89 | 17.13 / 7.10 / 19.79 | **47.80 / 47.99 / 38.55** (compiled 0.5 s cap, 100% on time at 1x) |
 
-On the same unchanged 1 Mpx weights, the rolling horizon beat periodic-reset inference in all eight model and clock comparisons. In the twelve-camera fleets, Bit-Deficit beats full batching by 2.70 / 2.68 / 2.21 AP for the S5 decay-cap, trained-limit and Anytime arms (paired 95% intervals above zero). Capped uniform scheduling isolates the share that comes from capping the batch (1.25 / 2.09 / 1.95 AP); the remaining priority share over capped uniform (1.44 / 0.59 / 0.26 AP) has intervals that include zero. Under fleet starvation, Anytime leads the static rules by 2.7 to 3.4 AP. In the live 9-stream fleet, Bit-Deficit adds 6.50 AP over full batching (8 of 8 cameras) and 1.70 AP over uniform round robin (7 of 8 cameras), and ties event-count priority (−0.21 AP).
+<table>
+<tr>
+<td width="50%"><img src="assets/fig4_generality_clocks.png" width="100%" alt="Decay cap and rolling horizon across architectures, domains and off-grid schedules"/></td>
+<td width="50%"><img src="assets/fig6_jetson_live.png" width="100%" alt="25 W Jetson Orin Nano Super live Sony IMX636 streaming and 20-capture Gen1 Availability AP"/></td>
+</tr>
+<tr>
+<td align="center"><sub>Training-free decay cap and 500 ms rolling horizon across architectures, domains and off-grid schedules.</sub></td>
+<td align="center"><sub>25 W Jetson live Sony IMX636 memory stability (65 s, 6.53 ms median, 8.12 W) and 20-capture Gen1 replay.</sub></td>
+</tr>
+</table>
 
-<p align="center"><img src="assets/fig5_jetson_edge.png" width="90%" alt="Clock-locked 25 W Jetson Orin Nano Super serving: reset-free S5 accuracy and multi-camera Bit-Deficit scheduling"/></p>
+### 18-Format Matrix and raw-byte conformance
 
-### 18-Format Matrix
-
-One-call loading with the exact event count, across 18 event-camera format and layout variants (19 files). A variant passes when one call returns exactly the reference event count.
-
-| Variants loaded (of 18) | **OpenEvent** | EventCV 1.0.14 |
-| --- | :---: | :---: |
-| One call with the documented argument | **16** | 8 |
-| Plus the HDF5 plugin or library environment setting | **18** | 10 |
-
-In an earlier run of the same matrix, evlib loaded 7, OpenEB 5, Tonic 2 and dv-processing 1 of the 18 variants.
+| Audit | OpenEvent result |
+| --- | --- |
+| 18 event-camera format and layout variants (one call) | **18 of 18** (16 with path or documented argument, +2 with HDF5 layout settings) |
+| 495-file reference event-stream audit (12 archive types) | **495 of 495** matched (493 bit-exact, 2 DSEC files after applying stored `t_offset`) |
+| Model reproduction from raw recordings (7 detector families) | **25 of 25** released checkpoints within 0.5 AP (25 of 26 configurations) |
+| Offline GPU event-grid exactness (66 raw recordings) | **289.2 billion** reference RVT tensor values matched exactly |
+| Single-core streaming CPU tensor build (default glibc allocator) | **323 to 1,897** windows/s on 4 of 5 files (16 to 95x real time); within 10% of OpenEB 5.2.0 |
+| `openevent.compat.tonic` against Tonic 1.7.0 | **128 of 128** bit-exact parity tests |
 
 <details>
-<summary>All 18 variants</summary>
+<summary>All 18 format and layout variants</summary>
 
 ATIS (N-MNIST `.bin`) · NumPy `.npy` · NumPy archive `.npz` · AEDAT 2.0 DAVIS240 · AEDAT 2.0 DVS128 · ROS1 bag · text `t x y p` · Event Stream `.es` · Prophesee EVT2 · AEDAT4 · Prophesee EVT2.1 · AEDAT 3.1 DVS128 Gesture · Prophesee EVT3 · Prophesee DAT · HDF5 list layout (Gen1) · HDF5 plain (DSEC) · HDF5 ECF layout (FRED) · Parquet (ASL-DVS)
 
 </details>
 
-### Raw-byte infrastructure
-
-| Workload | OpenEvent result |
-| --- | --- |
-| Raw EVT3 to official RVT detector tensors, Gen1 | **15.2×** tuned OpenEB 5.2.0 (paired median), **28×** less GPU memory |
-| Same, 1 Mpx native and 2× downsampled | **17.0× and 20.6×**, **86× and 91×** less GPU memory |
-| Streaming tensor build against OpenEB 5.2.0 HAL CPU decode plus GPU histogram (ratio of medians, shared GPU) | **10.30×** Gen1 (7 recordings in sequence), **18.88×** 1 Mpx native |
-| Seek into compressed EVT3 (decoder-state index) | up to **19.9×** |
-| OESTORE6 lossless archive, 11 benchmark recordings | smaller than row-grouped `xz -9e` on **11 of 11** files |
-| Fused AVX-512 operator chains, warm filtering | **3–5×** the fastest serial comparator, bit-exact |
-| `openevent.compat.tonic` against Tonic 1.7.0 | **128/128** bit-exact; 38–66× filtering, 18–45× voxel speed |
-| DLPack handoff to PyTorch, NumPy and JAX | **0.32–0.41 µs**, read-only pages, zero copies |
-
-The detector-tensor kernel matches every official RVT tensor cell exactly and stays under 1 GiB of GPU memory.
-
-<p align="center"><img src="assets/fig6_engine_conformance.png" width="90%" alt="Model reproduction, bit-exact reader conformance and raw-byte kernel speed against OpenEB"/></p>
+<p align="center"><img src="assets/fig5_engine_exactness.png" width="92%" alt="Model reproduction parity, 18-format loading, 495-file audit and single-core streaming throughput"/></p>
 
 ## Reproduce the Paper
 
-The paper is *OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*. [`paper_repro/`](paper_repro/) holds the source data behind every main and supplementary figure (Figs. 1–6 and Supplementary Figs. S1–S3), the official Gen1 (470 recordings) and 1 Mpx (120 recordings) test split lists, and the Supplementary Note 7 reversal-witness search ([`paper_repro/note7/`](paper_repro/note7/)). One offline command checks the checksums and the headline numbers:
+The paper is *OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*. [`paper_repro/`](paper_repro/) holds 38 verified source-data files (36 files in `figure_data/` covering Figs. 1 to 6 and Supplementary Figs. S1 to S3, plus the official Gen1 `n=470` and 1 Mpx `n=120` test split lists in `splits/`), standalone runnable operators, the `git apply`-verified upstream S5-ViT carry patch and self-test, the SSLA-Det state-carry hook points patch, the offline preregistration verifier, the causal Availability AP selector, and the single-arm streaming decoder benchmark:
 
 ```sh
-python paper_repro/check_sources.py
+python -B paper_repro/check_sources.py
+python -B paper_repro/operators/discrete_radial_cap.py
+python -B paper_repro/operators/mamba2_selective_cap.py
+python -B paper_repro/operators/silence_lifetime_probe.py
+python -B paper_repro/verification/grade_preregistration.py
+python -B paper_repro/verification/availability_scorer.py --selftest
 ```
 
-See [`paper_repro/README.md`](paper_repro/README.md) for the contents and the Note 7 search.
+See [`paper_repro/README.md`](paper_repro/README.md) for the full directory map.
 
 ## Repository Structure
 
@@ -241,7 +238,7 @@ apps/studio/     Studio, the live viewer
 docs/            user guide (mdBook): install, first file, first live capture, guides, migration
 examples/        Python quickstarts, ten-line recipes, migration examples
 fuzz/            fuzz tests
-paper_repro/     figure source data, official test splits, checksum and headline verifier, Note 7 witness search
+paper_repro/     standalone operators, upstream patches, offline verifiers, figure source data, test splits
 assets/          README figures
 ```
 

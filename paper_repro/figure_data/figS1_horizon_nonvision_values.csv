@@ -13,120 +13,120 @@ a,L11 stability-only final_unstable_of_720,0,gen1_training_window_sweep_470 (Tab
 b,L11 stability-only no_reset_AP_470,19.514,gen1_training_window_sweep_470 (Table S4),ap.hl_L11_lhp_only_ncr.aligned_50ms.AP_470
 a,L11 trained decay limit final_unstable_of_720,0,gen1_training_window_sweep_470 (Table S4),spectral.L11_proj_only.n_unstable_fp64
 b,L11 trained decay limit no_reset_AP_470,47.78,gen1_training_window_sweep_470 (Table S4),ap.hl_L11_proj_only_ncr.aligned_50ms.AP_470
-c,"nonvision_9_mean_sd_ratio steps [1,1024] vs tau/L [0.125,8]",3.386,nonvision_9curve_spread_alignment (Note 1),nonvision_9_L8_32_128.mean_sd_ratio
-d,L=8 half-sequence decay cap mean_R2,0.921367,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.fill_dc_radial.r2
-d,L=8 chunk_reset_L mean_R2,0.9,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.chunk_reset_L.r2
-d,L=8 stateless mean_R2,0.722967,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.stateless.r2
-d,L=8 no_reset_free mean_R2,-0.317367,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.no_reset_free.r2
-d,L=32 half-sequence decay cap mean_R2,0.969067,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.fill_dc_radial.r2
-d,L=32 chunk_reset_L mean_R2,0.951633,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.chunk_reset_L.r2
-d,L=32 stateless mean_R2,0.724733,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.stateless.r2
-d,L=32 no_reset_free mean_R2,0.650233,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.no_reset_free.r2
-d,L=128 half-sequence decay cap mean_R2,0.979267,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.fill_dc_radial.r2
-d,L=128 chunk_reset_L mean_R2,0.9727,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.chunk_reset_L.r2
-d,L=128 stateless mean_R2,0.713333,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.stateless.r2
-d,L=128 no_reset_free mean_R2,0.969667,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.no_reset_free.r2
-d,fill_cap_wins_of_9,9,nonvision_3seed_fill_cap_controls (Table S5),wins
-c,L=8 seed 41 tau=1 tau/L=0.1250 test_R2,0.8504,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_1.r2
-c,L=8 seed 41 tau=2 tau/L=0.2500 test_R2,0.907,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_2.r2
-c,L=8 seed 41 tau=4 tau/L=0.5000 test_R2,0.9296,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_4.r2
-c,L=8 seed 41 tau=8 tau/L=1.0000 test_R2,0.9159,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_8.r2
-c,L=8 seed 41 tau=16 tau/L=2.0000 test_R2,0.862,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_16.r2
-c,L=8 seed 41 tau=32 tau/L=4.0000 test_R2,0.7444,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_32.r2
-c,L=8 seed 41 tau=64 tau/L=8.0000 test_R2,0.5115,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_64.r2
-c,L=8 seed 41 tau=128 tau/L=16.0000 test_R2,0.1971,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_128.r2
-c,L=8 seed 41 tau=256 tau/L=32.0000 test_R2,-0.0831,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_256.r2
-c,L=8 seed 41 tau=512 tau/L=64.0000 test_R2,-0.2396,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_512.r2
-c,L=8 seed 41 tau=1024 tau/L=128.0000 test_R2,-0.2649,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[0].radial_sweep.tau_1024.r2
-c,L=8 seed 42 tau=1 tau/L=0.1250 test_R2,0.8445,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_1.r2
-c,L=8 seed 42 tau=2 tau/L=0.2500 test_R2,0.898,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_2.r2
-c,L=8 seed 42 tau=4 tau/L=0.5000 test_R2,0.9089,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_4.r2
-c,L=8 seed 42 tau=8 tau/L=1.0000 test_R2,0.8932,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_8.r2
-c,L=8 seed 42 tau=16 tau/L=2.0000 test_R2,0.8381,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_16.r2
-c,L=8 seed 42 tau=32 tau/L=4.0000 test_R2,0.7138,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_32.r2
-c,L=8 seed 42 tau=64 tau/L=8.0000 test_R2,0.4886,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_64.r2
-c,L=8 seed 42 tau=128 tau/L=16.0000 test_R2,0.1736,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_128.r2
-c,L=8 seed 42 tau=256 tau/L=32.0000 test_R2,-0.1236,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_256.r2
-c,L=8 seed 42 tau=512 tau/L=64.0000 test_R2,-0.2562,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_512.r2
-c,L=8 seed 42 tau=1024 tau/L=128.0000 test_R2,-0.2742,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[1].radial_sweep.tau_1024.r2
-c,L=8 seed 43 tau=1 tau/L=0.1250 test_R2,0.8501,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_1.r2
-c,L=8 seed 43 tau=2 tau/L=0.2500 test_R2,0.9051,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_2.r2
-c,L=8 seed 43 tau=4 tau/L=0.5000 test_R2,0.9258,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_4.r2
-c,L=8 seed 43 tau=8 tau/L=1.0000 test_R2,0.9181,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_8.r2
-c,L=8 seed 43 tau=16 tau/L=2.0000 test_R2,0.875,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_16.r2
-c,L=8 seed 43 tau=32 tau/L=4.0000 test_R2,0.7537,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_32.r2
-c,L=8 seed 43 tau=64 tau/L=8.0000 test_R2,0.4969,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_64.r2
-c,L=8 seed 43 tau=128 tau/L=16.0000 test_R2,0.1424,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_128.r2
-c,L=8 seed 43 tau=256 tau/L=32.0000 test_R2,-0.2027,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_256.r2
-c,L=8 seed 43 tau=512 tau/L=64.0000 test_R2,-0.3217,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_512.r2
-c,L=8 seed 43 tau=1024 tau/L=128.0000 test_R2,-0.3748,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L8[2].radial_sweep.tau_1024.r2
-c,L=32 seed 41 tau=1 tau/L=0.0312 test_R2,0.852,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_1.r2
-c,L=32 seed 41 tau=2 tau/L=0.0625 test_R2,0.909,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_2.r2
-c,L=32 seed 41 tau=4 tau/L=0.1250 test_R2,0.9525,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_4.r2
-c,L=32 seed 41 tau=8 tau/L=0.2500 test_R2,0.971,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_8.r2
-c,L=32 seed 41 tau=16 tau/L=0.5000 test_R2,0.9716,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_16.r2
-c,L=32 seed 41 tau=32 tau/L=1.0000 test_R2,0.9683,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_32.r2
-c,L=32 seed 41 tau=64 tau/L=2.0000 test_R2,0.9486,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_64.r2
-c,L=32 seed 41 tau=128 tau/L=4.0000 test_R2,0.8735,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_128.r2
-c,L=32 seed 41 tau=256 tau/L=8.0000 test_R2,0.7271,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_256.r2
-c,L=32 seed 41 tau=512 tau/L=16.0000 test_R2,0.6284,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_512.r2
-c,L=32 seed 41 tau=1024 tau/L=32.0000 test_R2,0.62,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[0].radial_sweep.tau_1024.r2
-c,L=32 seed 42 tau=1 tau/L=0.0312 test_R2,0.855,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_1.r2
-c,L=32 seed 42 tau=2 tau/L=0.0625 test_R2,0.9136,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_2.r2
-c,L=32 seed 42 tau=4 tau/L=0.1250 test_R2,0.9518,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_4.r2
-c,L=32 seed 42 tau=8 tau/L=0.2500 test_R2,0.9662,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_8.r2
-c,L=32 seed 42 tau=16 tau/L=0.5000 test_R2,0.9656,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_16.r2
-c,L=32 seed 42 tau=32 tau/L=1.0000 test_R2,0.9603,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_32.r2
-c,L=32 seed 42 tau=64 tau/L=2.0000 test_R2,0.9407,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_64.r2
-c,L=32 seed 42 tau=128 tau/L=4.0000 test_R2,0.8779,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_128.r2
-c,L=32 seed 42 tau=256 tau/L=8.0000 test_R2,0.751,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_256.r2
-c,L=32 seed 42 tau=512 tau/L=16.0000 test_R2,0.6577,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_512.r2
-c,L=32 seed 42 tau=1024 tau/L=32.0000 test_R2,0.6426,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[1].radial_sweep.tau_1024.r2
-c,L=32 seed 43 tau=1 tau/L=0.0312 test_R2,0.855,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_1.r2
-c,L=32 seed 43 tau=2 tau/L=0.0625 test_R2,0.913,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_2.r2
-c,L=32 seed 43 tau=4 tau/L=0.1250 test_R2,0.943,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_4.r2
-c,L=32 seed 43 tau=8 tau/L=0.2500 test_R2,0.9683,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_8.r2
-c,L=32 seed 43 tau=16 tau/L=0.5000 test_R2,0.97,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_16.r2
-c,L=32 seed 43 tau=32 tau/L=1.0000 test_R2,0.9656,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_32.r2
-c,L=32 seed 43 tau=64 tau/L=2.0000 test_R2,0.9453,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_64.r2
-c,L=32 seed 43 tau=128 tau/L=4.0000 test_R2,0.8693,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_128.r2
-c,L=32 seed 43 tau=256 tau/L=8.0000 test_R2,0.7312,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_256.r2
-c,L=32 seed 43 tau=512 tau/L=16.0000 test_R2,0.6918,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_512.r2
-c,L=32 seed 43 tau=1024 tau/L=32.0000 test_R2,0.6881,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L32[2].radial_sweep.tau_1024.r2
-c,L=128 seed 41 tau=1 tau/L=0.0078 test_R2,0.8487,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_1.r2
-c,L=128 seed 41 tau=2 tau/L=0.0156 test_R2,0.9008,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_2.r2
-c,L=128 seed 41 tau=4 tau/L=0.0312 test_R2,0.9535,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_4.r2
-c,L=128 seed 41 tau=8 tau/L=0.0625 test_R2,0.9801,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_8.r2
-c,L=128 seed 41 tau=16 tau/L=0.1250 test_R2,0.9805,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_16.r2
-c,L=128 seed 41 tau=32 tau/L=0.2500 test_R2,0.9802,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_32.r2
-c,L=128 seed 41 tau=64 tau/L=0.5000 test_R2,0.9801,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_64.r2
-c,L=128 seed 41 tau=128 tau/L=1.0000 test_R2,0.9795,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_128.r2
-c,L=128 seed 41 tau=256 tau/L=2.0000 test_R2,0.9775,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_256.r2
-c,L=128 seed 41 tau=512 tau/L=4.0000 test_R2,0.9745,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_512.r2
-c,L=128 seed 41 tau=1024 tau/L=8.0000 test_R2,0.9734,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[0].radial_sweep.tau_1024.r2
-c,L=128 seed 42 tau=1 tau/L=0.0078 test_R2,0.854,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_1.r2
-c,L=128 seed 42 tau=2 tau/L=0.0156 test_R2,0.9165,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_2.r2
-c,L=128 seed 42 tau=4 tau/L=0.0312 test_R2,0.9571,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_4.r2
-c,L=128 seed 42 tau=8 tau/L=0.0625 test_R2,0.9789,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_8.r2
-c,L=128 seed 42 tau=16 tau/L=0.1250 test_R2,0.9801,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_16.r2
-c,L=128 seed 42 tau=32 tau/L=0.2500 test_R2,0.9799,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_32.r2
-c,L=128 seed 42 tau=64 tau/L=0.5000 test_R2,0.9794,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_64.r2
-c,L=128 seed 42 tau=128 tau/L=1.0000 test_R2,0.9784,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_128.r2
-c,L=128 seed 42 tau=256 tau/L=2.0000 test_R2,0.9757,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_256.r2
-c,L=128 seed 42 tau=512 tau/L=4.0000 test_R2,0.9724,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_512.r2
-c,L=128 seed 42 tau=1024 tau/L=8.0000 test_R2,0.9721,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[1].radial_sweep.tau_1024.r2
-c,L=128 seed 43 tau=1 tau/L=0.0078 test_R2,0.8449,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_1.r2
-c,L=128 seed 43 tau=2 tau/L=0.0156 test_R2,0.893,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_2.r2
-c,L=128 seed 43 tau=4 tau/L=0.0312 test_R2,0.941,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_4.r2
-c,L=128 seed 43 tau=8 tau/L=0.0625 test_R2,0.977,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_8.r2
-c,L=128 seed 43 tau=16 tau/L=0.1250 test_R2,0.9789,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_16.r2
-c,L=128 seed 43 tau=32 tau/L=0.2500 test_R2,0.9788,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_32.r2
-c,L=128 seed 43 tau=64 tau/L=0.5000 test_R2,0.9783,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_64.r2
-c,L=128 seed 43 tau=128 tau/L=1.0000 test_R2,0.9772,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_128.r2
-c,L=128 seed 43 tau=256 tau/L=2.0000 test_R2,0.974,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_256.r2
-c,L=128 seed 43 tau=512 tau/L=4.0000 test_R2,0.9693,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_512.r2
-c,L=128 seed 43 tau=1024 tau/L=8.0000 test_R2,0.9635,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1c)",exp1.L128[2].radial_sweep.tau_1024.r2
-c,"nonvision_9_mean_sd_ratio steps [4,256] vs tau/L [0.125,8]",2.7853,nonvision_9curve_spread_alignment (Note 1),nonvision_spread.N2_geomean_centred_window.mean_sd_ratio
+d,"nonvision_9_mean_sd_ratio steps [1,1024] vs tau/L [0.125,8]",3.386,nonvision_9curve_spread_alignment (Note 1),nonvision_9_L8_32_128.mean_sd_ratio
+e,L=8 half-sequence decay cap mean_R2,0.921367,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.fill_dc_radial.r2
+e,L=8 chunk_reset_L mean_R2,0.9,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.chunk_reset_L.r2
+e,L=8 stateless mean_R2,0.722967,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.stateless.r2
+e,L=8 no_reset_free mean_R2,-0.317367,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L8.no_reset_free.r2
+e,L=32 half-sequence decay cap mean_R2,0.969067,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.fill_dc_radial.r2
+e,L=32 chunk_reset_L mean_R2,0.951633,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.chunk_reset_L.r2
+e,L=32 stateless mean_R2,0.724733,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.stateless.r2
+e,L=32 no_reset_free mean_R2,0.650233,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L32.no_reset_free.r2
+e,L=128 half-sequence decay cap mean_R2,0.979267,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.fill_dc_radial.r2
+e,L=128 chunk_reset_L mean_R2,0.9727,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.chunk_reset_L.r2
+e,L=128 stateless mean_R2,0.713333,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.stateless.r2
+e,L=128 no_reset_free mean_R2,0.969667,nonvision_3seed_fill_cap_controls (Table S5),nonvision_tustin_s5.L128.no_reset_free.r2
+e,fill_cap_wins_of_9,9,nonvision_3seed_fill_cap_controls (Table S5),wins
+d,L=8 seed 41 tau=1 tau/L=0.1250 test_R2,0.8504,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_1.r2
+d,L=8 seed 41 tau=2 tau/L=0.2500 test_R2,0.907,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_2.r2
+d,L=8 seed 41 tau=4 tau/L=0.5000 test_R2,0.9296,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_4.r2
+d,L=8 seed 41 tau=8 tau/L=1.0000 test_R2,0.9159,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_8.r2
+d,L=8 seed 41 tau=16 tau/L=2.0000 test_R2,0.862,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_16.r2
+d,L=8 seed 41 tau=32 tau/L=4.0000 test_R2,0.7444,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_32.r2
+d,L=8 seed 41 tau=64 tau/L=8.0000 test_R2,0.5115,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_64.r2
+d,L=8 seed 41 tau=128 tau/L=16.0000 test_R2,0.1971,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_128.r2
+d,L=8 seed 41 tau=256 tau/L=32.0000 test_R2,-0.0831,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_256.r2
+d,L=8 seed 41 tau=512 tau/L=64.0000 test_R2,-0.2396,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_512.r2
+d,L=8 seed 41 tau=1024 tau/L=128.0000 test_R2,-0.2649,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[0].radial_sweep.tau_1024.r2
+d,L=8 seed 42 tau=1 tau/L=0.1250 test_R2,0.8445,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_1.r2
+d,L=8 seed 42 tau=2 tau/L=0.2500 test_R2,0.898,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_2.r2
+d,L=8 seed 42 tau=4 tau/L=0.5000 test_R2,0.9089,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_4.r2
+d,L=8 seed 42 tau=8 tau/L=1.0000 test_R2,0.8932,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_8.r2
+d,L=8 seed 42 tau=16 tau/L=2.0000 test_R2,0.8381,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_16.r2
+d,L=8 seed 42 tau=32 tau/L=4.0000 test_R2,0.7138,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_32.r2
+d,L=8 seed 42 tau=64 tau/L=8.0000 test_R2,0.4886,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_64.r2
+d,L=8 seed 42 tau=128 tau/L=16.0000 test_R2,0.1736,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_128.r2
+d,L=8 seed 42 tau=256 tau/L=32.0000 test_R2,-0.1236,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_256.r2
+d,L=8 seed 42 tau=512 tau/L=64.0000 test_R2,-0.2562,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_512.r2
+d,L=8 seed 42 tau=1024 tau/L=128.0000 test_R2,-0.2742,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[1].radial_sweep.tau_1024.r2
+d,L=8 seed 43 tau=1 tau/L=0.1250 test_R2,0.8501,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_1.r2
+d,L=8 seed 43 tau=2 tau/L=0.2500 test_R2,0.9051,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_2.r2
+d,L=8 seed 43 tau=4 tau/L=0.5000 test_R2,0.9258,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_4.r2
+d,L=8 seed 43 tau=8 tau/L=1.0000 test_R2,0.9181,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_8.r2
+d,L=8 seed 43 tau=16 tau/L=2.0000 test_R2,0.875,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_16.r2
+d,L=8 seed 43 tau=32 tau/L=4.0000 test_R2,0.7537,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_32.r2
+d,L=8 seed 43 tau=64 tau/L=8.0000 test_R2,0.4969,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_64.r2
+d,L=8 seed 43 tau=128 tau/L=16.0000 test_R2,0.1424,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_128.r2
+d,L=8 seed 43 tau=256 tau/L=32.0000 test_R2,-0.2027,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_256.r2
+d,L=8 seed 43 tau=512 tau/L=64.0000 test_R2,-0.3217,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_512.r2
+d,L=8 seed 43 tau=1024 tau/L=128.0000 test_R2,-0.3748,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L8[2].radial_sweep.tau_1024.r2
+d,L=32 seed 41 tau=1 tau/L=0.0312 test_R2,0.852,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_1.r2
+d,L=32 seed 41 tau=2 tau/L=0.0625 test_R2,0.909,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_2.r2
+d,L=32 seed 41 tau=4 tau/L=0.1250 test_R2,0.9525,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_4.r2
+d,L=32 seed 41 tau=8 tau/L=0.2500 test_R2,0.971,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_8.r2
+d,L=32 seed 41 tau=16 tau/L=0.5000 test_R2,0.9716,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_16.r2
+d,L=32 seed 41 tau=32 tau/L=1.0000 test_R2,0.9683,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_32.r2
+d,L=32 seed 41 tau=64 tau/L=2.0000 test_R2,0.9486,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_64.r2
+d,L=32 seed 41 tau=128 tau/L=4.0000 test_R2,0.8735,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_128.r2
+d,L=32 seed 41 tau=256 tau/L=8.0000 test_R2,0.7271,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_256.r2
+d,L=32 seed 41 tau=512 tau/L=16.0000 test_R2,0.6284,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_512.r2
+d,L=32 seed 41 tau=1024 tau/L=32.0000 test_R2,0.62,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[0].radial_sweep.tau_1024.r2
+d,L=32 seed 42 tau=1 tau/L=0.0312 test_R2,0.855,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_1.r2
+d,L=32 seed 42 tau=2 tau/L=0.0625 test_R2,0.9136,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_2.r2
+d,L=32 seed 42 tau=4 tau/L=0.1250 test_R2,0.9518,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_4.r2
+d,L=32 seed 42 tau=8 tau/L=0.2500 test_R2,0.9662,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_8.r2
+d,L=32 seed 42 tau=16 tau/L=0.5000 test_R2,0.9656,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_16.r2
+d,L=32 seed 42 tau=32 tau/L=1.0000 test_R2,0.9603,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_32.r2
+d,L=32 seed 42 tau=64 tau/L=2.0000 test_R2,0.9407,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_64.r2
+d,L=32 seed 42 tau=128 tau/L=4.0000 test_R2,0.8779,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_128.r2
+d,L=32 seed 42 tau=256 tau/L=8.0000 test_R2,0.751,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_256.r2
+d,L=32 seed 42 tau=512 tau/L=16.0000 test_R2,0.6577,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_512.r2
+d,L=32 seed 42 tau=1024 tau/L=32.0000 test_R2,0.6426,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[1].radial_sweep.tau_1024.r2
+d,L=32 seed 43 tau=1 tau/L=0.0312 test_R2,0.855,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_1.r2
+d,L=32 seed 43 tau=2 tau/L=0.0625 test_R2,0.913,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_2.r2
+d,L=32 seed 43 tau=4 tau/L=0.1250 test_R2,0.943,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_4.r2
+d,L=32 seed 43 tau=8 tau/L=0.2500 test_R2,0.9683,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_8.r2
+d,L=32 seed 43 tau=16 tau/L=0.5000 test_R2,0.97,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_16.r2
+d,L=32 seed 43 tau=32 tau/L=1.0000 test_R2,0.9656,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_32.r2
+d,L=32 seed 43 tau=64 tau/L=2.0000 test_R2,0.9453,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_64.r2
+d,L=32 seed 43 tau=128 tau/L=4.0000 test_R2,0.8693,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_128.r2
+d,L=32 seed 43 tau=256 tau/L=8.0000 test_R2,0.7312,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_256.r2
+d,L=32 seed 43 tau=512 tau/L=16.0000 test_R2,0.6918,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_512.r2
+d,L=32 seed 43 tau=1024 tau/L=32.0000 test_R2,0.6881,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L32[2].radial_sweep.tau_1024.r2
+d,L=128 seed 41 tau=1 tau/L=0.0078 test_R2,0.8487,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_1.r2
+d,L=128 seed 41 tau=2 tau/L=0.0156 test_R2,0.9008,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_2.r2
+d,L=128 seed 41 tau=4 tau/L=0.0312 test_R2,0.9535,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_4.r2
+d,L=128 seed 41 tau=8 tau/L=0.0625 test_R2,0.9801,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_8.r2
+d,L=128 seed 41 tau=16 tau/L=0.1250 test_R2,0.9805,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_16.r2
+d,L=128 seed 41 tau=32 tau/L=0.2500 test_R2,0.9802,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_32.r2
+d,L=128 seed 41 tau=64 tau/L=0.5000 test_R2,0.9801,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_64.r2
+d,L=128 seed 41 tau=128 tau/L=1.0000 test_R2,0.9795,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_128.r2
+d,L=128 seed 41 tau=256 tau/L=2.0000 test_R2,0.9775,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_256.r2
+d,L=128 seed 41 tau=512 tau/L=4.0000 test_R2,0.9745,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_512.r2
+d,L=128 seed 41 tau=1024 tau/L=8.0000 test_R2,0.9734,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[0].radial_sweep.tau_1024.r2
+d,L=128 seed 42 tau=1 tau/L=0.0078 test_R2,0.854,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_1.r2
+d,L=128 seed 42 tau=2 tau/L=0.0156 test_R2,0.9165,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_2.r2
+d,L=128 seed 42 tau=4 tau/L=0.0312 test_R2,0.9571,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_4.r2
+d,L=128 seed 42 tau=8 tau/L=0.0625 test_R2,0.9789,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_8.r2
+d,L=128 seed 42 tau=16 tau/L=0.1250 test_R2,0.9801,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_16.r2
+d,L=128 seed 42 tau=32 tau/L=0.2500 test_R2,0.9799,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_32.r2
+d,L=128 seed 42 tau=64 tau/L=0.5000 test_R2,0.9794,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_64.r2
+d,L=128 seed 42 tau=128 tau/L=1.0000 test_R2,0.9784,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_128.r2
+d,L=128 seed 42 tau=256 tau/L=2.0000 test_R2,0.9757,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_256.r2
+d,L=128 seed 42 tau=512 tau/L=4.0000 test_R2,0.9724,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_512.r2
+d,L=128 seed 42 tau=1024 tau/L=8.0000 test_R2,0.9721,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[1].radial_sweep.tau_1024.r2
+d,L=128 seed 43 tau=1 tau/L=0.0078 test_R2,0.8449,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_1.r2
+d,L=128 seed 43 tau=2 tau/L=0.0156 test_R2,0.893,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_2.r2
+d,L=128 seed 43 tau=4 tau/L=0.0312 test_R2,0.941,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_4.r2
+d,L=128 seed 43 tau=8 tau/L=0.0625 test_R2,0.977,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_8.r2
+d,L=128 seed 43 tau=16 tau/L=0.1250 test_R2,0.9789,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_16.r2
+d,L=128 seed 43 tau=32 tau/L=0.2500 test_R2,0.9788,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_32.r2
+d,L=128 seed 43 tau=64 tau/L=0.5000 test_R2,0.9783,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_64.r2
+d,L=128 seed 43 tau=128 tau/L=1.0000 test_R2,0.9772,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_128.r2
+d,L=128 seed 43 tau=256 tau/L=2.0000 test_R2,0.974,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_256.r2
+d,L=128 seed 43 tau=512 tau/L=4.0000 test_R2,0.9693,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_512.r2
+d,L=128 seed 43 tau=1024 tau/L=8.0000 test_R2,0.9635,"nonvision_3seed_fill_cap_controls (Table S5, Supplementary Fig. S1d)",exp1.L128[2].radial_sweep.tau_1024.r2
+d,"nonvision_9_mean_sd_ratio steps [4,256] vs tau/L [0.125,8]",2.7853,nonvision_9curve_spread_alignment (Note 1),nonvision_spread.N2_geomean_centered_window.mean_sd_ratio
 a,"L = 5 step 1 unstable modes (EMA, of 720)",0,"gen1_training_window_sweep_spectral_traj (Fig. S1a, Table S4)",L05/spectral_traj.jsonl.ema.n_unstable_fp64
 a,"L = 5 step 25 unstable modes (EMA, of 720)",1,"gen1_training_window_sweep_spectral_traj (Fig. S1a, Table S4)",L05/spectral_traj.jsonl.ema.n_unstable_fp64
 a,"L = 5 step 50 unstable modes (EMA, of 720)",1,"gen1_training_window_sweep_spectral_traj (Fig. S1a, Table S4)",L05/spectral_traj.jsonl.ema.n_unstable_fp64
@@ -699,3 +699,35 @@ b,"L = 11 no-reset AP, last 10 s (50-60 s)",1.85,"gen1_training_window_sweep_470
 b,"L = 21 no-reset AP, last 10 s (50-60 s)",7.9,"gen1_training_window_sweep_470 (Fig. S1b, Table S4)",time_buckets.hl_L21_ncr.aligned_50ms.[50-60s].AP
 b,"L = 42 no-reset AP, last 10 s (50-60 s)",14.3,"gen1_training_window_sweep_470 (Fig. S1b, Table S4)",time_buckets.hl_L42_ncr.aligned_50ms.[50-60s].AP
 b,"L = 84 no-reset AP, last 10 s (50-60 s)",29.373,"gen1_training_window_sweep_470 (Fig. S1b, Table S4)",time_buckets.hl_L84_ncr.aligned_50ms.[50-60s].AP
+c,L10_lhp L10_lhp_periodic AP_465,44.394,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_periodic.AP_465
+c,L10_lhp L10_lhp_resetfree AP_465,19.141,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_resetfree.AP_465
+c,L10_lhp L10_lhp_tau0p1 AP_465,45.031,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p1.AP_465
+c,L10_lhp L10_lhp_tau0p25 AP_465,46.936,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p25.AP_465
+c,L10_lhp L10_lhp_tau0p5 AP_465,47.885,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p5.AP_465
+c,L10_lhp L10_lhp_tau1 AP_465,47.844,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau1.AP_465
+c,L10_lhp L10_lhp_tau2 AP_465,46.194,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau2.AP_465
+c,L10_lhp L10_lhp_tau4 AP_465,43.125,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau4.AP_465
+c,L10_lhp L10_lhp_tau8 AP_465,38.151,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau8.AP_465
+c,L10_lhp L10_lhp_tau16 AP_465,30.131,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau16.AP_465
+c,L21_lhp L21_lhp_periodic AP_465,46.923,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_periodic.AP_465
+c,L21_lhp L21_lhp_resetfree AP_465,20.489,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_resetfree.AP_465
+c,L21_lhp L21_lhp_tau0p1 AP_465,44.738,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p1.AP_465
+c,L21_lhp L21_lhp_tau0p25 AP_465,46.647,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p25.AP_465
+c,L21_lhp L21_lhp_tau0p5 AP_465,47.588,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p5.AP_465
+c,L21_lhp L21_lhp_tau0p525 AP_465,47.620,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p525.AP_465
+c,L21_lhp L21_lhp_tau1 AP_465,47.599,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau1.AP_465
+c,L21_lhp L21_lhp_tau2 AP_465,46.229,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau2.AP_465
+c,L21_lhp L21_lhp_tau4 AP_465,43.630,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau4.AP_465
+c,L21_lhp L21_lhp_tau8 AP_465,38.825,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau8.AP_465
+c,L21_lhp L21_lhp_tau16 AP_465,31.372,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau16.AP_465
+c,L60_lhp L60_lhp_periodic AP_465,46.708,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_periodic.AP_465
+c,L60_lhp L60_lhp_resetfree AP_465,26.273,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_resetfree.AP_465
+c,L60_lhp L60_lhp_tau0p1 AP_465,44.080,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p1.AP_465
+c,L60_lhp L60_lhp_tau0p25 AP_465,45.941,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p25.AP_465
+c,L60_lhp L60_lhp_tau0p5 AP_465,46.948,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p5.AP_465
+c,L60_lhp L60_lhp_tau1 AP_465,47.416,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau1.AP_465
+c,L60_lhp L60_lhp_tau1p5 AP_465,47.315,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau1p5.AP_465
+c,L60_lhp L60_lhp_tau2 AP_465,47.056,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau2.AP_465
+c,L60_lhp L60_lhp_tau4 AP_465,46.157,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau4.AP_465
+c,L60_lhp L60_lhp_tau8 AP_465,43.170,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau8.AP_465
+c,L60_lhp L60_lhp_tau16 AP_465,37.807,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau16.AP_465

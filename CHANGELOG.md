@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.1.0
+
+Paper-reproduction and documentation release aligned with the final manuscript (*OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*). The core Rust workspace and Python `event-vision-sdk` package remain at `1.0.0`.
+
+### Paper reproduction, operators and verification
+
+- `paper_repro/operators/`: standalone self-tested modules for the exact bilinear Tustin discrete radial decay cap (`discrete_radial_cap.py`), causal Mamba-2 selective decay cap (`mamba2_selective_cap.py`), and 60 s empty-window silence lifetime probe (`silence_lifetime_probe.py`).
+- `paper_repro/upstream_s5vit/`: `git apply`-verified one-line carry patch (`diff_carry.patch`), four-layer carry self-test (`selftest_carry.py`), stream-time AP bin scorer (`score_bins.py`), and continuous weight-edit script (`cap_ckpt.py`) reproducing the silent state-carry bug in `uzh-rpg/ssms_event_cameras` at commit `7c871b55`.
+- `paper_repro/verification/`: standalone offline preregistration verifier (`grade_preregistration.py`), causal completion-time Availability AP selector (`availability_scorer.py`), pooled COCO AP helper (`fastap.py`), SSLA-Det state-carry hook points patch (`ssla_carry.diff`), and Linux single-arm streaming decoder benchmark (`stream_decoder_benchmark.py`).
+- `paper_repro/figure_data/` and `paper_repro/splits/`: 38 verified source-data files (36 files in `figure_data/` plus the two official Gen1 and 1 Mpx test split lists in `splits/`, covering the eight-checkpoint silent-lifetime audit, public sealed prediction, 302 shared-object 1 Mpx sensitivity receipt, 18,000-step carried-state retraining, SSLA-Det and EventSSM boundary audits, three-duration FP64 sweeps, and 25 W Jetson live/replay logs) verified offline by `paper_repro/check_sources.py`.
+- Updated `assets/`, `README.md`, `CITATION.cff`, and Jetson platform documentation to match the final verified benchmark figures and hardware runs.
+
+### Removed
+
+- Removed the superseded `paper_repro/note7/` directory and five older `v1.0.0` figure CSV summaries replaced by the final manuscript's source-data suite (still preserved in tag `v1.0.0`).
+
 ## 1.0.0
 
 First public release of OpenEvent, under the Apache License 2.0

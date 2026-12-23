@@ -1,0 +1,77 @@
+{
+  "description": "Post-hoc sensitivity check matching exact target objects across all three 1 Mpx validation checkpoints (outside the sealed preregistration).",
+  "dataset": "1 Mpx validation (128 recordings)",
+  "dt_sec": 0.05,
+  "n_steps": 1200,
+  "eligibility_threshold_s0": 0.1,
+  "n_common_probed_objects": 576,
+  "n_shared_eligible_objects": 302,
+  "models": {
+    "sate-1mpx": {
+      "n_shared_eligible": 302,
+      "min_retention_R": 0.710232,
+      "final_retention_R_60s": 0.714481,
+      "first_step_le_0p5": null,
+      "first_time_s_le_0p5": null,
+      "censored_at_60s": true,
+      "retention_samples": {
+        "0.00s": 1.0,
+        "0.05s": 0.930462,
+        "0.10s": 0.951499,
+        "0.15s": 0.909241,
+        "0.25s": 0.904981,
+        "0.50s": 0.91152,
+        "1.00s": 0.900012,
+        "2.00s": 0.890249,
+        "5.00s": 0.864976,
+        "10.00s": 0.838311,
+        "30.00s": 0.762228,
+        "60.00s": 0.714481
+      }
+    },
+    "smamba-1mpx": {
+      "n_shared_eligible": 302,
+      "min_retention_R": 0.604017,
+      "final_retention_R_60s": 0.604017,
+      "first_step_le_0p5": null,
+      "first_time_s_le_0p5": null,
+      "censored_at_60s": true,
+      "retention_samples": {
+        "0.00s": 1.0,
+        "0.05s": 0.970263,
+        "0.10s": 0.939998,
+        "0.15s": 0.923351,
+        "0.25s": 0.897239,
+        "0.50s": 0.843987,
+        "1.00s": 0.782936,
+        "2.00s": 0.736978,
+        "5.00s": 0.702008,
+        "10.00s": 0.675709,
+        "30.00s": 0.645473,
+        "60.00s": 0.604017
+      }
+    },
+    "leod-rvt-s-gen4x0.01_seq-final": {
+      "n_shared_eligible": 302,
+      "min_retention_R": 1e-06,
+      "final_retention_R_60s": 1e-06,
+      "first_step_le_0p5": 2,
+      "first_time_s_le_0p5": 0.1,
+      "censored_at_60s": false,
+      "retention_samples": {
+        "0.00s": 1.0,
+        "0.05s": 0.711892,
+        "0.10s": 0.459708,
+        "0.15s": 0.306331,
+        "0.25s": 0.173842,
+        "0.50s": 0.084176,
+        "1.00s": 0.032344,
+        "2.00s": 0.009516,
+        "5.00s": 0.000665,
+        "10.00s": 2.6e-05,
+        "30.00s": 2e-06,
+        "60.00s": 1e-06
+      }
+    }
+  }
+}

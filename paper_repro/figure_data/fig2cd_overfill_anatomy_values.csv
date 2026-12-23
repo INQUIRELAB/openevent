@@ -1,0 +1,72 @@
+panel,label,x,value,source,field
+c,finetuned_periodic_resets whole_AP_470,all,48.129,"gen1_driven_state_partition (Table S1, S3)",AP.finetuned_periodic_resets.AP_470
+c,finetuned_periodic_resets [0-10s),5,49.932,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_periodic_resets.[0-10s).AP
+c,finetuned_periodic_resets [10-20s),15,47.151,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_periodic_resets.[10-20s).AP
+c,finetuned_periodic_resets [20-30s),25,47.308,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_periodic_resets.[20-30s).AP
+c,finetuned_periodic_resets [30-40s),35,48.7,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_periodic_resets.[30-40s).AP
+c,finetuned_periodic_resets [40-50s),45,47.076,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_periodic_resets.[40-50s).AP
+c,finetuned_periodic_resets [50-60s],55,49.397,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_periodic_resets.[50-60s].AP
+c,finetuned_all_modes_cap_0p5s whole_AP_470,all,48.768,"gen1_driven_state_partition (Table S1, S3)",AP.finetuned_all_modes_cap_0p5s.AP_470
+c,finetuned_all_modes_cap_0p5s [0-10s),5,50.414,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_all_modes_cap_0p5s.[0-10s).AP
+c,finetuned_all_modes_cap_0p5s [10-20s),15,47.641,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_all_modes_cap_0p5s.[10-20s).AP
+c,finetuned_all_modes_cap_0p5s [20-30s),25,48.002,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_all_modes_cap_0p5s.[20-30s).AP
+c,finetuned_all_modes_cap_0p5s [30-40s),35,49.272,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_all_modes_cap_0p5s.[30-40s).AP
+c,finetuned_all_modes_cap_0p5s [40-50s),45,47.724,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_all_modes_cap_0p5s.[40-50s).AP
+c,finetuned_all_modes_cap_0p5s [50-60s],55,50.251,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_all_modes_cap_0p5s.[50-60s].AP
+c,finetuned_clamped_plus_slow_cap_0p5s whole_AP_470,all,31.613,"gen1_driven_state_partition (Table S1, S3)",AP.finetuned_clamped_plus_slow_cap_0p5s.AP_470
+c,finetuned_clamped_plus_slow_cap_0p5s [0-10s),5,45.869,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_plus_slow_cap_0p5s.[0-10s).AP
+c,finetuned_clamped_plus_slow_cap_0p5s [10-20s),15,36.996,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_plus_slow_cap_0p5s.[10-20s).AP
+c,finetuned_clamped_plus_slow_cap_0p5s [20-30s),25,33.626,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_plus_slow_cap_0p5s.[20-30s).AP
+c,finetuned_clamped_plus_slow_cap_0p5s [30-40s),35,31.337,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_plus_slow_cap_0p5s.[30-40s).AP
+c,finetuned_clamped_plus_slow_cap_0p5s [40-50s),45,25.51,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_plus_slow_cap_0p5s.[40-50s).AP
+c,finetuned_clamped_plus_slow_cap_0p5s [50-60s],55,21.047,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_plus_slow_cap_0p5s.[50-60s].AP
+c,finetuned_clamped_unstable_only whole_AP_470,all,21.036,"gen1_driven_state_partition (Table S1, S3)",AP.finetuned_clamped_unstable_only.AP_470
+c,finetuned_clamped_unstable_only [0-10s),5,43.278,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_unstable_only.[0-10s).AP
+c,finetuned_clamped_unstable_only [10-20s),15,27.729,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_unstable_only.[10-20s).AP
+c,finetuned_clamped_unstable_only [20-30s),25,21.103,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_unstable_only.[20-30s).AP
+c,finetuned_clamped_unstable_only [30-40s),35,17.554,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_unstable_only.[30-40s).AP
+c,finetuned_clamped_unstable_only [40-50s),45,12.052,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_unstable_only.[40-50s).AP
+c,finetuned_clamped_unstable_only [50-60s],55,9.095,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_clamped_unstable_only.[50-60s].AP
+c,finetuned_reset_free whole_AP_470,all,15.539,"gen1_driven_state_partition (Table S1, S3)",AP.finetuned_reset_free.AP_470
+c,finetuned_reset_free [0-10s),5,42.96,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_reset_free.[0-10s).AP
+c,finetuned_reset_free [10-20s),15,26.224,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_reset_free.[10-20s).AP
+c,finetuned_reset_free [20-30s),25,16.731,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_reset_free.[20-30s).AP
+c,finetuned_reset_free [30-40s),35,8.918,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_reset_free.[30-40s).AP
+c,finetuned_reset_free [40-50s),45,2.53,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_reset_free.[40-50s).AP
+c,finetuned_reset_free [50-60s],55,0.988,"gen1_driven_state_partition (Table S1, S3)",AP_by_10s_bucket.finetuned_reset_free.[50-60s].AP
+d,finetuned_clamped_unstable_only unstable [0-10s),5,3.1961,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.unstable
+d,finetuned_clamped_unstable_only unstable [10-20s),15,4.8956,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.unstable
+d,finetuned_clamped_unstable_only unstable [20-30s),25,6.0382,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.unstable
+d,finetuned_clamped_unstable_only unstable [30-40s),35,6.9063,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.unstable
+d,finetuned_clamped_unstable_only unstable [40-50s),45,7.6305,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.unstable
+d,finetuned_clamped_unstable_only unstable [50-60s],55,8.2233,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.unstable
+d,finetuned_clamped_unstable_only stable_slow [0-10s),5,1.9713,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.stable_slow
+d,finetuned_clamped_unstable_only stable_slow [10-20s),15,2.6913,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.stable_slow
+d,finetuned_clamped_unstable_only stable_slow [20-30s),25,3.0174,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.stable_slow
+d,finetuned_clamped_unstable_only stable_slow [30-40s),35,3.0975,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.stable_slow
+d,finetuned_clamped_unstable_only stable_slow [40-50s),45,3.3368,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.stable_slow
+d,finetuned_clamped_unstable_only stable_slow [50-60s],55,3.4498,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_unstable_only.stable_slow
+d,finetuned_clamped_plus_slow_cap_0p5s unstable [0-10s),5,3.2206,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.unstable
+d,finetuned_clamped_plus_slow_cap_0p5s unstable [10-20s),15,4.973,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.unstable
+d,finetuned_clamped_plus_slow_cap_0p5s unstable [20-30s),25,6.161,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.unstable
+d,finetuned_clamped_plus_slow_cap_0p5s unstable [30-40s),35,7.0744,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.unstable
+d,finetuned_clamped_plus_slow_cap_0p5s unstable [40-50s),45,7.8397,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.unstable
+d,finetuned_clamped_plus_slow_cap_0p5s unstable [50-60s],55,8.4896,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.unstable
+d,finetuned_clamped_plus_slow_cap_0p5s stable_slow [0-10s),5,0.8277,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.stable_slow
+d,finetuned_clamped_plus_slow_cap_0p5s stable_slow [10-20s),15,0.8566,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.stable_slow
+d,finetuned_clamped_plus_slow_cap_0p5s stable_slow [20-30s),25,0.8919,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.stable_slow
+d,finetuned_clamped_plus_slow_cap_0p5s stable_slow [30-40s),35,0.8822,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.stable_slow
+d,finetuned_clamped_plus_slow_cap_0p5s stable_slow [40-50s),45,0.902,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.stable_slow
+d,finetuned_clamped_plus_slow_cap_0p5s stable_slow [50-60s],55,0.8941,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_clamped_plus_slow_cap_0p5s.stable_slow
+d,finetuned_all_modes_cap_0p5s unstable [0-10s),5,0.7696,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.unstable
+d,finetuned_all_modes_cap_0p5s unstable [10-20s),15,0.7841,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.unstable
+d,finetuned_all_modes_cap_0p5s unstable [20-30s),25,0.8047,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.unstable
+d,finetuned_all_modes_cap_0p5s unstable [30-40s),35,0.788,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.unstable
+d,finetuned_all_modes_cap_0p5s unstable [40-50s),45,0.8066,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.unstable
+d,finetuned_all_modes_cap_0p5s unstable [50-60s],55,0.7929,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.unstable
+d,finetuned_all_modes_cap_0p5s stable_slow [0-10s),5,0.8284,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.stable_slow
+d,finetuned_all_modes_cap_0p5s stable_slow [10-20s),15,0.8432,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.stable_slow
+d,finetuned_all_modes_cap_0p5s stable_slow [20-30s),25,0.8689,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.stable_slow
+d,finetuned_all_modes_cap_0p5s stable_slow [30-40s),35,0.8505,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.stable_slow
+d,finetuned_all_modes_cap_0p5s stable_slow [40-50s),45,0.8709,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.stable_slow
+d,finetuned_all_modes_cap_0p5s stable_slow [50-60s],55,0.8572,"gen1_driven_state_partition (Table S1, S3)",state_norm_ratio_to_periodic_resets_layer_mean.finetuned_all_modes_cap_0p5s.stable_slow

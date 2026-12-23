@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "source": "shm://8071",
+  "shm_path": "live_camera_ring.shm",
+  "backend": "trt",
+  "sensor_wh": [
+   1280,
+   720
+  ],
+  "grid_wh": [
+   304,
+   240
+  ],
+  "windows": 1300,
+  "partial_windows": 0,
+  "dropped_events": 0,
+  "handoff_us_p50": 15.0,
+  "handoff_us_p99": 43.00999999999999,
+  "mean_in_window_frac": 1.0,
+  "shm_stats": {
+   "magic": 1397247301,
+   "version": 1,
+   "width": 1280,
+   "height": 720,
+   "capacity_events": 4194304,
+   "generation": 1,
+   "write_seq": 1004287,
+   "events_written": 1004287,
+   "last_write_mono_us": 253615771742,
+   "last_sensor_t_us": 328355974,
+   "active_readers": 1,
+   "slots": [
+    [
+     0,
+     848731,
+     253615735749
+    ]
+   ],
+   "bytes_total": 71307264,
+   "path": "live_camera_ring.shm",
+   "slot": 0,
+   "read_seq": 1004242,
+   "dropped_events": 0,
+   "torn_retries": 0,
+   "gap_flags": 1,
+   "events_total": 935373,
+   "windows": 1300,
+   "generation_changes": 0,
+   "clock_resets": 0,
+   "late_events": 0,
+   "drained_events": 0,
+   "closed": false
+  },
+  "arms": [
+   {
+    "name": "capped",
+    "engine": "s5_baked_radial0p5_fp16.engine",
+    "chunk": 0,
+    "steps": 1300,
+    "n_resets": 0
+   }
+  ],
+  "host": "jetson_orin_nano_super_25w",
+  "is_jetson": true
+ },
+ "windows": 1300,
+ "span_s": 65.0,
+ "events": 935346,
+ "arms": {
+  "capped": {
+   "lat_ms": {
+    "p50": 6.52729,
+    "p95": 6.7587232,
+    "p99": 6.93661391,
+    "max": 8.406535
+   },
+   "step_ms_p50": 5.758872,
+   "ontime_pct": 100.0,
+   "state_norm": {
+    "first10_mean": 101.41945392492309,
+    "last10_mean": 102.62007419698428,
+    "max": 104.70116004063027,
+    "finite": true,
+    "drift_ratio": 1.011838165416962
+   }
+  }
+ },
+ "power": {
+  "samples": 3248,
+  "vin_W_mean": 8.12219030541872,
+  "vin_W_p95": 8.187264,
+  "cpugpu_W_mean": 1.9960090640394093
+ }
+}

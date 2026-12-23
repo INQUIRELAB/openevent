@@ -3,7 +3,7 @@
 | Platform | Target | Built | Ran | Status |
 |---|---|---|---|---|
 | Linux x86_64 (glibc 2.28 baseline) | `x86_64-unknown-linux-gnu` | SDK libraries, CLI, `manylinux_2_28` wheel | CLI, Python wheel, GPU tensor kernels and model zoo on Ubuntu Linux; 18 format variants | verified |
-| Jetson Orin Nano Super (aarch64 Linux) | `aarch64-unknown-linux-gnu` | SDK libraries, CLI, Python wheel from source | File decoding, clock-locked 25 W continuous S5 inference and live 9-stream Bit-Deficit serving | verified (V4L2 GenX320 live capture unverified) |
+| Jetson Orin Nano Super (aarch64 Linux) | `aarch64-unknown-linux-gnu` | SDK libraries, CLI, Python wheel from source | File decoding, 25 W continuous S5 inference, 20-capture Gen1 replay and live 65 s Sony IMX636 streaming | verified (V4L2 GenX320 live capture unverified) |
 | Raspberry Pi 5 (aarch64, glibc 2.28) | `aarch64-unknown-linux-gnu` | SDK libraries, CLI, `manylinux_2_28` wheel | CLI, wheel and live GenX320 V4L2 capture | verified |
 | Windows x86_64 | `x86_64-pc-windows-gnu` / `msvc` | SDK libraries, CLI, abi3 wheel | Python wheel on Windows (EVT3, DAT, AEDAT4, HDF5); file counts and digests match Linux | verified (file mode) |
 | macOS ARM (13.0+) | `aarch64-apple-darwin` | SDK libraries, CLI, abi3 wheel (cross-compiled) | Source build / wheel cross-check | built; runtime unverified |

@@ -1,0 +1,9 @@
+checkpoint_id,model,dataset,supervision,role,split,n_recordings,tau50_s,tau50_censored,T_reset_s,tau50_over_T_reset,AP_unbroken,AP_periodic,delta_AP
+sate-1mpx,SATE,1 Mpx,full,held-out,validation,128,60.0,True,0.25,240.0,48.0978,41.0196,7.0782
+smamba-1mpx,SMamba,1 Mpx,full,held-out,validation,128,60.0,True,0.25,240.0,45.2141,38.5045,6.7096
+leod-rvt-s-gen1x0.10_seq-final,LEOD-RVT-S (10%),Gen1,10% labels,prior,validation,429,55.78990028515795,False,1.05,53.133238,42.1239,38.696,3.427936
+leod-rvt-b-gen1x0.01_ss-final,LEOD-RVT-B (1%),Gen1,1% labels,prior,validation,429,16.40618009091217,False,1.05,15.624933,41.166,38.4985,2.667519
+sate-gen1,SATE,Gen1,full,prior,validation,429,4.853452321743008,False,1.05,4.622336,53.783,50.5131,3.269906
+hmnet-b1-tbptt-gen1,HMNet-B1,Gen1,full,prior,validation,429,0.3876254690891677,False,8.1,0.047855,45.8797,45.0563,0.823365
+hmnet-l1-gen1,HMNet-L1,Gen1,full,prior,validation,429,0.09946409298983593,False,0.2,0.49732,44.0519,44.5708,-0.518864
+leod-rvt-s-gen4x0.01_seq-final,LEOD-RVT-S (1%),1 Mpx,1% labels,prior,validation,128,0.08991682593243917,False,0.25,0.359667,16.9257,16.3953,0.530412

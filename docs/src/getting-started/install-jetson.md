@@ -3,8 +3,9 @@
 This page covers NVIDIA Jetson boards (aarch64 Linux). OpenEvent has been built
 and benchmarked on a clock-locked 25 W NVIDIA Jetson Orin Nano Super (918 MHz,
 aarch64 Linux) for file decoding, continuous-streaming S5-ViT-S inference
-(47.81 AP reset-free with the 0.5 s radial cap) and live 9-stream multi-camera
-Bit-Deficit serving (32.49 AP, 85.2% on-time windows). Direct V4L2 GenX320
+(47.80 AP reset-free with the compiled 0.5 s radial cap across 20 held-out Gen1
+captures) and live 65 s Sony IMX636 streaming (6.53 ms median latency, 8.12 W
+mean board power). Direct V4L2 GenX320
 sensor capture remains verified only on Raspberry Pi 5; this page gives the
 build steps, file-mode check and hardware requirements for live V4L2 capture on
 Jetson.

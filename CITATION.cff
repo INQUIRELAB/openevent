@@ -13,7 +13,7 @@ authors:
   - family-names: Banad
     given-names: Yaser Mike
     affiliation: "INQUIRE Lab, School of Electrical and Computer Engineering, University of Oklahoma, Norman, OK, USA"
-version: "1.0.0"
+version: "1.1.0"
 license: Apache-2.0
 repository-code: "https://github.com/INQUIRELAB/openevent"
 url: "https://github.com/INQUIRELAB/openevent"

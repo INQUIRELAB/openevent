@@ -1,0 +1,34 @@
+diff --git a/layers/mos_attention.py b/layers/mos_attention.py
+index a7574d8..1142d4d 100644
+--- a/layers/mos_attention.py
++++ b/layers/mos_attention.py
+@@ -112,11 +112,16 @@ class MosAttention(nn.Module):
+         v = self.v_proj(patch_events)
+         g = F.sigmoid(self.g_proj(patch_events))
+         cu_seqlens = torch.cumsum(torch.cat([torch.tensor([0], device=patch_lengths.device), patch_lengths]), dim=0)
++        carry = getattr(self, "carry", None)
++        if carry is not None:
++            g, v = carry.pre_scan(self, patch_inputs, g, v, cu_seqlens)
+         h = scan(
+             u=v,
+             g=g,
+             cu_seqlens=cu_seqlens.unique(sorted=True),
+         )
++        if carry is not None:
++            carry.post_scan(self, patch_inputs, h, cu_seqlens)
+         o = q * h
+         o = self.o_proj(o)
+ 
+diff --git a/utils/async_utils.py b/utils/async_utils.py
+index 3d4f050..8e96be3 100644
+--- a/utils/async_utils.py
++++ b/utils/async_utils.py
+@@ -237,6 +237,8 @@ def scatter_group_events_to_patch(
+         "lengths"       : patch_lengths,
+         "batch_size"    : B,
+         "orig_event_idx": patch_event_to_pixel_event_idx,
++        "patch_gid"     : active_patch_mask.nonzero().squeeze(1),
++        "time"          : sort_key - patch_event_patch_id * time_stride,
+     }
+ 
+ 

@@ -1,0 +1,111 @@
+{
+  "description": "Paired Gen1 test evaluation of released RVT-S and zero-state fine-tuned RVT-S (L=5 and L=21) with and without 21-window periodic resets (Table 2 and Supplementary Table S1 Panel D).",
+  "dataset": "Gen1 official test split",
+  "n_recordings": 470,
+  "n_parent_captures": 21,
+  "n_recordings_parent_disjoint": 465,
+  "n_parent_captures_disjoint": 20,
+  "bootstrap_draws": 1000,
+  "bootstrap_seed": 7,
+  "arms": {
+    "rvt_released_c21": {
+      "AP_470": 43.226,
+      "AP50_470": 69.8,
+      "AP_465": 43.5,
+      "AP50_465": 70.248
+    },
+    "rvt_released_ncr": {
+      "AP_470": 46.496,
+      "AP50_470": 73.742,
+      "AP_465": 46.839,
+      "AP50_465": 74.23
+    },
+    "rvt_zsL05_c21": {
+      "AP_470": 41.468,
+      "AP50_470": 68.698,
+      "AP_465": 41.756,
+      "AP50_465": 69.125
+    },
+    "rvt_zsL05_ncr": {
+      "AP_470": 44.544,
+      "AP50_470": 72.54,
+      "AP_465": 44.855,
+      "AP50_465": 73.0
+    },
+    "rvt_zsL21_c21": {
+      "AP_470": 40.73,
+      "AP50_470": 69.348,
+      "AP_465": 40.999,
+      "AP50_465": 69.71
+    },
+    "rvt_zsL21_ncr": {
+      "AP_470": 43.753,
+      "AP50_470": 73.136,
+      "AP_465": 43.995,
+      "AP50_465": 73.608
+    }
+  },
+  "paired_contrasts": {
+    "rvt_released: reset-free minus chunked": {
+      "470": {
+        "delta_AP": 3.27,
+        "CI95": [
+          2.653,
+          3.976
+        ],
+        "p_le_0": 0.0,
+        "n_boot": 1000
+      },
+      "465": {
+        "delta_AP": 3.339,
+        "CI95": [
+          2.65,
+          3.919
+        ],
+        "p_le_0": 0.0,
+        "n_boot": 1000
+      }
+    },
+    "rvt_zsL05: reset-free minus chunked": {
+      "470": {
+        "delta_AP": 3.076,
+        "CI95": [
+          2.57,
+          3.73
+        ],
+        "p_le_0": 0.0,
+        "n_boot": 1000
+      },
+      "465": {
+        "delta_AP": 3.099,
+        "CI95": [
+          2.581,
+          3.695
+        ],
+        "p_le_0": 0.0,
+        "n_boot": 1000
+      }
+    },
+    "rvt_zsL21: reset-free minus chunked": {
+      "470": {
+        "delta_AP": 3.023,
+        "CI95": [
+          2.498,
+          3.507
+        ],
+        "p_le_0": 0.0,
+        "n_boot": 1000
+      },
+      "465": {
+        "delta_AP": 2.996,
+        "CI95": [
+          2.518,
+          3.439
+        ],
+        "p_le_0": 0.0,
+        "n_boot": 1000
+      }
+    }
+  },
+  "note": "In Supplementary Table S2 and Table 2, the released RVT-S 21-capture bootstrap interval [2.65, 3.95] comes from the Table S2 sweep draw (46.499 vs 43.226 AP), matching this receipt's 46.496 vs 43.226 (+3.27 [2.65, 3.98]) within 0.03 AP; zero-state fine-tuned L=21 (+3.02 [2.50, 3.51]) and L=5 (+3.08 [2.57, 3.73]) match to two decimal places."
+}

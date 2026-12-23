@@ -1,0 +1,58 @@
+panel,label,value,source,field
+a,Gen1 RVT-T published_vs_openevent,44.1 / 44.1,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 RVT-S published_vs_openevent,46.5 / 46.5,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 RVT-B published_vs_openevent,47.2 / 47.2,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 S5-ViT-S published_vs_openevent,46.6 / 46.6,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 S5-ViT-B published_vs_openevent,47.7 / 47.7,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 LEOD-RVT-S published_vs_openevent,48.7 / 48.7,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 LEOD-RVT-B published_vs_openevent,50.2 / 50.2,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 EvRT-DETR-R18 published_vs_openevent,52.3 / 52.3,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 EvRT-DETR-R50 published_vs_openevent,52.7 / 52.7,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 ReYOLOv8-n published_vs_openevent,46.4 / 46.3,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 ReYOLOv8-s published_vs_openevent,48.6 / 48.2,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,Gen1 ReYOLOv8-m published_vs_openevent,49.5 / 49.3,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,1 Mpx RVT-T published_vs_openevent,41.5 / 41.5,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,1 Mpx RVT-S published_vs_openevent,44.1 / 44.1,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,1 Mpx RVT-B published_vs_openevent,47.4 / 47.4,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,1 Mpx S5-ViT-S published_vs_openevent,46.5 / 46.6,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,1 Mpx S5-ViT-B published_vs_openevent,47.8 / 47.8,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,1 Mpx LEOD-RVT-S published_vs_openevent,46.7 / 46.2,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,1 Mpx SAST-base published_vs_openevent,48.3 / 48.1,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,1 Mpx SAST-CB published_vs_openevent,48.7 / 46.5,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,1 Mpx EvRT-DETR-R18 published_vs_openevent,49.9 / 49.9,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,1 Mpx EvRT-DETR-R50 published_vs_openevent,50.1 / 50.1,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,eTraM SATE published_vs_openevent,33.0 / 33.0,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,PEDRo ReYOLOv8-n published_vs_openevent,63.9 / 64.1,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,PEDRo ReYOLOv8-s published_vs_openevent,65.5 / 65.4,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,PEDRo ReYOLOv8-m published_vs_openevent,69.1 / 69.1,raw_recording_detector_parity_26cfg (Note 4),published_AP / openevent_AP
+a,configs_within_0p5_AP,25,raw_recording_detector_parity_26cfg (Note 4),count(|oe-pub|<=0.5)
+c,OpenEvent | Gen1 HDF5 | PASS,470,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,gen1_test].PASS"
+c,OpenEvent | 1 Mpx HDF5 | PASS,3,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,1mpx_test].PASS"
+c,OpenEvent | 1 Mpx DAT | PASS,1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,1mpx_dat].PASS"
+c,OpenEvent | Proph. RAW | PASS,6,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,prophesee_raw].PASS"
+c,OpenEvent | Proph. HDF5 | PASS,4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,prophesee_hdf5].PASS"
+c,OpenEvent | Proph. DAT | PASS,1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,prophesee_dat].PASS"
+c,OpenEvent | eTraM RAW | PASS,1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,etram_raw].PASS"
+c,OpenEvent | FRED RAW | PASS,1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,fred_raw].PASS"
+c,OpenEvent | DSEC HDF5 | OFFSET,2,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,dsec].OFFSET"
+c,OpenEvent | TUM- VIE | PASS,1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,tumvie].PASS"
+c,OpenEvent | M3ED | PASS,1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,m3ed].PASS"
+c,OpenEvent | AEDAT4 | PASS,4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,aedat4].PASS"
+b,ATIS binary,bare,Supplementary Table S17,how OpenEvent opens the layout
+b,NumPy,argument,Supplementary Table S17,how OpenEvent opens the layout
+b,NumPy archive,argument,Supplementary Table S17,how OpenEvent opens the layout
+b,AEDAT 2.0 DAVIS240,argument,Supplementary Table S17,how OpenEvent opens the layout
+b,AEDAT 2.0 DVS128,argument,Supplementary Table S17,how OpenEvent opens the layout
+b,ROS1 bag,argument,Supplementary Table S17,how OpenEvent opens the layout
+b,Text,argument,Supplementary Table S17,how OpenEvent opens the layout
+b,Event Stream,bare,Supplementary Table S17,how OpenEvent opens the layout
+b,EVT2,bare,Supplementary Table S17,how OpenEvent opens the layout
+b,AEDAT4,bare,Supplementary Table S17,how OpenEvent opens the layout
+b,EVT2.1,bare,Supplementary Table S17,how OpenEvent opens the layout
+b,AEDAT 3.1,bare,Supplementary Table S17,how OpenEvent opens the layout
+b,EVT3,bare,Supplementary Table S17,how OpenEvent opens the layout
+b,DAT,bare,Supplementary Table S17,how OpenEvent opens the layout
+b,HDF5 list layout,hdf5,Supplementary Table S17,how OpenEvent opens the layout
+b,HDF5 plain,hdf5,Supplementary Table S17,how OpenEvent opens the layout
+b,HDF5 ECF,bare,Supplementary Table S17,how OpenEvent opens the layout
+b,Parquet,argument,Supplementary Table S17,how OpenEvent opens the layout

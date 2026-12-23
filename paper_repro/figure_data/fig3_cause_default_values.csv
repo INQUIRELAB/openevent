@@ -106,7 +106,7 @@ c,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=2.0 tau/T=4.0000,0.8970065255671028,"
 c,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=4.0 tau/T=8.0000,0.7144287539274247,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
 c,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=10.0 tau/T=20.0000,0.36719262507336947,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
 c,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=30.0 tau/T=60.0000,0.07350757863480993,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
-c,operational near-half default min normalised AP,1.0043,vision_tau_over_T_spread_analysis (Note 1),plateau_tau_over_T_0p5.summary.rule_norm_min
+c,operational near-half default min normalized AP,1.0043,vision_tau_over_T_spread_analysis (Note 1),plateau_tau_over_T_0p5.summary.rule_norm_min
 a,stability_only seed 42 reset-free AP,19.609,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.42.AP_ncr.lhp_only
 a,stability_only seed 43 reset-free AP,18.556,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.43.AP_ncr.lhp_only
 a,stability_only seed 44 reset-free AP,18.852,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.44.AP_ncr.lhp_only
@@ -125,3 +125,49 @@ b,L=84 full backpropagation seed 44 reset-free AP,37.967,gen1_3seed_detach_contr
 b,forward_context_share_pct seed 42,93.9,gen1_3seed_detach_control_470 (Table S4),per_seed.42.forward_share_pct
 b,forward_context_share_pct seed 43,92.0,gen1_3seed_detach_control_470 (Table S4),per_seed.43.forward_share_pct
 b,forward_context_share_pct seed 44,92.1,gen1_3seed_detach_control_470 (Table S4),per_seed.44.forward_share_pct
+a,"Zero-retraining decay cap (0.5 s, released S5-ViT-S) reset-free AP",47.191,"gen1_s5vit_s_released_470 (Table 1, S1)",fixed_weight_decay_cap_0p5s
+b,Strict-LHP L05 mean AP (0/720 unstable),12.084,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L05.mean
+b,Strict-LHP L05 sd AP,0.329,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L05.sd
+b,Strict-LHP L84det5 mean AP (0/720 unstable),37.339,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84det5.mean
+b,Strict-LHP L84det5 sd AP,0.200,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84det5.sd
+b,Strict-LHP L84full mean AP (0/720 unstable),38.483,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84full.mean
+b,Strict-LHP L84full sd AP,0.043,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84full.sd
+b,Strict-LHP forward_context_gain mean AP,25.255,"lane2_lhp_forward_context.json (Table S3, S4)",summary.aligned_50ms.all.forward_mean
+b,Strict-LHP gradient_span_gain mean AP,1.145,"lane2_lhp_forward_context.json (Table S3, S4)",summary.aligned_50ms.all.gradient_mean
+b,Strict-LHP forward_context_share_pct,95.7,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.forward_share_of_mean_pct
+b,Strict-LHP L05 seed 42 reset-free AP,11.919,lane2_lhp_forward_context.json (Table S4),per_seed.42.aligned_50ms.all.AP_ncr.L05
+b,Strict-LHP L84det5 seed 42 reset-free AP,37.546,lane2_lhp_forward_context.json (Table S4),per_seed.42.aligned_50ms.all.AP_ncr.L84det5
+b,Strict-LHP L84full seed 42 reset-free AP,38.533,lane2_lhp_forward_context.json (Table S4),per_seed.42.aligned_50ms.all.AP_ncr.L84full
+b,Strict-LHP L05 seed 43 reset-free AP,11.870,lane2_lhp_forward_context.json (Table S4),per_seed.43.aligned_50ms.all.AP_ncr.L05
+b,Strict-LHP L84det5 seed 43 reset-free AP,37.148,lane2_lhp_forward_context.json (Table S4),per_seed.43.aligned_50ms.all.AP_ncr.L84det5
+b,Strict-LHP L84full seed 43 reset-free AP,38.455,lane2_lhp_forward_context.json (Table S4),per_seed.43.aligned_50ms.all.AP_ncr.L84full
+b,Strict-LHP L05 seed 44 reset-free AP,12.462,lane2_lhp_forward_context.json (Table S4),per_seed.44.aligned_50ms.all.AP_ncr.L05
+b,Strict-LHP L84det5 seed 44 reset-free AP,37.322,lane2_lhp_forward_context.json (Table S4),per_seed.44.aligned_50ms.all.AP_ncr.L84det5
+b,Strict-LHP L84full seed 44 reset-free AP,38.462,lane2_lhp_forward_context.json (Table S4),per_seed.44.aligned_50ms.all.AP_ncr.L84full
+c,Held-out LHP L10_lhp tau=0.1 tau/T=0.2000,1.0252,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p1.AP_465_normalized
+c,Held-out LHP L10_lhp tau=0.25 tau/T=0.5000,1.1007,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p25.AP_465_normalized
+c,Held-out LHP L10_lhp tau=0.5 tau/T=1.0000,1.1382,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p5.AP_465_normalized
+c,Held-out LHP L10_lhp tau=1.0 tau/T=2.0000,1.1366,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau1.AP_465_normalized
+c,Held-out LHP L10_lhp tau=2.0 tau/T=4.0000,1.0713,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau2.AP_465_normalized
+c,Held-out LHP L10_lhp tau=4.0 tau/T=8.0000,0.9497,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau4.AP_465_normalized
+c,Held-out LHP L10_lhp tau=8.0 tau/T=16.0000,0.7528,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau8.AP_465_normalized
+c,Held-out LHP L10_lhp tau=16.0 tau/T=32.0000,0.4352,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau16.AP_465_normalized
+c,Held-out LHP L21_lhp tau=0.1 tau/T=0.0952,0.9173,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p1.AP_465_normalized
+c,Held-out LHP L21_lhp tau=0.25 tau/T=0.2381,0.9896,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p25.AP_465_normalized
+c,Held-out LHP L21_lhp tau=0.5 tau/T=0.4762,1.0252,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p5.AP_465_normalized
+c,Held-out LHP L21_lhp tau=0.525 tau/T=0.5000,1.0264,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p525.AP_465_normalized
+c,Held-out LHP L21_lhp tau=1.0 tau/T=0.9524,1.0256,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau1.AP_465_normalized
+c,Held-out LHP L21_lhp tau=2.0 tau/T=1.9048,0.9737,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau2.AP_465_normalized
+c,Held-out LHP L21_lhp tau=4.0 tau/T=3.8095,0.8754,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau4.AP_465_normalized
+c,Held-out LHP L21_lhp tau=8.0 tau/T=7.6190,0.6937,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau8.AP_465_normalized
+c,Held-out LHP L21_lhp tau=16.0 tau/T=15.2381,0.4117,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau16.AP_465_normalized
+c,Held-out LHP L60_lhp tau=0.1 tau/T=0.0333,0.8714,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p1.AP_465_normalized
+c,Held-out LHP L60_lhp tau=0.25 tau/T=0.0833,0.9625,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p25.AP_465_normalized
+c,Held-out LHP L60_lhp tau=0.5 tau/T=0.1667,1.0117,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p5.AP_465_normalized
+c,Held-out LHP L60_lhp tau=1.0 tau/T=0.3333,1.0346,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau1.AP_465_normalized
+c,Held-out LHP L60_lhp tau=1.5 tau/T=0.5000,1.0297,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau1p5.AP_465_normalized
+c,Held-out LHP L60_lhp tau=2.0 tau/T=0.6667,1.0170,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau2.AP_465_normalized
+c,Held-out LHP L60_lhp tau=4.0 tau/T=1.3333,0.9730,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau4.AP_465_normalized
+c,Held-out LHP L60_lhp tau=8.0 tau/T=2.6667,0.8269,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau8.AP_465_normalized
+c,Held-out LHP L60_lhp tau=16.0 tau/T=5.3333,0.5644,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau16.AP_465_normalized
+c,exponential fit to uniform window: optimal tau/T,0.795905,Methods projection,relative squared L2 error 0.185471; 0.252355 at tau/T=0.5

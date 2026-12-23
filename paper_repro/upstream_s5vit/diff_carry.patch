@@ -1,0 +1,11 @@
+--- a/RVT/models/layers/s5/s5_model.py
++++ b/RVT/models/layers/s5/s5_model.py
+@@ -59,7 +59,7 @@
+     if Lambda_bars.ndim == 1:  # Repeat for associative_scan
+         Lambda_bars = Lambda_bars.tile(input_sequence.shape[0], 1)
+ 
+-    Lambda_bars[0] = Lambda_bars[0] * prev_state
++    Bu_elements[0] = Bu_elements[0] + Lambda_bars[0] * prev_state
+ 
+     _, xs = associative_scan(binary_operator, (Lambda_bars, Bu_elements))
+ 

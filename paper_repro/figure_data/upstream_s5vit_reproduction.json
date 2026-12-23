@@ -1,0 +1,379 @@
+{
+  "description": "Independent reproduction of S5-ViT-S continuous-stream collapse and decay-limit repair inside the authors' released repository.",
+  "upstream_repo": "https://github.com/uzh-rpg/ssms_event_cameras",
+  "upstream_commit": "7c871b55a0c5f00673c2c3975f6b6a1c5adbab88",
+  "affected_file": "RVT/models/layers/s5/s5_model.py",
+  "affected_function": "apply_ssm",
+  "affected_line": 62,
+  "one_line_fix": {
+    "before": "Lambda_bars[0] = Lambda_bars[0] * prev_state",
+    "after": "Bu_elements[0] = Bu_elements[0] + Lambda_bars[0] * prev_state",
+    "scope_note": "Because training and evaluation invoke the same apply_ssm scan, unmodified commit 7c871b55 silently discards prev_state at every chunk boundary in both training and evaluation."
+  },
+  "checkpoint": {
+    "name": "gen1_small.ckpt",
+    "sha256": "7f76f07dbf53282537e884a2a226cdae457a76be9d32811cc2b904abffc7ce36",
+    "published_gen1_test_AP": 46.6
+  },
+  "selftest_chunk_carry_4_layers": {
+    "unmodified_upstream": {
+      "repo": "upstream",
+      "ckpt": "CVPR24_Zubic_gen1_small.ckpt",
+      "layers": [
+        {
+          "layer": "mdl.backbone.stages.0.s5_block.s5.",
+          "P": 48,
+          "C": 48,
+          "state1_norm_mean": 1.939485788345337,
+          "chunked_carry_vs_full_rel": 0.4613615572452545,
+          "chunked_carry_vs_fresh_rel": 0.0,
+          "full_vs_rnn_rel": 2.504895633137494e-07,
+          "chunk1_vs_rnn_rel": 1.4936998127268453e-07
+        },
+        {
+          "layer": "mdl.backbone.stages.1.s5_block.s5.",
+          "P": 96,
+          "C": 96,
+          "state1_norm_mean": 2.2230329513549805,
+          "chunked_carry_vs_full_rel": 0.46547073125839233,
+          "chunked_carry_vs_fresh_rel": 0.0,
+          "full_vs_rnn_rel": 2.0619496865492692e-07,
+          "chunk1_vs_rnn_rel": 1.354214020921063e-07
+        },
+        {
+          "layer": "mdl.backbone.stages.2.s5_block.s5.",
+          "P": 192,
+          "C": 192,
+          "state1_norm_mean": 2.519568920135498,
+          "chunked_carry_vs_full_rel": 0.369699090719223,
+          "chunked_carry_vs_fresh_rel": 0.0,
+          "full_vs_rnn_rel": 1.674690253139488e-07,
+          "chunk1_vs_rnn_rel": 1.0305785735909012e-07
+        },
+        {
+          "layer": "mdl.backbone.stages.3.s5_block.s5.",
+          "P": 384,
+          "C": 384,
+          "state1_norm_mean": 2.840256690979004,
+          "chunked_carry_vs_full_rel": 0.45482704043388367,
+          "chunked_carry_vs_fresh_rel": 0.0,
+          "full_vs_rnn_rel": 1.8177070160163566e-07,
+          "chunk1_vs_rnn_rel": 9.650114662917986e-08
+        }
+      ],
+      "carry_equals_unbroken_pass": false,
+      "carry_equals_fresh_start": true,
+      "scan_equals_step_recurrence": true
+    },
+    "after_one_line_fix": {
+      "repo": "wt_carry",
+      "ckpt": "CVPR24_Zubic_gen1_small.ckpt",
+      "layers": [
+        {
+          "layer": "mdl.backbone.stages.0.s5_block.s5.",
+          "P": 48,
+          "C": 48,
+          "state1_norm_mean": 1.939485788345337,
+          "chunked_carry_vs_full_rel": 1.6699303273526311e-07,
+          "chunked_carry_vs_fresh_rel": 0.4904836416244507,
+          "full_vs_rnn_rel": 2.504895633137494e-07,
+          "chunk1_vs_rnn_rel": 1.4936998127268453e-07
+        },
+        {
+          "layer": "mdl.backbone.stages.1.s5_block.s5.",
+          "P": 96,
+          "C": 96,
+          "state1_norm_mean": 2.2230329513549805,
+          "chunked_carry_vs_full_rel": 1.1782569941942711e-07,
+          "chunked_carry_vs_fresh_rel": 0.5169311165809631,
+          "full_vs_rnn_rel": 2.0619496865492692e-07,
+          "chunk1_vs_rnn_rel": 1.354214020921063e-07
+        },
+        {
+          "layer": "mdl.backbone.stages.2.s5_block.s5.",
+          "P": 192,
+          "C": 192,
+          "state1_norm_mean": 2.519568920135498,
+          "chunked_carry_vs_full_rel": 1.2061717313827103e-07,
+          "chunked_carry_vs_fresh_rel": 0.3531307280063629,
+          "full_vs_rnn_rel": 1.674690253139488e-07,
+          "chunk1_vs_rnn_rel": 1.0305785735909012e-07
+        },
+        {
+          "layer": "mdl.backbone.stages.3.s5_block.s5.",
+          "P": 384,
+          "C": 384,
+          "state1_norm_mean": 2.840256690979004,
+          "chunked_carry_vs_full_rel": 9.088535080081783e-08,
+          "chunked_carry_vs_fresh_rel": 0.49261394143104553,
+          "full_vs_rnn_rel": 1.8177070160163566e-07,
+          "chunk1_vs_rnn_rel": 9.650114662917986e-08
+        }
+      ],
+      "carry_equals_unbroken_pass": true,
+      "carry_equals_fresh_start": false,
+      "scan_equals_step_recurrence": true
+    }
+  },
+  "gen1_test_470_recordings": {
+    "pristine_upstream": {
+      "test/AP": 0.4656770205421479,
+      "test/AP_50": 0.7347156785297033,
+      "test/AP_75": 0.48127337073685217,
+      "test/AP_L": 0.47498040910491707,
+      "test/AP_M": 0.5471085153546246,
+      "test/AP_S": 0.36951457937069326
+    },
+    "unmodified_harness": {
+      "test/AP": 0.4656770205421479,
+      "test/AP_50": 0.7347156785297033,
+      "test/AP_75": 0.48127337073685217,
+      "test/AP_L": 0.47498040910491707,
+      "test/AP_M": 0.5471085153546246,
+      "test/AP_S": 0.36951457937069326
+    },
+    "carried_one_line_fix": {
+      "test/AP": 0.146520929687787,
+      "test/AP_50": 0.2561030222449488,
+      "test/AP_75": 0.1439007826900591,
+      "test/AP_L": 0.20804378755275654,
+      "test/AP_M": 0.18775234470301239,
+      "test/AP_S": 0.09623524675951135
+    },
+    "carried_plus_legacy_continuous_weight_edit_rho0p90": {
+      "test/AP": 0.4691719364245473,
+      "test/AP_50": 0.7378749417528961,
+      "test/AP_75": 0.4864408704298712,
+      "test/AP_L": 0.48875323012027216,
+      "test/AP_M": 0.5493462277827674,
+      "test/AP_S": 0.37400418308224337
+    },
+    "note": "The carried_plus_legacy_continuous_weight_edit_rho0p90 arm (46.92 AP) modifies continuous-time checkpoint eigenvalues before Tustin discretization (rho ~ 0.90) and is distinct from OpenEvent's frozen discrete radial decay cap (47.19 AP, unchanged weights)."
+  },
+  "gen1_val_429_recordings": {
+    "unmodified_upstream": {
+      "val/AP": 0.40845564424615177,
+      "val/AP_50": 0.649608494781406,
+      "val/AP_75": 0.4244970971966823,
+      "val/AP_L": 0.2790779378616894,
+      "val/AP_M": 0.4755013633570636,
+      "val/AP_S": 0.34408595975461076
+    },
+    "carried_one_line_fix": {
+      "val/AP": 0.1539393450169831,
+      "val/AP_50": 0.2627360792302978,
+      "val/AP_75": 0.1578994926671568,
+      "val/AP_L": 0.08509268542733404,
+      "val/AP_M": 0.19566227237221753,
+      "val/AP_S": 0.11092880001037911
+    },
+    "carried_plus_legacy_continuous_weight_edit_rho0p90": {
+      "val/AP": 0.41121610664625896,
+      "val/AP_50": 0.64862767535517,
+      "val/AP_75": 0.43139058278394965,
+      "val/AP_L": 0.3014225703060415,
+      "val/AP_M": 0.4778283358108655,
+      "val/AP_S": 0.34829937684960005
+    },
+    "bins_unmodified": {
+      "dump": "dump.pkl",
+      "hw": [
+        256,
+        320
+      ],
+      "n_frames": 20329,
+      "n_boxes": 40732,
+      "max_age_s": 59.95,
+      "all": {
+        "AP": 0.40845564424615177,
+        "AP_50": 0.649608494781406,
+        "AP_75": 0.4244970971966823,
+        "AP_S": 0.34408595975461076,
+        "AP_M": 0.4755013633570636,
+        "AP_L": 0.2790779378616894
+      },
+      "bins": [
+        {
+          "lo_s": 0.0,
+          "hi_s": 10.0,
+          "n_frames": 4404,
+          "n_boxes": 7868,
+          "AP": 0.438206313651934,
+          "AP_50": 0.6743020617596743
+        },
+        {
+          "lo_s": 10.0,
+          "hi_s": 20.0,
+          "n_frames": 3441,
+          "n_boxes": 7050,
+          "AP": 0.40065572575428354,
+          "AP_50": 0.6604338287443263
+        },
+        {
+          "lo_s": 20.0,
+          "hi_s": 30.0,
+          "n_frames": 3348,
+          "n_boxes": 6902,
+          "AP": 0.41207231676455974,
+          "AP_50": 0.6529136901105337
+        },
+        {
+          "lo_s": 30.0,
+          "hi_s": 40.0,
+          "n_frames": 3242,
+          "n_boxes": 6339,
+          "AP": 0.411421360239328,
+          "AP_50": 0.6386567632862767
+        },
+        {
+          "lo_s": 40.0,
+          "hi_s": 50.0,
+          "n_frames": 3138,
+          "n_boxes": 6474,
+          "AP": 0.42040652172746357,
+          "AP_50": 0.6607791352827018
+        },
+        {
+          "lo_s": 50.0,
+          "hi_s": 60.0,
+          "n_frames": 2756,
+          "n_boxes": 6099,
+          "AP": 0.3815026132339179,
+          "AP_50": 0.619341750759914
+        }
+      ]
+    },
+    "bins_carried": {
+      "dump": "dump.pkl",
+      "hw": [
+        256,
+        320
+      ],
+      "n_frames": 20329,
+      "n_boxes": 40732,
+      "max_age_s": 59.95,
+      "all": {
+        "AP": 0.1539393450169831,
+        "AP_50": 0.2627360792302978,
+        "AP_75": 0.1578994926671568,
+        "AP_S": 0.11092880001037911,
+        "AP_M": 0.19566227237221753,
+        "AP_L": 0.08509268542733404
+      },
+      "bins": [
+        {
+          "lo_s": 0.0,
+          "hi_s": 10.0,
+          "n_frames": 4404,
+          "n_boxes": 7868,
+          "AP": 0.3800310517581092,
+          "AP_50": 0.6003817740777707
+        },
+        {
+          "lo_s": 10.0,
+          "hi_s": 20.0,
+          "n_frames": 3441,
+          "n_boxes": 7050,
+          "AP": 0.23922252709338132,
+          "AP_50": 0.4216357154088088
+        },
+        {
+          "lo_s": 20.0,
+          "hi_s": 30.0,
+          "n_frames": 3348,
+          "n_boxes": 6902,
+          "AP": 0.13650741197790267,
+          "AP_50": 0.24130632540288055
+        },
+        {
+          "lo_s": 30.0,
+          "hi_s": 40.0,
+          "n_frames": 3242,
+          "n_boxes": 6339,
+          "AP": 0.06314305987487082,
+          "AP_50": 0.12110756151484857
+        },
+        {
+          "lo_s": 40.0,
+          "hi_s": 50.0,
+          "n_frames": 3138,
+          "n_boxes": 6474,
+          "AP": 0.020469409383482937,
+          "AP_50": 0.043664732711735856
+        },
+        {
+          "lo_s": 50.0,
+          "hi_s": 60.0,
+          "n_frames": 2756,
+          "n_boxes": 6099,
+          "AP": 0.009254497208966197,
+          "AP_50": 0.015923109019679534
+        }
+      ]
+    }
+  },
+  "legacy_continuous_weight_edit_audit_small": {
+    "src": "CVPR24_Zubic_gen1_small.ckpt",
+    "src_sha256": "7f76f07dbf53282537e884a2a226cdae457a76be9d32811cc2b904abffc7ce36",
+    "dst": "ckpt/gen1_small_cap090.ckpt",
+    "dst_sha256": "ce075edcb3196a7a4056136864cb176d556e5b50863a6665314f399915b87f5f",
+    "rho_max": 0.9,
+    "eps": 0.001,
+    "n_s5_layers": 4,
+    "n_modes_total": 720,
+    "n_clamped_total": 717,
+    "n_re_pos_before_total": 78,
+    "n_bilinear_mag_ge1_before_fp32": 79,
+    "n_bilinear_mag_ge1_after_fp32": 1,
+    "layers": [
+      {
+        "key": "mdl.backbone.stages.0.s5_block.s5.seq.Lambda",
+        "n_modes": 48,
+        "n_clamped": 46,
+        "n_re_pos_before": 12,
+        "n_bilinear_mag_ge1_before_fp32": 12,
+        "n_bilinear_mag_ge1_after_fp32": 0,
+        "max_zoh_mag_before": 1.0010197162628174,
+        "max_zoh_mag_after": 0.8999980092048645,
+        "max_bilinear_mag_before": 1.0010197162628174,
+        "max_bilinear_mag_after": 0.9955053329467773
+      },
+      {
+        "key": "mdl.backbone.stages.1.s5_block.s5.seq.Lambda",
+        "n_modes": 96,
+        "n_clamped": 95,
+        "n_re_pos_before": 24,
+        "n_bilinear_mag_ge1_before_fp32": 24,
+        "n_bilinear_mag_ge1_after_fp32": 0,
+        "max_zoh_mag_before": 1.0035971403121948,
+        "max_zoh_mag_after": 0.8999988436698914,
+        "max_bilinear_mag_before": 1.0035958290100098,
+        "max_bilinear_mag_after": 0.9997344613075256
+      },
+      {
+        "key": "mdl.backbone.stages.2.s5_block.s5.seq.Lambda",
+        "n_modes": 192,
+        "n_clamped": 192,
+        "n_re_pos_before": 18,
+        "n_bilinear_mag_ge1_before_fp32": 18,
+        "n_bilinear_mag_ge1_after_fp32": 0,
+        "max_zoh_mag_before": 1.0023669004440308,
+        "max_zoh_mag_after": 0.8999990224838257,
+        "max_bilinear_mag_before": 1.0017434358596802,
+        "max_bilinear_mag_after": 0.9999711513519287
+      },
+      {
+        "key": "mdl.backbone.stages.3.s5_block.s5.seq.Lambda",
+        "n_modes": 384,
+        "n_clamped": 384,
+        "n_re_pos_before": 24,
+        "n_bilinear_mag_ge1_before_fp32": 25,
+        "n_bilinear_mag_ge1_after_fp32": 1,
+        "max_zoh_mag_before": 1.0083261728286743,
+        "max_zoh_mag_after": 0.8999990820884705,
+        "max_bilinear_mag_before": 1.0021098852157593,
+        "max_bilinear_mag_after": 1.0
+      }
+    ]
+  }
+}

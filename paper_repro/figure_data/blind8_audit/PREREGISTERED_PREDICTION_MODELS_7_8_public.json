@@ -1,0 +1,338 @@
+{
+  "schema": "preregistered_prediction/1",
+  "created_utc": "2026-12-22T14:35:06Z",
+  "protocol": "gate0e2-val60-silence-v1",
+  "protocol_seal_sha256": "c0f2057509059f13a73e3f713a99ec1490a53e1e3922d9f909eb7b8ccf12c885",
+  "blind_attestation": "Sealed strictly BEFORE inspecting ANY scored AP, OBS_ROW.json, EVIDENCE_RECEIPT.json, or silence retention half-life tau50 of the two held-out 1 Mpx models (sate-1mpx and smamba-1mpx). Verified zero local archived outputs exist for sate-1mpx or smamba-1mpx at creation time.",
+  "sign_convention": "delta_ap_unbroken_minus_periodic_pp = AP_unbroken - AP_periodic (positive = periodic resets hurt AP; equals reset cost).",
+  "prior_training_set_n6": [
+    {
+      "id": "leod-rvt-b-gen1x0.01_ss-final",
+      "dataset": "gen1",
+      "L_reference_steps": 21,
+      "dt_sec": 0.05,
+      "T_reset_sec": 1.05,
+      "tau50_sec": 16.40618009091217,
+      "tau50_censored": false,
+      "tau50_over_T_reset": 15.624933,
+      "ap_unbroken_pp": 41.16599750275487,
+      "ap_periodic_pp": 38.49847802858229,
+      "delta_ap_unbroken_minus_periodic_pp": 2.667519,
+      "obs_path": "archive/blind8/leod-rvt-b-gen1x0.01_ss-final/OBS_ROW.json",
+      "obs_sha256": "a888dccea62662ab51c50a493b4f3925e6bd69212c6d62800ba536b99b4ea4d5",
+      "ev_path": "archive/blind8/leod-rvt-b-gen1x0.01_ss-final/EVIDENCE_RECEIPT.json",
+      "ev_sha256": "803cdefa36aa428f8d4216b53ae465cc48f727abe61ed620853d1940e2c8a6ff"
+    },
+    {
+      "id": "leod-rvt-s-gen1x0.10_seq-final",
+      "dataset": "gen1",
+      "L_reference_steps": 21,
+      "dt_sec": 0.05,
+      "T_reset_sec": 1.05,
+      "tau50_sec": 55.78990028515795,
+      "tau50_censored": false,
+      "tau50_over_T_reset": 53.133238,
+      "ap_unbroken_pp": 42.123938334828026,
+      "ap_periodic_pp": 38.69600273211734,
+      "delta_ap_unbroken_minus_periodic_pp": 3.427936,
+      "obs_path": "archive/blind8/leod-rvt-s-gen1x0.10_seq-final/OBS_ROW.json",
+      "obs_sha256": "0e25cda207e2e5cfa8433ea2f2cfd23695b602cd3f3c5f2d292f837aec3702da",
+      "ev_path": "archive/blind8/leod-rvt-s-gen1x0.10_seq-final/EVIDENCE_RECEIPT.json",
+      "ev_sha256": "236b9e0a478b8f455e318adc28df39dd5a1b2688c2e7bca12e9c8755b8a258c9"
+    },
+    {
+      "id": "sate-gen1",
+      "dataset": "gen1",
+      "L_reference_steps": 21,
+      "dt_sec": 0.05,
+      "T_reset_sec": 1.05,
+      "tau50_sec": 4.853452321743008,
+      "tau50_censored": false,
+      "tau50_over_T_reset": 4.622336,
+      "ap_unbroken_pp": 53.78297463440298,
+      "ap_periodic_pp": 50.513069100936136,
+      "delta_ap_unbroken_minus_periodic_pp": 3.269906,
+      "obs_path": "archive/blind8/sate-gen1/OBS_ROW.json",
+      "obs_sha256": "27fcd972039bea54a97ba7dbcd8147646818b49ae13ad67c404ec7f9a4343765",
+      "ev_path": "archive/blind8/sate-gen1/EVIDENCE_RECEIPT.json",
+      "ev_sha256": "76be21b1bd66ff338cb3982477cb0c893c0f4ff1fa23b6d3bd2195b02953a58e"
+    },
+    {
+      "id": "hmnet-b1-tbptt-gen1",
+      "dataset": "gen1",
+      "L_reference_steps": 1620,
+      "dt_sec": 0.005,
+      "T_reset_sec": 8.1,
+      "tau50_sec": 0.3876254690891677,
+      "tau50_censored": false,
+      "tau50_over_T_reset": 0.047855,
+      "ap_unbroken_pp": 45.87965382456743,
+      "ap_periodic_pp": 45.0562884647836,
+      "delta_ap_unbroken_minus_periodic_pp": 0.823365,
+      "obs_path": "archive/blind8/hmnet-b1-tbptt-gen1/OBS_ROW.json",
+      "obs_sha256": "940e72e20bde616898b1a2908e2424f4f981eece238ee81c00afeeebde844542",
+      "ev_path": "archive/blind8/hmnet-b1-tbptt-gen1/EVIDENCE_RECEIPT.json",
+      "ev_sha256": "6c4c5f4baa460eddf1c7a0ad4ac838454e53ddf89924459d3857ce61f9b5e91b"
+    },
+    {
+      "id": "hmnet-l1-gen1",
+      "dataset": "gen1",
+      "L_reference_steps": 40,
+      "dt_sec": 0.005,
+      "T_reset_sec": 0.2,
+      "tau50_sec": 0.09946409298983593,
+      "tau50_censored": false,
+      "tau50_over_T_reset": 0.49732,
+      "ap_unbroken_pp": 44.051939809355645,
+      "ap_periodic_pp": 44.570804019026404,
+      "delta_ap_unbroken_minus_periodic_pp": -0.518864,
+      "obs_path": "archive/blind8/hmnet-l1-gen1/OBS_ROW.json",
+      "obs_sha256": "f191056bb6b6d166e63b8680876a5c51debc7d25fd7551c9b7933f7aeb23c4df",
+      "ev_path": "archive/blind8/hmnet-l1-gen1/EVIDENCE_RECEIPT.json",
+      "ev_sha256": "b04abc0879d47b08e07886523eabd51e653bad5ba1003f0c1d7195723d62035d"
+    },
+    {
+      "id": "leod-rvt-s-gen4x0.01_seq-final",
+      "dataset": "1mpx",
+      "L_reference_steps": 5,
+      "dt_sec": 0.05,
+      "T_reset_sec": 0.25,
+      "tau50_sec": 0.08991682593243917,
+      "tau50_censored": false,
+      "tau50_over_T_reset": 0.359667,
+      "ap_unbroken_pp": 16.925732396095505,
+      "ap_periodic_pp": 16.395320361977863,
+      "delta_ap_unbroken_minus_periodic_pp": 0.530412,
+      "obs_path": "archive/blind8/leod-rvt-s-gen4x0.01_seq-final/OBS_ROW.json",
+      "obs_sha256": "dbd998f3dd4b1aed82e9ec1f5a881c0a54655a68af034861290ae381a6bf4bf8",
+      "ev_path": "archive/blind8/leod-rvt-s-gen4x0.01_seq-final/EVIDENCE_RECEIPT.json",
+      "ev_sha256": "aa37e646ac168570e7a00a77db0624ce85e2b1ea5ba9b5b74284cad90b3fe939"
+    }
+  ],
+  "fitted_laws_strictly_on_n6": {
+    "law_A_log10_tau50": {
+      "n": 6,
+      "intercept": 1.44447,
+      "slope_per_log10_decade": 1.291293,
+      "xbar_log10": 0.197922,
+      "sxx_log10": 7.030852,
+      "residual_se_pp": 0.656265,
+      "r_squared": 0.87188,
+      "t_crit_95_df4": 2.776445,
+      "spearman_rho": 0.885714,
+      "spearman_p_exact_two_sided": 0.033333,
+      "pi95_formula": "yhat +/- t_crit_95_df4 * residual_se_pp * sqrt(1 + 1/n + (log10(x) - xbar_log10)^2 / sxx_log10)"
+    },
+    "law_B_log10_tau50_over_T_reset": {
+      "n": 6,
+      "intercept": 1.406919,
+      "slope_per_log10_decade": 1.159741,
+      "xbar_log10": 0.252752,
+      "sxx_log10": 6.492677,
+      "residual_se_pp": 1.085541,
+      "r_squared": 0.649449,
+      "t_crit_95_df4": 2.776445,
+      "spearman_rho": 0.714286,
+      "spearman_p_exact_two_sided": 0.136111,
+      "pi95_formula": "yhat +/- t_crit_95_df4 * residual_se_pp * sqrt(1 + 1/n + (log10(x) - xbar_log10)^2 / sxx_log10)"
+    },
+    "law_C_physical_regime_boundary": {
+      "short_memory_rule": "If tau50_sec <= T_reset_sec (memory decays before periodic reset), predict delta_ap_unbroken_minus_periodic_pp <= +1.20 AP.",
+      "long_memory_rule": "If tau50_sec >= 2.0 * T_reset_sec (memory outlives >=2 reset intervals), predict delta_ap_unbroken_minus_periodic_pp >= +1.50 AP.",
+      "strong_long_memory_rule": "If tau50_sec >= 4.0 * T_reset_sec, predict delta_ap_unbroken_minus_periodic_pp >= +2.00 AP.",
+      "transitional_band": "If T_reset_sec < tau50_sec < 2.0 * T_reset_sec, predict delta_ap_unbroken_minus_periodic_pp in [+0.50, +2.50] AP."
+    }
+  },
+  "held_out_targets": [
+    {
+      "id": "sate-1mpx",
+      "dataset": "1mpx",
+      "split": "validation (128 clips, official test never opened)",
+      "ckpt_sha256": "53fb0ded0f435d61a0479d6dd865bdaac39c0b40cae1d0aad1c52cb0cadfc97d",
+      "L_reference_steps": 5,
+      "dt_sec": 0.05,
+      "T_reset_sec": 0.25,
+      "pre_measurement_conditional_prediction": "Evaluated strictly by plugging measured silence-only tau50_sec (computed with zero ground-truth labels) into Law A, Law B, and Law C above. Specifically: if SATE-1Mpx retains state past 0.50 s (like SATE-Gen1), reset cost will be large (>= +1.50 AP); if 5-step 1 Mpx TBPTT shortened its silent half-life to <= 0.25 s (like RVT-S 1 Mpx), reset cost will be small (<= +1.20 AP).",
+      "prediction_table_law_A_at_Treset_0p25s": [
+        {
+          "tau50_sec": 0.05,
+          "ratio": 0.2,
+          "pred_delta_ap_pp": -0.236,
+          "pi95_lo_pp": -2.457,
+          "pi95_hi_pp": 1.986
+        },
+        {
+          "tau50_sec": 0.1,
+          "ratio": 0.4,
+          "pred_delta_ap_pp": 0.153,
+          "pi95_lo_pp": -1.98,
+          "pi95_hi_pp": 2.286
+        },
+        {
+          "tau50_sec": 0.2,
+          "ratio": 0.8,
+          "pred_delta_ap_pp": 0.542,
+          "pi95_lo_pp": -1.52,
+          "pi95_hi_pp": 2.604
+        },
+        {
+          "tau50_sec": 0.25,
+          "ratio": 1.0,
+          "pred_delta_ap_pp": 0.667,
+          "pi95_lo_pp": -1.376,
+          "pi95_hi_pp": 2.71
+        },
+        {
+          "tau50_sec": 0.5,
+          "ratio": 2.0,
+          "pred_delta_ap_pp": 1.056,
+          "pi95_lo_pp": -0.942,
+          "pi95_hi_pp": 3.053
+        },
+        {
+          "tau50_sec": 1.0,
+          "ratio": 4.0,
+          "pred_delta_ap_pp": 1.444,
+          "pi95_lo_pp": -0.528,
+          "pi95_hi_pp": 3.417
+        },
+        {
+          "tau50_sec": 2.0,
+          "ratio": 8.0,
+          "pred_delta_ap_pp": 1.833,
+          "pi95_lo_pp": -0.136,
+          "pi95_hi_pp": 3.803
+        },
+        {
+          "tau50_sec": 5.0,
+          "ratio": 20.0,
+          "pred_delta_ap_pp": 2.347,
+          "pi95_lo_pp": 0.349,
+          "pi95_hi_pp": 4.345
+        },
+        {
+          "tau50_sec": 10.0,
+          "ratio": 40.0,
+          "pred_delta_ap_pp": 2.736,
+          "pi95_lo_pp": 0.692,
+          "pi95_hi_pp": 4.78
+        },
+        {
+          "tau50_sec": 30.0,
+          "ratio": 120.0,
+          "pred_delta_ap_pp": 3.352,
+          "pi95_lo_pp": 1.196,
+          "pi95_hi_pp": 5.507
+        },
+        {
+          "tau50_sec": 60.0,
+          "ratio": 240.0,
+          "pred_delta_ap_pp": 3.741,
+          "pi95_lo_pp": 1.493,
+          "pi95_hi_pp": 5.988
+        }
+      ],
+      "prediction_table_law_B_at_Treset_0p25s": [
+        {
+          "tau50_sec": 0.05,
+          "ratio": 0.2,
+          "pred_delta_ap_pp": 0.596,
+          "pi95_lo_pp": -2.848,
+          "pi95_hi_pp": 4.041
+        },
+        {
+          "tau50_sec": 0.1,
+          "ratio": 0.4,
+          "pred_delta_ap_pp": 0.945,
+          "pi95_lo_pp": -2.4,
+          "pi95_hi_pp": 4.291
+        },
+        {
+          "tau50_sec": 0.2,
+          "ratio": 0.8,
+          "pred_delta_ap_pp": 1.295,
+          "pi95_lo_pp": -1.987,
+          "pi95_hi_pp": 4.576
+        },
+        {
+          "tau50_sec": 0.25,
+          "ratio": 1.0,
+          "pred_delta_ap_pp": 1.407,
+          "pi95_lo_pp": -1.862,
+          "pi95_hi_pp": 4.676
+        },
+        {
+          "tau50_sec": 0.5,
+          "ratio": 2.0,
+          "pred_delta_ap_pp": 1.756,
+          "pi95_lo_pp": -1.5,
+          "pi95_hi_pp": 5.012
+        },
+        {
+          "tau50_sec": 1.0,
+          "ratio": 4.0,
+          "pred_delta_ap_pp": 2.105,
+          "pi95_lo_pp": -1.176,
+          "pi95_hi_pp": 5.387
+        },
+        {
+          "tau50_sec": 2.0,
+          "ratio": 8.0,
+          "pred_delta_ap_pp": 2.454,
+          "pi95_lo_pp": -0.891,
+          "pi95_hi_pp": 5.799
+        },
+        {
+          "tau50_sec": 5.0,
+          "ratio": 20.0,
+          "pred_delta_ap_pp": 2.916,
+          "pi95_lo_pp": -0.568,
+          "pi95_hi_pp": 6.399
+        },
+        {
+          "tau50_sec": 10.0,
+          "ratio": 40.0,
+          "pred_delta_ap_pp": 3.265,
+          "pi95_lo_pp": -0.361,
+          "pi95_hi_pp": 6.891
+        },
+        {
+          "tau50_sec": 30.0,
+          "ratio": 120.0,
+          "pred_delta_ap_pp": 3.818,
+          "pi95_lo_pp": -0.089,
+          "pi95_hi_pp": 7.725
+        },
+        {
+          "tau50_sec": 60.0,
+          "ratio": 240.0,
+          "pred_delta_ap_pp": 4.167,
+          "pi95_lo_pp": 0.053,
+          "pi95_hi_pp": 8.282
+        }
+      ]
+    },
+    {
+      "id": "smamba-1mpx",
+      "dataset": "1mpx",
+      "split": "validation (128 clips, official test never opened)",
+      "ckpt_sha256": "6b381599595eb3d8d025fb123168d437e74cc4bb955840d78fe8a1e062d26d2b",
+      "L_reference_steps": 5,
+      "dt_sec": 0.05,
+      "T_reset_sec": 0.25,
+      "pre_measurement_conditional_prediction": "Evaluated identically by plugging measured silence-only tau50_sec into Law A, Law B, and Law C. If SMamba-1Mpx has tau50_sec >= 0.50 s, predict delta_ap >= +1.50 AP; if tau50_sec <= 0.25 s, predict delta_ap <= +1.20 AP."
+    }
+  ],
+  "pooled_n8_falsification_criteria": {
+    "primary_pass_1": "Both held-out models satisfy Law C's regime boundary based on their silence-only tau50_sec.",
+    "primary_pass_2": "Both held-out models fall inside the n=6 95% prediction interval of Law A (and point MAE across the 2 held-out models <= 1.20 AP).",
+    "primary_pass_3": "Pooled n=8 Spearman rank correlation rho_S(tau50_sec, delta_ap) >= 0.75 with exact two-sided p < 0.05.",
+    "honest_falsification_rule": "If either held-out model violates Law C or falls outside the 95% PI of Law A, report the exact discrepancy honestly without refitting or post-hoc re-binning."
+  },
+  "public_redaction_note": {
+    "original_unredacted_sha256": "34faaca789bf5c546a3ff51d8d1b3ca8de7fe5072161836625b0174aefac73c1",
+    "fields_redacted": "12 local workstation directory prefixes in prior_training_set_n6[].obs_path and ev_path replaced with relative archive identifiers",
+    "scientific_content_modified": false,
+    "note": "All numerical predictions, fitted parameters, 95% prediction intervals, timestamps, decision criteria, and SHA-256 content hashes of the observation/evidence receipts are byte-identical to the original sealed record (retained unmodified in the authors archival record for confidential editorial verification)."
+  }
+}

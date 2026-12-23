@@ -1,0 +1,205 @@
+panel,label,value,source,field
+c,OpenEvent total_files,495,reader_conformance_audit_495files (Note 4),count
+c,OpenEvent exact_matches,493,reader_conformance_audit_495files (Note 4),EXACT
+c,OpenEvent declared_offset_dsec,2,reader_conformance_audit_495files (Note 4),DECLARED_OFFSET
+e,cpu_evt3_seek_1ms speedup_vs_OpenEB,19.91,ego3_evt3_sidecar_seek_benchmark (Table S14),Warm 1 core 1ms
+e,cpu_evt3_seek_10ms speedup_vs_OpenEB,15.55,ego3_evt3_sidecar_seek_benchmark (Table S14),Warm 1 core 10ms
+e,cpu_evt3_seek_50ms speedup_vs_OpenEB,8.57,ego3_evt3_sidecar_seek_benchmark (Table S14),Warm 1 core 50ms
+e,cpu_evt3_seek_1000ms speedup_vs_OpenEB,6.09,ego3_evt3_sidecar_seek_benchmark (Table S14),Warm 1 core 1000ms
+c,format_coverage_openevent_documented_arg,16,format_layout_coverage_18variants (Note 4),exact_count_of_18
+c,format_coverage_openevent_hdf5_env,18,format_layout_coverage_18variants (Note 4),exact_count_of_18
+c,"OpenEvent | Gen1
+HDF5 | PASS",470,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,gen1_test].PASS"
+c,"OpenEvent | 1 Mpx
+HDF5 | PASS",3,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,1mpx_test].PASS"
+c,"OpenEvent | 1 Mpx
+DAT | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,1mpx_dat].PASS"
+c,"OpenEvent | Proph.
+RAW | PASS",6,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,prophesee_raw].PASS"
+c,"OpenEvent | Proph.
+HDF5 | PASS",4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,prophesee_hdf5].PASS"
+c,"OpenEvent | Proph.
+DAT | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,prophesee_dat].PASS"
+c,"OpenEvent | eTraM
+RAW | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,etram_raw].PASS"
+c,"OpenEvent | FRED
+RAW | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,fred_raw].PASS"
+c,"OpenEvent | DSEC
+HDF5 | OFFSET",2,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,dsec].OFFSET"
+c,"OpenEvent | TUM-
+VIE | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,tumvie].PASS"
+c,OpenEvent | M3ED | PASS,1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,m3ed].PASS"
+c,OpenEvent | AEDAT4 | PASS,4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[ours,aedat4].PASS"
+c,"OpenEB 5.2 | Gen1
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,gen1_test]"
+c,"OpenEB 5.2 | 1 Mpx
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,1mpx_test]"
+c,"OpenEB 5.2 | 1 Mpx
+DAT | not tested",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,1mpx_dat]"
+c,"OpenEB 5.2 | Proph.
+RAW | PASS",6,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,prophesee_raw].PASS"
+c,"OpenEB 5.2 | Proph.
+HDF5 | PASS",4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,prophesee_hdf5].PASS"
+c,"OpenEB 5.2 | Proph.
+DAT | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,prophesee_dat].PASS"
+c,"OpenEB 5.2 | eTraM
+RAW | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,etram_raw].PASS"
+c,"OpenEB 5.2 | FRED
+RAW | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,fred_raw].PASS"
+c,"OpenEB 5.2 | DSEC
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,dsec]"
+c,"OpenEB 5.2 | TUM-
+VIE | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,tumvie]"
+c,OpenEB 5.2 | M3ED | type not handled,0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,m3ed]"
+c,OpenEB 5.2 | AEDAT4 | type not handled,0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[openeb,aedat4]"
+c,"EventCV 1.0.14 + plugin | Gen1
+HDF5 | WRONG",470,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,gen1_test].WRONG"
+c,"EventCV 1.0.14 + plugin | 1 Mpx
+HDF5 | UNSUPPORTED",3,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,1mpx_test].UNSUPPORTED"
+c,"EventCV 1.0.14 + plugin | 1 Mpx
+DAT | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,1mpx_dat].PASS"
+c,"EventCV 1.0.14 + plugin | Proph.
+RAW | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,prophesee_raw].PASS"
+c,"EventCV 1.0.14 + plugin | Proph.
+RAW | OFFSET",5,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,prophesee_raw].OFFSET"
+c,"EventCV 1.0.14 + plugin | Proph.
+HDF5 | UNSUPPORTED",4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,prophesee_hdf5].UNSUPPORTED"
+c,"EventCV 1.0.14 + plugin | Proph.
+DAT | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,prophesee_dat].PASS"
+c,"EventCV 1.0.14 + plugin | eTraM
+RAW | OFFSET",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,etram_raw].OFFSET"
+c,"EventCV 1.0.14 + plugin | FRED
+RAW | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,fred_raw].PASS"
+c,"EventCV 1.0.14 + plugin | DSEC
+HDF5 | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,dsec].PASS"
+c,"EventCV 1.0.14 + plugin | TUM-
+VIE | not tested",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,tumvie]"
+c,EventCV 1.0.14 + plugin | M3ED | WRONG,1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,m3ed].WRONG"
+c,EventCV 1.0.14 + plugin | AEDAT4 | PASS,4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[eventcv_plugin,aedat4].PASS"
+c,"evlib 0.13.2 | Gen1
+HDF5 | WRONG",470,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,gen1_test].WRONG"
+c,"evlib 0.13.2 | 1 Mpx
+HDF5 | WRONG",3,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,1mpx_test].WRONG"
+c,"evlib 0.13.2 | 1 Mpx
+DAT | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,1mpx_dat]"
+c,"evlib 0.13.2 | Proph.
+RAW | OFFSET",3,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,prophesee_raw].OFFSET"
+c,"evlib 0.13.2 | Proph.
+RAW | REORDERED",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,prophesee_raw].REORDERED"
+c,"evlib 0.13.2 | Proph.
+RAW | WRONG",2,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,prophesee_raw].WRONG"
+c,"evlib 0.13.2 | Proph.
+HDF5 | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,prophesee_hdf5].PASS"
+c,"evlib 0.13.2 | Proph.
+HDF5 | REORDERED",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,prophesee_hdf5].REORDERED"
+c,"evlib 0.13.2 | Proph.
+HDF5 | UNSUPPORTED",2,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,prophesee_hdf5].UNSUPPORTED"
+c,"evlib 0.13.2 | Proph.
+DAT | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,prophesee_dat]"
+c,"evlib 0.13.2 | eTraM
+RAW | OFFSET",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,etram_raw].OFFSET"
+c,"evlib 0.13.2 | FRED
+RAW | REORDERED",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,fred_raw].REORDERED"
+c,"evlib 0.13.2 | DSEC
+HDF5 | not tested",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,dsec]"
+c,"evlib 0.13.2 | TUM-
+VIE | not tested",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,tumvie]"
+c,evlib 0.13.2 | M3ED | UNSUPPORTED,1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,m3ed].UNSUPPORTED"
+c,evlib 0.13.2 | AEDAT4 | PASS,4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[evlib,aedat4].PASS"
+c,"faery 0.7.1 | Gen1
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,gen1_test]"
+c,"faery 0.7.1 | 1 Mpx
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,1mpx_test]"
+c,"faery 0.7.1 | 1 Mpx
+DAT | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,1mpx_dat]"
+c,"faery 0.7.1 | Proph.
+RAW | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,prophesee_raw].PASS"
+c,"faery 0.7.1 | Proph.
+RAW | OFFSET",4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,prophesee_raw].OFFSET"
+c,"faery 0.7.1 | Proph.
+RAW | WRONG",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,prophesee_raw].WRONG"
+c,"faery 0.7.1 | Proph.
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,prophesee_hdf5]"
+c,"faery 0.7.1 | Proph.
+DAT | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,prophesee_dat].PASS"
+c,"faery 0.7.1 | eTraM
+RAW | OFFSET",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,etram_raw].OFFSET"
+c,"faery 0.7.1 | FRED
+RAW | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,fred_raw].PASS"
+c,"faery 0.7.1 | DSEC
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,dsec]"
+c,"faery 0.7.1 | TUM-
+VIE | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,tumvie]"
+c,faery 0.7.1 | M3ED | type not handled,0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,m3ed]"
+c,faery 0.7.1 | AEDAT4 | PASS,4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[faery,aedat4].PASS"
+c,"expelliarmus 1.1.12 | Gen1
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,gen1_test]"
+c,"expelliarmus 1.1.12 | 1 Mpx
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,1mpx_test]"
+c,"expelliarmus 1.1.12 | 1 Mpx
+DAT | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,1mpx_dat].PASS"
+c,"expelliarmus 1.1.12 | Proph.
+RAW | WRONG",2,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,prophesee_raw].WRONG"
+c,"expelliarmus 1.1.12 | Proph.
+RAW | UNSUPPORTED",4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,prophesee_raw].UNSUPPORTED"
+c,"expelliarmus 1.1.12 | Proph.
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,prophesee_hdf5]"
+c,"expelliarmus 1.1.12 | Proph.
+DAT | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,prophesee_dat].PASS"
+c,"expelliarmus 1.1.12 | eTraM
+RAW | UNSUPPORTED",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,etram_raw].UNSUPPORTED"
+c,"expelliarmus 1.1.12 | FRED
+RAW | WRONG",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,fred_raw].WRONG"
+c,"expelliarmus 1.1.12 | DSEC
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,dsec]"
+c,"expelliarmus 1.1.12 | TUM-
+VIE | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,tumvie]"
+c,expelliarmus 1.1.12 | M3ED | type not handled,0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,m3ed]"
+c,expelliarmus 1.1.12 | AEDAT4 | type not handled,0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[expelliarmus,aedat4]"
+c,"aestream 0.6.4 | Gen1
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,gen1_test]"
+c,"aestream 0.6.4 | 1 Mpx
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,1mpx_test]"
+c,"aestream 0.6.4 | 1 Mpx
+DAT | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,1mpx_dat].PASS"
+c,"aestream 0.6.4 | Proph.
+RAW | WRONG",3,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,prophesee_raw].WRONG"
+c,"aestream 0.6.4 | Proph.
+RAW | UNSUPPORTED",3,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,prophesee_raw].UNSUPPORTED"
+c,"aestream 0.6.4 | Proph.
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,prophesee_hdf5]"
+c,"aestream 0.6.4 | Proph.
+DAT | PASS",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,prophesee_dat].PASS"
+c,"aestream 0.6.4 | eTraM
+RAW | UNSUPPORTED",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,etram_raw].UNSUPPORTED"
+c,"aestream 0.6.4 | FRED
+RAW | WRONG",1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,fred_raw].WRONG"
+c,"aestream 0.6.4 | DSEC
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,dsec]"
+c,"aestream 0.6.4 | TUM-
+VIE | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,tumvie]"
+c,aestream 0.6.4 | M3ED | type not handled,0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,m3ed]"
+c,aestream 0.6.4 | AEDAT4 | PASS,3,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,aedat4].PASS"
+c,aestream 0.6.4 | AEDAT4 | WRONG,1,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[aestream,aedat4].WRONG"
+c,"dv-processing 2.0.4 | Gen1
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,gen1_test]"
+c,"dv-processing 2.0.4 | 1 Mpx
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,1mpx_test]"
+c,"dv-processing 2.0.4 | 1 Mpx
+DAT | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,1mpx_dat]"
+c,"dv-processing 2.0.4 | Proph.
+RAW | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,prophesee_raw]"
+c,"dv-processing 2.0.4 | Proph.
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,prophesee_hdf5]"
+c,"dv-processing 2.0.4 | Proph.
+DAT | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,prophesee_dat]"
+c,"dv-processing 2.0.4 | eTraM
+RAW | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,etram_raw]"
+c,"dv-processing 2.0.4 | FRED
+RAW | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,fred_raw]"
+c,"dv-processing 2.0.4 | DSEC
+HDF5 | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,dsec]"
+c,"dv-processing 2.0.4 | TUM-
+VIE | type not handled",0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,tumvie]"
+c,dv-processing 2.0.4 | M3ED | type not handled,0,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,m3ed]"
+c,dv-processing 2.0.4 | AEDAT4 | PASS,4,"reader_audit_495_files_8x12 (Fig. S3c, Note 4)","cells[dvp,aedat4].PASS"

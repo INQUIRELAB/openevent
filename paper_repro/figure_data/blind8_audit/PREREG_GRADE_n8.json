@@ -1,0 +1,92 @@
+{
+  "graded_utc": "2026-12-22T17:04:21Z",
+  "prereg_sha256_verified": "34faaca789bf5c546a3ff51d8d1b3ca8de7fe5072161836625b0174aefac73c1",
+  "n_total": 8,
+  "n_held_out_graded": 2,
+  "held_out_results": [
+    {
+      "id": "sate-1mpx",
+      "obs_sha256": "746896ff3a1927c92594669096b6f298724b16c4196d667bc45d440893e20d00",
+      "ev_sha256": "854fb57101b58047d5ca1fb9d32094b69d7dcfba7de17a6736e556a00e1e028f",
+      "tau50_sec": 60.0,
+      "censored": true,
+      "T_reset_sec": 0.25,
+      "tau50_over_T_reset": 240.0,
+      "ap_unbroken_pp": 48.0978,
+      "ap_periodic_pp": 41.0196,
+      "observed_delta_ap_pp": 7.0782,
+      "law_A": {
+        "pred_pp": 3.7406,
+        "pi95": [
+          1.4928,
+          5.9884
+        ],
+        "err_pp": 3.3376,
+        "in_pi95": false
+      },
+      "law_B": {
+        "pred_pp": 4.1673,
+        "pi95": [
+          0.0527,
+          8.282
+        ],
+        "err_pp": 2.9109,
+        "in_pi95": true
+      },
+      "law_C": {
+        "regime": "strong_long_memory (tau50 >= 4*T_reset)",
+        "rule": "delta_ap >= +2.00 AP (and >= +1.50 AP)",
+        "passed": true
+      }
+    },
+    {
+      "id": "smamba-1mpx",
+      "obs_sha256": "6710525736a338ad4155ec13cf4079704b75ac9e7de087d881f00441c9dc5b0a",
+      "ev_sha256": "db342a0787e9fce566cd49800f45e30ab0ffd38c649aa3247a3ead1b2f20b2e8",
+      "tau50_sec": 60.0,
+      "censored": true,
+      "T_reset_sec": 0.25,
+      "tau50_over_T_reset": 240.0,
+      "ap_unbroken_pp": 45.2141,
+      "ap_periodic_pp": 38.5045,
+      "observed_delta_ap_pp": 6.7096,
+      "law_A": {
+        "pred_pp": 3.7406,
+        "pi95": [
+          1.4928,
+          5.9884
+        ],
+        "err_pp": 2.969,
+        "in_pi95": false
+      },
+      "law_B": {
+        "pred_pp": 4.1673,
+        "pi95": [
+          0.0527,
+          8.282
+        ],
+        "err_pp": 2.5423,
+        "in_pi95": true
+      },
+      "law_C": {
+        "regime": "strong_long_memory (tau50 >= 4*T_reset)",
+        "rule": "delta_ap >= +2.00 AP (and >= +1.50 AP)",
+        "passed": true
+      }
+    }
+  ],
+  "held_out_mae_law_A_pp": 3.1533,
+  "pooled_spearman_tau50": {
+    "n": 8,
+    "rho": 0.946125,
+    "p_exact_two_sided": 0.00129
+  },
+  "pooled_spearman_ratio": {
+    "n": 8,
+    "rho": 0.874267,
+    "p_exact_two_sided": 0.007937
+  },
+  "sealed_prediction_public_copy": "PREREGISTERED_PREDICTION_MODELS_7_8_public.json",
+  "sealed_prediction_public_sha256": "dcfb930862a5539c197edc06c61e8d2297431e02edf5ac7cdd7329eee0d32ca9",
+  "sealed_prediction_original_unredacted_sha256": "34faaca789bf5c546a3ff51d8d1b3ca8de7fe5072161836625b0174aefac73c1"
+}

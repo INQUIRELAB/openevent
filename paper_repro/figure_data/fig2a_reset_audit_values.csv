@@ -1,0 +1,21 @@
+family,model,dataset,split,n_recordings,AP_unbroken,AP_periodic,AP_capped,cap_s,delta_unbroken,delta_capped,note
+linear or selective SSM,S5-ViT-S,Gen1,test,470,14.651,46.551,47.191,0.5,-31.9,0.64,
+linear or selective SSM,S5-ViT-B,Gen1,test,470,21.908,47.715,48.338,0.5,-25.807,0.623,
+linear or selective SSM,S4D,Gen1,test,470,19.984,47.011,47.676,0.5,-27.027,0.665,
+linear or selective SSM,Mamba-2,Gen1,test,470,2.6696,41.8396,43.339,0.5,-39.17,1.4994,"uniform clipped scoring across all three arms; paired parent-capture 95% CI: [-43.64, -32.49] unbroken, [+1.19, +1.79] capped"
+linear or selective SSM,S5-ViT-S,1 Mpx,test,120,1.53,46.591,46.769,0.25,-45.061,0.178,
+linear or selective SSM,S5-ViT-B,1 Mpx,test,120,2.13,47.804,48.11,0.25,-45.674,0.306,
+linear or selective SSM,S5-ViT-S (L=10),eTraM,test,30,0.48,25.2,25.73,0.25,-24.72,0.53,
+linear or selective SSM,S5-ViT-S (L=21),eTraM,test,30,0.62,23.92,24.75,0.525,-23.3,0.83,
+linear or selective SSM,SSLA-Det (val. 143),Gen1,validation,143,30.549,34.442,36.699,0.05,-3.893,2.257,"stride-3 Gen1 validation subset (143 recordings, 15 parent drives, 6,636 windows); pre-registered 0/360 slow modes -> no collapse; paired parent-drive 95% CI: [-6.18, -1.98] unbroken, [+1.47, +2.96] capped (+6.15 [+3.92, +8.82] vs carried)"
+bounded or gated recurrence,RVT-S,Gen1,test,470,46.499,43.226,,,3.273,,
+bounded or gated recurrence,SMamba,Gen1,test,470,51.58,48.068,,,3.512,,"clean single-recording isolated evaluation (zero cross-recording batch compaction); paired parent-capture 95% CI [+2.93, +4.27]"
+bounded or gated recurrence,SMamba,eTraM,test,30,32.75,31.71,,,1.04,,CPU rescore with official class order
+bounded or gated recurrence,SATE,1 Mpx,validation,128,48.0978,41.0196,,,7.0782,,
+bounded or gated recurrence,SMamba,1 Mpx,validation,128,45.2141,38.5045,,,6.7096,,
+bounded or gated recurrence,LEOD-RVT-S (10%),Gen1,validation,429,42.1239,38.696,,,3.4279,,
+bounded or gated recurrence,LEOD-RVT-B (1%),Gen1,validation,429,41.166,38.4985,,,2.6675,,
+bounded or gated recurrence,SATE,Gen1,validation,429,53.783,50.5131,,,3.2699,,
+bounded or gated recurrence,HMNet-B1,Gen1,validation,429,45.8797,45.0563,,,0.8234,,
+bounded or gated recurrence,HMNet-L1,Gen1,validation,429,44.0519,44.5708,,,-0.5189,,
+bounded or gated recurrence,LEOD-RVT-S (1%),1 Mpx,validation,128,16.9257,16.3953,,,0.5304,,

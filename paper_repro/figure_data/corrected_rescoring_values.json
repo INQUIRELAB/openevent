@@ -1,0 +1,173 @@
+{
+ "description": "Uniform clipped scoring values used in the manuscript. AP is Prophesee COCO AP on a 0 to 100 scale. Ground-truth boxes are clamped to the sensor frame ([0, W-1] x [0, H-1]) prior to standard Prophesee box filtering; predicted boxes are evaluated unchanged as emitted by the detector postprocessor. Paired 95% confidence intervals use 1,000 parent-capture cluster bootstrap draws (seed 7).",
+ "mamba2": {
+  "training_duration_s": 0.55,
+  "cap_s": 0.5,
+  "reset_rule": "reset before a step when at least 550 ms have elapsed",
+  "scoring_convention": "uniform clipped ground truth across all arms (BS_AP bootstrap convention; EL_AP agrees within 0.012 AP)",
+  "excluded_470th_recording_on_coarse_and_sparse": {
+   "stem": "17-04-11_15-13-23_122500000_182500000",
+   "reason": "contains a single labeled frame at t = 99,999 us (0.10 s), before the first 150 ms coarse or 200 ms sparse step closes"
+  },
+  "aligned_50ms": {
+   "recordings": 470,
+   "scored_frames": 30605,
+   "observed_reset_interval_ms": [
+    550.0
+   ],
+   "reset_free": 2.6696,
+   "reset_550ms": 41.8396,
+   "cap_0p5s": 43.339,
+   "cap_0p275s": 42.6826,
+   "cap_minus_reset": 1.4994,
+   "cap_minus_reset_ci95": [
+    1.1945,
+    1.7898
+   ],
+   "cap_minus_reset_465": 1.4814,
+   "cap_minus_reset_465_ci95": [
+    1.1473,
+    1.6963
+   ],
+   "cap_0p275s_minus_reset": 0.843,
+   "cap_0p275s_minus_reset_ci95": [
+    0.6721,
+    1.0126
+   ],
+   "reset_free_minus_reset": -39.17,
+   "reset_free_minus_reset_ci95": [
+    -43.6406,
+    -32.4921
+   ]
+  },
+  "coarse_150ms": {
+   "recordings": 469,
+   "scored_frames": 30383,
+   "observed_reset_interval_ms": [
+    600.0
+   ],
+   "reset_free": 2.3108,
+   "reset_550ms": 35.1852,
+   "cap_0p5s": 36.181,
+   "cap_0p275s": 35.8227,
+   "cap_minus_reset": 0.9958,
+   "cap_minus_reset_ci95": [
+    0.7767,
+    1.2421
+   ],
+   "cap_minus_reset_465": 1.0695,
+   "cap_minus_reset_465_ci95": [
+    0.7645,
+    1.234
+   ],
+   "cap_0p275s_minus_reset": 0.6375,
+   "cap_0p275s_minus_reset_ci95": [
+    0.5291,
+    0.792
+   ],
+   "reset_free_minus_reset": -32.8745,
+   "reset_free_minus_reset_ci95": [
+    -36.6889,
+    -27.1923
+   ]
+  },
+  "sparse_4x": {
+   "recordings": 469,
+   "scored_frames": 30383,
+   "observed_reset_interval_ms": [
+    600.0
+   ],
+   "reset_free": 1.7907,
+   "reset_550ms": 32.2072,
+   "cap_0p5s": 33.9766,
+   "cap_0p275s": 33.5632,
+   "cap_minus_reset": 1.7694,
+   "cap_minus_reset_ci95": [
+    1.2697,
+    2.0297
+   ],
+   "cap_minus_reset_465": 1.6484,
+   "cap_minus_reset_465_ci95": [
+    1.2567,
+    2.0024
+   ],
+   "cap_0p275s_minus_reset": 1.356,
+   "cap_0p275s_minus_reset_ci95": [
+    1.0696,
+    1.5747
+   ],
+   "reset_free_minus_reset": -30.4165,
+   "reset_free_minus_reset_ci95": [
+    -34.2007,
+    -24.5298
+   ]
+  }
+ },
+ "smamba_gen1": {
+  "split": "test",
+  "recordings": 470,
+  "scored_frames": 30605,
+  "protocol": "single-recording isolation (each recording run alone in a 2-slot [reset_free, periodic21] identical-input batch; zero cross-recording batch compaction; verified 0 count/class mismatches and 0.0 max box diff vs standalone batch-size-1 across 214 recordings / 29,632 frames)",
+  "reset_free": {
+   "ap": 51.58,
+   "el_ap": 51.5874,
+   "ap50": 81.5105,
+   "ap75": 53.3208,
+   "first10s": 52.3288,
+   "last10s": 52.477
+  },
+  "periodic": {
+   "ap": 48.068,
+   "el_ap": 48.0759,
+   "ap50": 77.8044,
+   "ap75": 49.1292,
+   "first10s": 49.541,
+   "last10s": 48.9395
+  },
+  "reset_free_465": {
+   "ap": 51.8901
+  },
+  "periodic_465": {
+   "ap": 48.3409
+  },
+  "difference": 3.512,
+  "difference_ci95": [
+   2.9293,
+   4.2734
+  ],
+  "difference_465": 3.5491,
+  "difference_465_ci95": [
+   2.8845,
+   4.2619
+  ]
+ },
+ "smamba_etram": {
+  "split": "test",
+  "recordings": 30,
+  "reset_free": {
+   "AP": 32.75,
+   "AP50": 64.48
+  },
+  "periodic21": {
+   "AP": 31.71,
+   "AP50": 62.48
+  },
+  "periodic10": {
+   "AP": 31.48,
+   "AP50": 61.96
+  }
+ },
+ "exponential_projection": {
+  "tau_over_T": 0.7959050946318333,
+  "relative_squared_L2_pct": 18.54712448218525,
+  "relative_squared_L2_pct_at_half": 25.23549275844912
+ },
+ "carried_state_training": {
+  "scoring": "unclipped boxes",
+  "steps": 6000,
+  "chunk_windows": 21,
+  "seed": 42,
+  "reset_free": 44.597,
+  "periodic": 44.013
+ }
+}

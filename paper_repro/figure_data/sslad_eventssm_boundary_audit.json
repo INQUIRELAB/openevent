@@ -1,0 +1,475 @@
+{
+  "description": "General boundary condition for continuous-stream overfill: two published linear-recurrent / state-space models with zero modes outlasting their training window do not collapse under carried state.",
+  "ssla_det": {
+    "paper": "Hao et al., arXiv:2603.06228 (SSLA-Det)",
+    "repo": "https://github.com/haohq19/ssla",
+    "commit": "4f6b528e",
+    "checkpoint": {
+      "name": "small.ckpt",
+      "sha256": "1c6c048aa3bfae0b90a5d3828b30ae81589a1f0a139995f181c1ca5d9b174b8d",
+      "published_gen1_val_AP": 33.5,
+      "reproduced_full_val_429_AP": 33.5
+    },
+    "preregistration": {
+      "prediction_file_sha256": "e3100624ab63463c11ce95f23711b6caa6ec1eb4ad5297ec473af58c950796de",
+      "frozen_utc_minus_6": "2026-12-17 11:54 CST",
+      "predicted_verdict": "does_not_collapse",
+      "predicted_retention_b_over_d": 0.93,
+      "predicted_retention_band": [
+        0.85,
+        1.0
+      ],
+      "collapse_threshold_retention_lt": 0.7,
+      "fixed_half_window_cap_ms": 50.0,
+      "training_window_s": 0.1
+    },
+    "training_stream_mode_audit": {
+      "n_train_recordings": 24,
+      "n_train_windows": 1296,
+      "modes_total": 360,
+      "modes_outlast_window_events": 0,
+      "modes_outlast_window_seconds": 0,
+      "slowest_mode_over_window_events": 0.8693199443167372,
+      "slowest_mode_over_window_seconds": 0.8287987265076775,
+      "note": "MosAttention is a per-patch, per-event linear recurrence whose gates depend on event inputs; mode decay statistics are measured on 24 Gen1 training recordings (not weights alone)."
+    },
+    "validation_subset_results": {
+      "split": "Gen1 validation stride-3 subset (143 of 429 recordings, 15 parent drives, 6,636 readout windows; official test never opened)",
+      "arms_AP": {
+        "d": 34.442,
+        "b": 30.549,
+        "c": 36.699,
+        "e": 33.764
+      },
+      "arm_definitions": {
+        "d": "reset each 0.1 s window",
+        "b": "state carried across whole 60 s recording",
+        "c": "carried + fixed 50 ms per-patch elapsed-time decay cap",
+        "e": "reset + 50 ms cap"
+      },
+      "paired_bootstrap_B2000": {
+        "rec": {
+          "retention_b_over_d": {
+            "point": 0.887,
+            "ci95": [
+              0.8241,
+              0.9348
+            ],
+            "p_le0": 0.0,
+            "p_lt_0p70": 0.0
+          },
+          "c_minus_d_AP": {
+            "point": 2.2574,
+            "ci95": [
+              1.7574,
+              2.8083
+            ],
+            "p_le0": 0.0,
+            "p_lt_0p70": null
+          },
+          "c_minus_b_AP": {
+            "point": 6.1508,
+            "ci95": [
+              4.4046,
+              8.5633
+            ],
+            "p_le0": 0.0,
+            "p_lt_0p70": null
+          },
+          "b_minus_d_AP": {
+            "point": -3.8934,
+            "ci95": [
+              -6.1863,
+              -2.2665
+            ],
+            "p_le0": 1.0,
+            "p_lt_0p70": null
+          },
+          "e_minus_d_AP": {
+            "point": -0.6783,
+            "ci95": [
+              -0.9958,
+              -0.3324
+            ],
+            "p_le0": 0.999,
+            "p_lt_0p70": null
+          },
+          "arm_AP_ci95": {
+            "d": [
+              31.9265,
+              37.4522
+            ],
+            "b": [
+              27.3219,
+              33.6509
+            ],
+            "c": [
+              34.1248,
+              39.7024
+            ],
+            "e": [
+              31.2916,
+              36.7617
+            ]
+          }
+        },
+        "parent": {
+          "retention_b_over_d": {
+            "point": 0.887,
+            "ci95": [
+              0.8204,
+              0.9442
+            ],
+            "p_le0": 0.0,
+            "p_lt_0p70": 0.0
+          },
+          "c_minus_d_AP": {
+            "point": 2.2574,
+            "ci95": [
+              1.4746,
+              2.9578
+            ],
+            "p_le0": 0.0,
+            "p_lt_0p70": null
+          },
+          "c_minus_b_AP": {
+            "point": 6.1508,
+            "ci95": [
+              3.9231,
+              8.8204
+            ],
+            "p_le0": 0.0,
+            "p_lt_0p70": null
+          },
+          "b_minus_d_AP": {
+            "point": -3.8934,
+            "ci95": [
+              -6.1752,
+              -1.9759
+            ],
+            "p_le0": 1.0,
+            "p_lt_0p70": null
+          },
+          "e_minus_d_AP": {
+            "point": -0.6783,
+            "ci95": [
+              -1.0704,
+              -0.1002
+            ],
+            "p_le0": 0.9865,
+            "p_lt_0p70": null
+          },
+          "arm_AP_ci95": {
+            "d": [
+              31.0369,
+              39.4297
+            ],
+            "b": [
+              26.4406,
+              35.7346
+            ],
+            "c": [
+              33.2246,
+              41.6689
+            ],
+            "e": [
+              30.5422,
+              38.8392
+            ]
+          }
+        }
+      },
+      "stream_time_10s_buckets_AP": {
+        "early_lt30s": {
+          "d": 33.43,
+          "b": 29.56,
+          "c": 35.4,
+          "e": 32.41
+        },
+        "late_ge30s": {
+          "d": 35.65,
+          "b": 31.85,
+          "c": 38.17,
+          "e": 35.29
+        },
+        "first_0_10s": {
+          "d": 30.21,
+          "b": 26.73
+        },
+        "last_50_60s": {
+          "d": 34.12,
+          "b": 31.23
+        }
+      }
+    }
+  },
+  "event_ssm": {
+    "paper": "Schone et al., ACM ICONS 2024 (EventSSM)",
+    "repo": "event-ssm",
+    "commit": "a12766788413665cd3dcf8eaa010d551d8841eb7",
+    "checkpoint": "DVS128 Gesture small (published 98.1%)",
+    "training_slice_events": 65536,
+    "median_training_slice_ms": 881.243,
+    "half_slice_cap_ms": 440.6215,
+    "modes_total": 576,
+    "modes_outlast_slice": 0,
+    "modes_gt_half_slice_cap": 3,
+    "slowest_mode_ms": 645.867,
+    "slowest_mode_over_slice": 0.7329,
+    "test_trials": 24,
+    "test_gestures": 288,
+    "arms": {
+      "b": {
+        "k_correct": 279,
+        "n": 288,
+        "acc_pct": 96.88,
+        "clopper_pearson95_pct": [
+          94.15,
+          98.56
+        ]
+      },
+      "c": {
+        "k_correct": 280,
+        "n": 288,
+        "acc_pct": 97.22,
+        "clopper_pearson95_pct": [
+          94.6,
+          98.79
+        ]
+      },
+      "d1": {
+        "k_correct": 279,
+        "n": 288,
+        "acc_pct": 96.88,
+        "clopper_pearson95_pct": [
+          94.15,
+          98.56
+        ]
+      },
+      "d2": {
+        "k_correct": 280,
+        "n": 288,
+        "acc_pct": 97.22,
+        "clopper_pearson95_pct": [
+          94.6,
+          98.79
+        ]
+      }
+    },
+    "arm_definitions": {
+      "b": "state carried through whole continuous trial",
+      "c": "carried + 440.6 ms decay cap",
+      "d1": "reset every 65,536 events",
+      "d2": "reset at each gesture start"
+    },
+    "state_norm_last_over_first_medians_carried": {
+      "stages_0/SequenceLayer_0": 1.496,
+      "stages_0/SequenceLayer_1": 1.436,
+      "stages_0/SequenceLayer_2": 1.717,
+      "stages_1/SequenceLayer_0": 1.636,
+      "stages_1/SequenceLayer_1": 1.176,
+      "stages_1/SequenceLayer_2": 1.264
+    },
+    "paired_tests": {
+      "n_trials": 24,
+      "n_gestures": 288,
+      "arms": {
+        "b": {
+          "k": 279,
+          "n": 288,
+          "acc": 0.96875,
+          "cp95": [
+            0.9415086386713633,
+            0.9856129020178839
+          ],
+          "early": {
+            "k": 144,
+            "n": 144,
+            "acc": 1.0,
+            "cp95": [
+              0.9747081185124834,
+              1.0
+            ]
+          },
+          "late": {
+            "k": 135,
+            "n": 144,
+            "acc": 0.9375,
+            "cp95": [
+              0.8846722436484078,
+              0.9710254683522385
+            ]
+          }
+        },
+        "c": {
+          "k": 280,
+          "n": 288,
+          "acc": 0.9722222222222222,
+          "cp95": [
+            0.9460024707625274,
+            0.9879328466638948
+          ],
+          "early": {
+            "k": 144,
+            "n": 144,
+            "acc": 1.0,
+            "cp95": [
+              0.9747081185124834,
+              1.0
+            ]
+          },
+          "late": {
+            "k": 136,
+            "n": 144,
+            "acc": 0.9444444444444444,
+            "cp95": [
+              0.8934690566651496,
+              0.9757128368301201
+            ]
+          }
+        },
+        "d1": {
+          "k": 279,
+          "n": 288,
+          "acc": 0.96875,
+          "cp95": [
+            0.9415086386713633,
+            0.9856129020178839
+          ],
+          "early": {
+            "k": 144,
+            "n": 144,
+            "acc": 1.0,
+            "cp95": [
+              0.9747081185124834,
+              1.0
+            ]
+          },
+          "late": {
+            "k": 135,
+            "n": 144,
+            "acc": 0.9375,
+            "cp95": [
+              0.8846722436484078,
+              0.9710254683522385
+            ]
+          }
+        },
+        "d2": {
+          "k": 280,
+          "n": 288,
+          "acc": 0.9722222222222222,
+          "cp95": [
+            0.9460024707625274,
+            0.9879328466638948
+          ],
+          "early": {
+            "k": 144,
+            "n": 144,
+            "acc": 1.0,
+            "cp95": [
+              0.9747081185124834,
+              1.0
+            ]
+          },
+          "late": {
+            "k": 136,
+            "n": 144,
+            "acc": 0.9444444444444444,
+            "cp95": [
+              0.8934690566651496,
+              0.9757128368301201
+            ]
+          }
+        }
+      },
+      "paired": {
+        "b-d2": {
+          "n": 288,
+          "diff": -0.00347222222222221,
+          "cluster_boot95": [
+            -0.010416666666666666,
+            0.0
+          ],
+          "mcnemar_only_first": 0,
+          "mcnemar_only_second": 1,
+          "mcnemar_exact_p": 1.0
+        },
+        "c-d2": {
+          "n": 288,
+          "diff": 0.0,
+          "cluster_boot95": [
+            0.0,
+            0.0
+          ],
+          "mcnemar_only_first": 0,
+          "mcnemar_only_second": 0,
+          "mcnemar_exact_p": 1.0
+        },
+        "d1-d2": {
+          "n": 288,
+          "diff": -0.00347222222222221,
+          "cluster_boot95": [
+            -0.010416666666666666,
+            0.0
+          ],
+          "mcnemar_only_first": 0,
+          "mcnemar_only_second": 1,
+          "mcnemar_exact_p": 1.0
+        },
+        "c-b": {
+          "n": 288,
+          "diff": 0.00347222222222221,
+          "cluster_boot95": [
+            0.0,
+            0.010416666666666666
+          ],
+          "mcnemar_only_first": 1,
+          "mcnemar_only_second": 0,
+          "mcnemar_exact_p": 1.0
+        },
+        "b-d1": {
+          "n": 288,
+          "diff": 0.0,
+          "cluster_boot95": [
+            -0.010416666666666666,
+            0.010416666666666666
+          ],
+          "mcnemar_only_first": 1,
+          "mcnemar_only_second": 1,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "late_minus_early": {
+        "b": {
+          "diff": -0.0625,
+          "cluster_boot95": [
+            -0.10416666666666663,
+            -0.02777777777777779
+          ]
+        },
+        "c": {
+          "diff": -0.05555555555555558,
+          "cluster_boot95": [
+            -0.09722222222222221,
+            -0.02083333333333337
+          ]
+        },
+        "d1": {
+          "diff": -0.0625,
+          "cluster_boot95": [
+            -0.10416666666666663,
+            -0.02777777777777779
+          ]
+        },
+        "d2": {
+          "diff": -0.05555555555555558,
+          "cluster_boot95": [
+            -0.09722222222222221,
+            -0.02083333333333337
+          ]
+        }
+      }
+    }
+  }
+}

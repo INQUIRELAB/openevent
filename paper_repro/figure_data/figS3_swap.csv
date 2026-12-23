@@ -1,0 +1,14 @@
+panel,label,value,source,field
+a,Gen1_RVT-B allon delta_AP,-20.0319,gen1_rvt_b_input_mismatch_470 (Note 4),conds.allon.delta_AP
+a,Gen1_RVT-B tonic delta_AP,-14.517,gen1_rvt_b_input_mismatch_470 (Note 4),conds.tonic.delta_AP
+a,Gen1_RVT-B win10ms delta_AP,-12.4187,gen1_rvt_b_input_mismatch_470 (Note 4),conds.win10ms.delta_AP
+a,1Mpx_RVT-B allon delta_AP,-22.1979,1mpx_rvt_b_input_mismatch_120 (Note 4),conds.allon.delta_AP
+a,1Mpx_RVT-B tonic delta_AP,-21.6037,1mpx_rvt_b_input_mismatch_120 (Note 4),conds.tonic.delta_AP
+a,1Mpx_RVT-B win10ms delta_AP,-17.1506,1mpx_rvt_b_input_mismatch_120 (Note 4),conds.win10ms.delta_AP
+a,1Mpx_RVT-B ds_cv2 delta_AP,-20.6649,1mpx_rvt_b_input_mismatch_120 (Note 4),conds.ds_cv2.delta_AP
+a,1Mpx_RVT-B ds_coord delta_AP,-6.0672,1mpx_rvt_b_input_mismatch_120 (Note 4),conds.ds_coord.delta_AP
+a,1Mpx_RVT-T allon delta_AP,-17.6219,1mpx_rvt_t_input_mismatch_120 (Note 4),conds.allon.delta_AP
+a,1Mpx_RVT-T tonic delta_AP,-18.2027,1mpx_rvt_t_input_mismatch_120 (Note 4),conds.tonic.delta_AP
+a,1Mpx_RVT-T win10ms delta_AP,-14.4132,1mpx_rvt_t_input_mismatch_120 (Note 4),conds.win10ms.delta_AP
+a,1Mpx_RVT-T ds_cv2 delta_AP,-16.1763,1mpx_rvt_t_input_mismatch_120 (Note 4),conds.ds_cv2.delta_AP
+a,1Mpx_RVT-T ds_coord delta_AP,-4.3352,1mpx_rvt_t_input_mismatch_120 (Note 4),conds.ds_coord.delta_AP
