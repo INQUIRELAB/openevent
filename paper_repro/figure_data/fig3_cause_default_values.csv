@@ -1,173 +1,173 @@
-panel,label,value,source,field
-c,No-reset AP stability-only mean,19.006,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.lhp_only.mean
-c,No-reset AP stability-only sd,0.543,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.lhp_only.sd
-c,No-reset AP trained decay limit mean,47.648,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.decay_floor.mean
-c,No-reset AP trained decay limit sd,0.121,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.decay_floor.sd
-c,floor_minus_lhp_ncr mean,28.642,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.floor_minus_lhp_ncr.mean
-c,floor_minus_lhp_ncr sd,0.423,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.floor_minus_lhp_ncr.sd
-c,free L=11 resets AP,47.14,gen1_training_window_sweep_470 (Table S4),ap.hl_L11_c21.aligned_50ms.AP_470
-d,L05_lfo mean AP,6.883,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L05_lfo.mean
-d,L05_lfo sd AP,1.525,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L05_lfo.sd
-d,L84_detach5_lfo mean AP,35.736,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L84_detach5_lfo.mean
-d,L84_detach5_lfo sd AP,0.553,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L84_detach5_lfo.sd
-d,L84_lfo mean AP,38.032,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L84_lfo.mean
-d,L84_lfo sd AP,0.172,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L84_lfo.sd
-d,forward_context_share_pct mean,92.6365,gen1_3seed_detach_control_470 (Table S4),"per_seed.{42,43,44}.forward_context_gain"
-d,s5_transplant_share_pct mean,92.567,gen1_3seed_s5_block_transplant (Note 1),transplant.summary.pair1.shapley_poles_share_pct.mean
-e,Gen1 Gen1_f50_aligned_50ms tau=0.1 tau/T=0.0952,0.9205,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm
-e,Gen1 Gen1_f50_aligned_50ms tau=0.125 tau/T=0.1190,0.9405,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm
-e,Gen1 Gen1_f50_aligned_50ms tau=0.25 tau/T=0.2381,0.991,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm
-e,Gen1 Gen1_f50_aligned_50ms tau=0.4746 tau/T=0.4520,1.0231,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm
-e,Gen1 Gen1_f50_aligned_50ms tau=0.5 tau/T=0.4762,1.0237,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm
-e,Gen1 Gen1_f50_aligned_50ms tau=1.05 tau/T=1.0000,1.0189,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm
-e,Gen1 Gen1_f50_aligned_50ms tau=2.0 tau/T=1.9048,0.9667,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm
-e,Gen1 Gen1_f50_aligned_50ms tau=4.0 tau/T=3.8095,0.8604,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm
-e,Gen1 Gen1_f50_aligned_50ms tau=8.0 tau/T=7.6190,0.6909,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm
-e,Gen1 Gen1_f50_aligned_50ms tau=16.0 tau/T=15.2381,0.4811,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm
-e,Gen1 Gen1_f50_rate_150ms tau=0.1 tau/T=0.0952,1.0228,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm
-e,Gen1 Gen1_f50_rate_150ms tau=0.125 tau/T=0.1190,1.0367,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm
-e,Gen1 Gen1_f50_rate_150ms tau=0.25 tau/T=0.2381,1.068,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm
-e,Gen1 Gen1_f50_rate_150ms tau=0.4746 tau/T=0.4520,1.0809,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm
-e,Gen1 Gen1_f50_rate_150ms tau=0.5 tau/T=0.4762,1.0812,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm
-e,Gen1 Gen1_f50_rate_150ms tau=1.05 tau/T=1.0000,1.054,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm
-e,Gen1 Gen1_f50_rate_150ms tau=2.0 tau/T=1.9048,0.9712,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm
-e,Gen1 Gen1_f50_rate_150ms tau=4.0 tau/T=3.8095,0.8549,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm
-e,Gen1 Gen1_f50_rate_150ms tau=8.0 tau/T=7.6190,0.6958,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm
-e,Gen1 Gen1_f50_rate_150ms tau=16.0 tau/T=15.2381,0.5016,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm
-e,Gen1 Gen1_f50_overload_4x_fullgap tau=0.1 tau/T=0.0952,0.9918,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm
-e,Gen1 Gen1_f50_overload_4x_fullgap tau=0.125 tau/T=0.1190,1.0015,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm
-e,Gen1 Gen1_f50_overload_4x_fullgap tau=0.25 tau/T=0.2381,1.0298,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm
-e,Gen1 Gen1_f50_overload_4x_fullgap tau=0.4746 tau/T=0.4520,1.0486,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm
-e,Gen1 Gen1_f50_overload_4x_fullgap tau=0.5 tau/T=0.4762,1.049,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm
-e,Gen1 Gen1_f50_overload_4x_fullgap tau=1.05 tau/T=1.0000,1.0293,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm
-e,Gen1 Gen1_f50_overload_4x_fullgap tau=2.0 tau/T=1.9048,0.949,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm
-e,Gen1 Gen1_f50_overload_4x_fullgap tau=4.0 tau/T=3.8095,0.8322,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm
-e,Gen1 Gen1_f50_overload_4x_fullgap tau=8.0 tau/T=7.6190,0.6759,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm
-e,Gen1 Gen1_f50_overload_4x_fullgap tau=16.0 tau/T=15.2381,0.4863,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm
-e,Gen1 Gen1_rel_aligned_50ms tau=0.1 tau/T=0.0952,0.9152,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm
-e,Gen1 Gen1_rel_aligned_50ms tau=0.125 tau/T=0.1190,0.9363,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm
-e,Gen1 Gen1_rel_aligned_50ms tau=0.25 tau/T=0.2381,0.9916,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm
-e,Gen1 Gen1_rel_aligned_50ms tau=0.4746 tau/T=0.4520,1.0226,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm
-e,Gen1 Gen1_rel_aligned_50ms tau=0.5 tau/T=0.4762,1.0247,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm
-e,Gen1 Gen1_rel_aligned_50ms tau=1.05 tau/T=1.0000,1.0179,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm
-e,Gen1 Gen1_rel_aligned_50ms tau=2.0 tau/T=1.9048,0.9552,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm
-e,Gen1 Gen1_rel_aligned_50ms tau=4.0 tau/T=3.8095,0.8408,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm
-e,Gen1 Gen1_rel_aligned_50ms tau=8.0 tau/T=7.6190,0.6714,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm
-e,Gen1 Gen1_rel_aligned_50ms tau=16.0 tau/T=15.2381,0.4627,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm
-e,Gen1 Gen1_rel_rate_150ms tau=0.1 tau/T=0.0952,1.0321,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm
-e,Gen1 Gen1_rel_rate_150ms tau=0.125 tau/T=0.1190,1.0489,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm
-e,Gen1 Gen1_rel_rate_150ms tau=0.25 tau/T=0.2381,1.0816,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm
-e,Gen1 Gen1_rel_rate_150ms tau=0.4746 tau/T=0.4520,1.0948,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm
-e,Gen1 Gen1_rel_rate_150ms tau=0.5 tau/T=0.4762,1.0947,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm
-e,Gen1 Gen1_rel_rate_150ms tau=1.05 tau/T=1.0000,1.0677,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm
-e,Gen1 Gen1_rel_rate_150ms tau=2.0 tau/T=1.9048,0.9835,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm
-e,Gen1 Gen1_rel_rate_150ms tau=4.0 tau/T=3.8095,0.8662,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm
-e,Gen1 Gen1_rel_rate_150ms tau=8.0 tau/T=7.6190,0.7075,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm
-e,Gen1 Gen1_rel_rate_150ms tau=16.0 tau/T=15.2381,0.5064,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm
-e,Gen1 Gen1_rel_overload_4x_fullgap tau=0.1 tau/T=0.0952,0.9962,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm
-e,Gen1 Gen1_rel_overload_4x_fullgap tau=0.125 tau/T=0.1190,1.0103,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm
-e,Gen1 Gen1_rel_overload_4x_fullgap tau=0.25 tau/T=0.2381,1.0451,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm
-e,Gen1 Gen1_rel_overload_4x_fullgap tau=0.4746 tau/T=0.4520,1.058,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm
-e,Gen1 Gen1_rel_overload_4x_fullgap tau=0.5 tau/T=0.4762,1.0582,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm
-e,Gen1 Gen1_rel_overload_4x_fullgap tau=1.05 tau/T=1.0000,1.0314,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm
-e,Gen1 Gen1_rel_overload_4x_fullgap tau=2.0 tau/T=1.9048,0.952,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm
-e,Gen1 Gen1_rel_overload_4x_fullgap tau=4.0 tau/T=3.8095,0.8374,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm
-e,Gen1 Gen1_rel_overload_4x_fullgap tau=8.0 tau/T=7.6190,0.6831,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm
-e,Gen1 Gen1_rel_overload_4x_fullgap tau=16.0 tau/T=15.2381,0.4874,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm
-e,1Mpx 1Mpx_s_aligned_50ms_radial tau=0.1 tau/T=0.2000,0.962947093049479,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial
-e,1Mpx 1Mpx_s_aligned_50ms_radial tau=0.25 tau/T=0.5000,1.0043074286229758,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial
-e,1Mpx 1Mpx_s_aligned_50ms_radial tau=0.5 tau/T=1.0000,0.9914979026656443,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial
-e,1Mpx 1Mpx_s_aligned_50ms_radial tau=1.0 tau/T=2.0000,0.8242749537684362,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial
-e,1Mpx 1Mpx_s_aligned_50ms_radial tau=2.0 tau/T=4.0000,0.6080014433268685,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial
-e,1Mpx 1Mpx_s_aligned_50ms_radial tau=4.0 tau/T=8.0000,0.4566776419647287,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial
-e,1Mpx 1Mpx_s_aligned_50ms_radial tau=10.0 tau/T=20.0000,0.18569302241667043,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial
-e,1Mpx 1Mpx_s_aligned_50ms_radial tau=30.0 tau/T=60.0000,0.027490866447160704,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial
-e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=0.1 tau/T=0.2000,1.0954757262302126,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial
-e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=0.25 tau/T=0.5000,1.119600779933243,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial
-e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=0.5 tau/T=1.0000,1.0940546614230477,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial
-e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=1.0 tau/T=2.0000,0.955484318715093,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial
-e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=2.0 tau/T=4.0000,0.7321458078588189,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial
-e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=4.0 tau/T=8.0000,0.5281734360025117,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial
-e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=10.0 tau/T=20.0000,0.18996001189728676,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial
-e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=30.0 tau/T=60.0000,0.024058957665487952,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial
-e,1Mpx 1Mpx_b_aligned_50ms_radial tau=0.1 tau/T=0.2000,0.9647773838574522,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial
-e,1Mpx 1Mpx_b_aligned_50ms_radial tau=0.25 tau/T=0.5000,1.0072977577236522,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial
-e,1Mpx 1Mpx_b_aligned_50ms_radial tau=0.5 tau/T=1.0000,1.009622910815415,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial
-e,1Mpx 1Mpx_b_aligned_50ms_radial tau=1.0 tau/T=2.0000,0.9615543993738203,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial
-e,1Mpx 1Mpx_b_aligned_50ms_radial tau=2.0 tau/T=4.0000,0.8502923707353008,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial
-e,1Mpx 1Mpx_b_aligned_50ms_radial tau=4.0 tau/T=8.0000,0.6664441272618445,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial
-e,1Mpx 1Mpx_b_aligned_50ms_radial tau=10.0 tau/T=20.0000,0.33894286108936883,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial
-e,1Mpx 1Mpx_b_aligned_50ms_radial tau=30.0 tau/T=60.0000,0.07283944933007966,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial
-e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=0.1 tau/T=0.2000,1.0824154956323586,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
-e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=0.25 tau/T=0.5000,1.083209612263923,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
-e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=0.5 tau/T=1.0000,1.0740254807858303,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
-e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=1.0 tau/T=2.0000,1.0154680109104721,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
-e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=2.0 tau/T=4.0000,0.8970065255671028,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
-e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=4.0 tau/T=8.0000,0.7144287539274247,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
-e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=10.0 tau/T=20.0000,0.36719262507336947,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
-e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=30.0 tau/T=60.0000,0.07350757863480993,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial
-e,operational near-half default min normalized AP,1.0043,vision_tau_over_T_spread_analysis (Note 1),plateau_tau_over_T_0p5.summary.rule_norm_min
-c,stability_only seed 42 reset-free AP,19.609,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.42.AP_ncr.lhp_only
-c,stability_only seed 43 reset-free AP,18.556,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.43.AP_ncr.lhp_only
-c,stability_only seed 44 reset-free AP,18.852,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.44.AP_ncr.lhp_only
-c,trained_decay_limit seed 42 reset-free AP,47.776,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.42.AP_ncr.decay_floor
-c,trained_decay_limit seed 43 reset-free AP,47.535,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.43.AP_ncr.decay_floor
-c,trained_decay_limit seed 44 reset-free AP,47.632,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.44.AP_ncr.decay_floor
-d,L=5 seed 42 reset-free AP,7.374,gen1_3seed_detach_control_470 (Table S4),per_seed.42.AP_ncr.L05_lfo
-d,L=5 seed 43 reset-free AP,5.173,gen1_3seed_detach_control_470 (Table S4),per_seed.43.AP_ncr.L05_lfo
-d,L=5 seed 44 reset-free AP,8.101,gen1_3seed_detach_control_470 (Table S4),per_seed.44.AP_ncr.L05_lfo
-d,L=84 truncated to 5 steps seed 42 reset-free AP,36.346,gen1_3seed_detach_control_470 (Table S4),per_seed.42.AP_ncr.L84_detach5_lfo
-d,L=84 truncated to 5 steps seed 43 reset-free AP,35.268,gen1_3seed_detach_control_470 (Table S4),per_seed.43.AP_ncr.L84_detach5_lfo
-d,L=84 truncated to 5 steps seed 44 reset-free AP,35.593,gen1_3seed_detach_control_470 (Table S4),per_seed.44.AP_ncr.L84_detach5_lfo
-d,L=84 full backpropagation seed 42 reset-free AP,38.227,gen1_3seed_detach_control_470 (Table S4),per_seed.42.AP_ncr.L84_lfo
-d,L=84 full backpropagation seed 43 reset-free AP,37.901,gen1_3seed_detach_control_470 (Table S4),per_seed.43.AP_ncr.L84_lfo
-d,L=84 full backpropagation seed 44 reset-free AP,37.967,gen1_3seed_detach_control_470 (Table S4),per_seed.44.AP_ncr.L84_lfo
-d,forward_context_share_pct seed 42,93.9,gen1_3seed_detach_control_470 (Table S4),per_seed.42.forward_share_pct
-d,forward_context_share_pct seed 43,92.0,gen1_3seed_detach_control_470 (Table S4),per_seed.43.forward_share_pct
-d,forward_context_share_pct seed 44,92.1,gen1_3seed_detach_control_470 (Table S4),per_seed.44.forward_share_pct
-c,"Zero-retraining decay cap (0.5 s, released S5-ViT-S) reset-free AP",47.191,"gen1_s5vit_s_released_470 (Table 1, S1)",fixed_weight_decay_cap_0p5s
-d,Strict-LHP L05 mean AP (0/720 unstable),12.084,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L05.mean
-d,Strict-LHP L05 sd AP,0.329,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L05.sd
-d,Strict-LHP L84det5 mean AP (0/720 unstable),37.339,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84det5.mean
-d,Strict-LHP L84det5 sd AP,0.200,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84det5.sd
-d,Strict-LHP L84full mean AP (0/720 unstable),38.483,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84full.mean
-d,Strict-LHP L84full sd AP,0.043,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84full.sd
-d,Strict-LHP forward_context_gain mean AP,25.255,"lane2_lhp_forward_context.json (Table S3, S4)",summary.aligned_50ms.all.forward_mean
-d,Strict-LHP gradient_span_gain mean AP,1.145,"lane2_lhp_forward_context.json (Table S3, S4)",summary.aligned_50ms.all.gradient_mean
-d,Strict-LHP forward_context_share_pct,95.7,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.forward_share_of_mean_pct
-d,Strict-LHP L05 seed 42 reset-free AP,11.919,lane2_lhp_forward_context.json (Table S4),per_seed.42.aligned_50ms.all.AP_ncr.L05
-d,Strict-LHP L84det5 seed 42 reset-free AP,37.546,lane2_lhp_forward_context.json (Table S4),per_seed.42.aligned_50ms.all.AP_ncr.L84det5
-d,Strict-LHP L84full seed 42 reset-free AP,38.533,lane2_lhp_forward_context.json (Table S4),per_seed.42.aligned_50ms.all.AP_ncr.L84full
-d,Strict-LHP L05 seed 43 reset-free AP,11.870,lane2_lhp_forward_context.json (Table S4),per_seed.43.aligned_50ms.all.AP_ncr.L05
-d,Strict-LHP L84det5 seed 43 reset-free AP,37.148,lane2_lhp_forward_context.json (Table S4),per_seed.43.aligned_50ms.all.AP_ncr.L84det5
-d,Strict-LHP L84full seed 43 reset-free AP,38.455,lane2_lhp_forward_context.json (Table S4),per_seed.43.aligned_50ms.all.AP_ncr.L84full
-d,Strict-LHP L05 seed 44 reset-free AP,12.462,lane2_lhp_forward_context.json (Table S4),per_seed.44.aligned_50ms.all.AP_ncr.L05
-d,Strict-LHP L84det5 seed 44 reset-free AP,37.322,lane2_lhp_forward_context.json (Table S4),per_seed.44.aligned_50ms.all.AP_ncr.L84det5
-d,Strict-LHP L84full seed 44 reset-free AP,38.462,lane2_lhp_forward_context.json (Table S4),per_seed.44.aligned_50ms.all.AP_ncr.L84full
-e,Held-out LHP L10_lhp tau=0.1 tau/T=0.2000,1.0252,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p1.AP_465_normalized
-e,Held-out LHP L10_lhp tau=0.25 tau/T=0.5000,1.1007,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p25.AP_465_normalized
-e,Held-out LHP L10_lhp tau=0.5 tau/T=1.0000,1.1382,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p5.AP_465_normalized
-e,Held-out LHP L10_lhp tau=1.0 tau/T=2.0000,1.1366,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau1.AP_465_normalized
-e,Held-out LHP L10_lhp tau=2.0 tau/T=4.0000,1.0713,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau2.AP_465_normalized
-e,Held-out LHP L10_lhp tau=4.0 tau/T=8.0000,0.9497,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau4.AP_465_normalized
-e,Held-out LHP L10_lhp tau=8.0 tau/T=16.0000,0.7528,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau8.AP_465_normalized
-e,Held-out LHP L10_lhp tau=16.0 tau/T=32.0000,0.4352,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau16.AP_465_normalized
-e,Held-out LHP L21_lhp tau=0.1 tau/T=0.0952,0.9173,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p1.AP_465_normalized
-e,Held-out LHP L21_lhp tau=0.25 tau/T=0.2381,0.9896,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p25.AP_465_normalized
-e,Held-out LHP L21_lhp tau=0.5 tau/T=0.4762,1.0252,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p5.AP_465_normalized
-e,Held-out LHP L21_lhp tau=0.525 tau/T=0.5000,1.0264,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p525.AP_465_normalized
-e,Held-out LHP L21_lhp tau=1.0 tau/T=0.9524,1.0256,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau1.AP_465_normalized
-e,Held-out LHP L21_lhp tau=2.0 tau/T=1.9048,0.9737,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau2.AP_465_normalized
-e,Held-out LHP L21_lhp tau=4.0 tau/T=3.8095,0.8754,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau4.AP_465_normalized
-e,Held-out LHP L21_lhp tau=8.0 tau/T=7.6190,0.6937,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau8.AP_465_normalized
-e,Held-out LHP L21_lhp tau=16.0 tau/T=15.2381,0.4117,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau16.AP_465_normalized
-e,Held-out LHP L60_lhp tau=0.1 tau/T=0.0333,0.8714,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p1.AP_465_normalized
-e,Held-out LHP L60_lhp tau=0.25 tau/T=0.0833,0.9625,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p25.AP_465_normalized
-e,Held-out LHP L60_lhp tau=0.5 tau/T=0.1667,1.0117,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p5.AP_465_normalized
-e,Held-out LHP L60_lhp tau=1.0 tau/T=0.3333,1.0346,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau1.AP_465_normalized
-e,Held-out LHP L60_lhp tau=1.5 tau/T=0.5000,1.0297,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau1p5.AP_465_normalized
-e,Held-out LHP L60_lhp tau=2.0 tau/T=0.6667,1.0170,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau2.AP_465_normalized
-e,Held-out LHP L60_lhp tau=4.0 tau/T=1.3333,0.9730,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau4.AP_465_normalized
-e,Held-out LHP L60_lhp tau=8.0 tau/T=2.6667,0.8269,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau8.AP_465_normalized
-e,Held-out LHP L60_lhp tau=16.0 tau/T=5.3333,0.5644,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau16.AP_465_normalized
-e,exponential fit to uniform window: optimal tau/T,0.795905,Methods projection,relative squared L2 error 0.185471; 0.252355 at tau/T=0.5
+panel,label,value,source,field,plotted
+c,No-reset AP stability-only mean,19.006,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.lhp_only.mean,True
+c,No-reset AP stability-only sd,0.543,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.lhp_only.sd,True
+c,No-reset AP trained decay limit mean,47.648,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.decay_floor.mean,True
+c,No-reset AP trained decay limit sd,0.121,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.AP_ncr.decay_floor.sd,True
+c,floor_minus_lhp_ncr mean,28.642,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.floor_minus_lhp_ncr.mean,True
+c,floor_minus_lhp_ncr sd,0.423,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",summary.floor_minus_lhp_ncr.sd,True
+c,free L=11 resets AP,47.14,gen1_training_window_sweep_470 (Table S4),ap.hl_L11_c21.aligned_50ms.AP_470,True
+d,L05_lfo mean AP,6.883,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L05_lfo.mean,True
+d,L05_lfo sd AP,1.525,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L05_lfo.sd,True
+d,L84_detach5_lfo mean AP,35.736,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L84_detach5_lfo.mean,True
+d,L84_detach5_lfo sd AP,0.553,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L84_detach5_lfo.sd,True
+d,L84_lfo mean AP,38.032,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L84_lfo.mean,True
+d,L84_lfo sd AP,0.172,gen1_3seed_detach_control_470 (Table S4),summary.AP_ncr.L84_lfo.sd,True
+d,forward_context_share_pct mean,92.6365,gen1_3seed_detach_control_470 (Table S4),"per_seed.{42,43,44}.forward_context_gain",True
+d,s5_transplant_share_pct mean,92.567,gen1_3seed_s5_block_transplant (Note 1),transplant.summary.pair1.shapley_poles_share_pct.mean,True
+e,Gen1 Gen1_f50_aligned_50ms tau=0.1 tau/T=0.0952,0.9205,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm,True
+e,Gen1 Gen1_f50_aligned_50ms tau=0.125 tau/T=0.1190,0.9405,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm,True
+e,Gen1 Gen1_f50_aligned_50ms tau=0.25 tau/T=0.2381,0.991,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm,True
+e,Gen1 Gen1_f50_aligned_50ms tau=0.4746 tau/T=0.4520,1.0231,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm,True
+e,Gen1 Gen1_f50_aligned_50ms tau=0.5 tau/T=0.4762,1.0237,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm,True
+e,Gen1 Gen1_f50_aligned_50ms tau=1.05 tau/T=1.0000,1.0189,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm,True
+e,Gen1 Gen1_f50_aligned_50ms tau=2.0 tau/T=1.9048,0.9667,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm,True
+e,Gen1 Gen1_f50_aligned_50ms tau=4.0 tau/T=3.8095,0.8604,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm,True
+e,Gen1 Gen1_f50_aligned_50ms tau=8.0 tau/T=7.6190,0.6909,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm,True
+e,Gen1 Gen1_f50_aligned_50ms tau=16.0 tau/T=15.2381,0.4811,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_aligned_50ms.norm,True
+e,Gen1 Gen1_f50_rate_150ms tau=0.1 tau/T=0.0952,1.0228,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm,True
+e,Gen1 Gen1_f50_rate_150ms tau=0.125 tau/T=0.1190,1.0367,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm,True
+e,Gen1 Gen1_f50_rate_150ms tau=0.25 tau/T=0.2381,1.068,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm,True
+e,Gen1 Gen1_f50_rate_150ms tau=0.4746 tau/T=0.4520,1.0809,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm,True
+e,Gen1 Gen1_f50_rate_150ms tau=0.5 tau/T=0.4762,1.0812,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm,True
+e,Gen1 Gen1_f50_rate_150ms tau=1.05 tau/T=1.0000,1.054,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm,True
+e,Gen1 Gen1_f50_rate_150ms tau=2.0 tau/T=1.9048,0.9712,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm,True
+e,Gen1 Gen1_f50_rate_150ms tau=4.0 tau/T=3.8095,0.8549,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm,True
+e,Gen1 Gen1_f50_rate_150ms tau=8.0 tau/T=7.6190,0.6958,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm,True
+e,Gen1 Gen1_f50_rate_150ms tau=16.0 tau/T=15.2381,0.5016,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_rate_150ms.norm,True
+e,Gen1 Gen1_f50_overload_4x_fullgap tau=0.1 tau/T=0.0952,0.9918,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_f50_overload_4x_fullgap tau=0.125 tau/T=0.1190,1.0015,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_f50_overload_4x_fullgap tau=0.25 tau/T=0.2381,1.0298,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_f50_overload_4x_fullgap tau=0.4746 tau/T=0.4520,1.0486,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_f50_overload_4x_fullgap tau=0.5 tau/T=0.4762,1.049,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_f50_overload_4x_fullgap tau=1.05 tau/T=1.0000,1.0293,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_f50_overload_4x_fullgap tau=2.0 tau/T=1.9048,0.949,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_f50_overload_4x_fullgap tau=4.0 tau/T=3.8095,0.8322,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_f50_overload_4x_fullgap tau=8.0 tau/T=7.6190,0.6759,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_f50_overload_4x_fullgap tau=16.0 tau/T=15.2381,0.4863,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_f50_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_rel_aligned_50ms tau=0.1 tau/T=0.0952,0.9152,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm,True
+e,Gen1 Gen1_rel_aligned_50ms tau=0.125 tau/T=0.1190,0.9363,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm,True
+e,Gen1 Gen1_rel_aligned_50ms tau=0.25 tau/T=0.2381,0.9916,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm,True
+e,Gen1 Gen1_rel_aligned_50ms tau=0.4746 tau/T=0.4520,1.0226,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm,True
+e,Gen1 Gen1_rel_aligned_50ms tau=0.5 tau/T=0.4762,1.0247,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm,True
+e,Gen1 Gen1_rel_aligned_50ms tau=1.05 tau/T=1.0000,1.0179,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm,True
+e,Gen1 Gen1_rel_aligned_50ms tau=2.0 tau/T=1.9048,0.9552,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm,True
+e,Gen1 Gen1_rel_aligned_50ms tau=4.0 tau/T=3.8095,0.8408,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm,True
+e,Gen1 Gen1_rel_aligned_50ms tau=8.0 tau/T=7.6190,0.6714,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm,True
+e,Gen1 Gen1_rel_aligned_50ms tau=16.0 tau/T=15.2381,0.4627,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_aligned_50ms.norm,True
+e,Gen1 Gen1_rel_rate_150ms tau=0.1 tau/T=0.0952,1.0321,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm,True
+e,Gen1 Gen1_rel_rate_150ms tau=0.125 tau/T=0.1190,1.0489,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm,True
+e,Gen1 Gen1_rel_rate_150ms tau=0.25 tau/T=0.2381,1.0816,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm,True
+e,Gen1 Gen1_rel_rate_150ms tau=0.4746 tau/T=0.4520,1.0948,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm,True
+e,Gen1 Gen1_rel_rate_150ms tau=0.5 tau/T=0.4762,1.0947,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm,True
+e,Gen1 Gen1_rel_rate_150ms tau=1.05 tau/T=1.0000,1.0677,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm,True
+e,Gen1 Gen1_rel_rate_150ms tau=2.0 tau/T=1.9048,0.9835,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm,True
+e,Gen1 Gen1_rel_rate_150ms tau=4.0 tau/T=3.8095,0.8662,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm,True
+e,Gen1 Gen1_rel_rate_150ms tau=8.0 tau/T=7.6190,0.7075,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm,True
+e,Gen1 Gen1_rel_rate_150ms tau=16.0 tau/T=15.2381,0.5064,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_rate_150ms.norm,True
+e,Gen1 Gen1_rel_overload_4x_fullgap tau=0.1 tau/T=0.0952,0.9962,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_rel_overload_4x_fullgap tau=0.125 tau/T=0.1190,1.0103,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_rel_overload_4x_fullgap tau=0.25 tau/T=0.2381,1.0451,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_rel_overload_4x_fullgap tau=0.4746 tau/T=0.4520,1.058,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_rel_overload_4x_fullgap tau=0.5 tau/T=0.4762,1.0582,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_rel_overload_4x_fullgap tau=1.05 tau/T=1.0000,1.0314,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_rel_overload_4x_fullgap tau=2.0 tau/T=1.9048,0.952,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_rel_overload_4x_fullgap tau=4.0 tau/T=3.8095,0.8374,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_rel_overload_4x_fullgap tau=8.0 tau/T=7.6190,0.6831,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm,True
+e,Gen1 Gen1_rel_overload_4x_fullgap tau=16.0 tau/T=15.2381,0.4874,vision_tau_over_T_spread_analysis (Note 1),gen1_10pt_sweep.Gen1_rel_overload_4x_fullgap.norm,True
+e,1Mpx 1Mpx_s_aligned_50ms_radial tau=0.1 tau/T=0.2000,0.962947093049479,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial,True
+e,1Mpx 1Mpx_s_aligned_50ms_radial tau=0.25 tau/T=0.5000,1.0043074286229758,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial,True
+e,1Mpx 1Mpx_s_aligned_50ms_radial tau=0.5 tau/T=1.0000,0.9914979026656443,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial,True
+e,1Mpx 1Mpx_s_aligned_50ms_radial tau=1.0 tau/T=2.0000,0.8242749537684362,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial,True
+e,1Mpx 1Mpx_s_aligned_50ms_radial tau=2.0 tau/T=4.0000,0.6080014433268685,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial,True
+e,1Mpx 1Mpx_s_aligned_50ms_radial tau=4.0 tau/T=8.0000,0.4566776419647287,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial,True
+e,1Mpx 1Mpx_s_aligned_50ms_radial tau=10.0 tau/T=20.0000,0.18569302241667043,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial,True
+e,1Mpx 1Mpx_s_aligned_50ms_radial tau=30.0 tau/T=60.0000,0.027490866447160704,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_aligned_50ms_radial,True
+e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=0.1 tau/T=0.2000,1.0954757262302126,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=0.25 tau/T=0.5000,1.119600779933243,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=0.5 tau/T=1.0000,1.0940546614230477,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=1.0 tau/T=2.0000,0.955484318715093,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=2.0 tau/T=4.0000,0.7321458078588189,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=4.0 tau/T=8.0000,0.5281734360025117,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=10.0 tau/T=20.0000,0.18996001189728676,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_s_overload_4x_irreg_radial tau=30.0 tau/T=60.0000,0.024058957665487952,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_s_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_b_aligned_50ms_radial tau=0.1 tau/T=0.2000,0.9647773838574522,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial,True
+e,1Mpx 1Mpx_b_aligned_50ms_radial tau=0.25 tau/T=0.5000,1.0072977577236522,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial,True
+e,1Mpx 1Mpx_b_aligned_50ms_radial tau=0.5 tau/T=1.0000,1.009622910815415,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial,True
+e,1Mpx 1Mpx_b_aligned_50ms_radial tau=1.0 tau/T=2.0000,0.9615543993738203,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial,True
+e,1Mpx 1Mpx_b_aligned_50ms_radial tau=2.0 tau/T=4.0000,0.8502923707353008,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial,True
+e,1Mpx 1Mpx_b_aligned_50ms_radial tau=4.0 tau/T=8.0000,0.6664441272618445,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial,True
+e,1Mpx 1Mpx_b_aligned_50ms_radial tau=10.0 tau/T=20.0000,0.33894286108936883,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial,True
+e,1Mpx 1Mpx_b_aligned_50ms_radial tau=30.0 tau/T=60.0000,0.07283944933007966,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_aligned_50ms_radial,True
+e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=0.1 tau/T=0.2000,1.0824154956323586,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=0.25 tau/T=0.5000,1.083209612263923,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=0.5 tau/T=1.0000,1.0740254807858303,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=1.0 tau/T=2.0000,1.0154680109104721,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=2.0 tau/T=4.0000,0.8970065255671028,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=4.0 tau/T=8.0000,0.7144287539274247,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=10.0 tau/T=20.0000,0.36719262507336947,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial,True
+e,1Mpx 1Mpx_b_overload_4x_irreg_radial tau=30.0 tau/T=60.0000,0.07350757863480993,"vision_radial_cap_10curve_sweep (Table S1, S8)",unified_spread.radial_only_10.1Mpx_b_overload_4x_irreg_radial,True
+e,operational near-half default min normalized AP,1.0043,vision_tau_over_T_spread_analysis (Note 1),plateau_tau_over_T_0p5.summary.rule_norm_min,True
+c,stability_only seed 42 reset-free AP,19.609,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.42.AP_ncr.lhp_only,True
+c,stability_only seed 43 reset-free AP,18.556,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.43.AP_ncr.lhp_only,True
+c,stability_only seed 44 reset-free AP,18.852,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.44.AP_ncr.lhp_only,True
+c,trained_decay_limit seed 42 reset-free AP,47.776,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.42.AP_ncr.decay_floor,True
+c,trained_decay_limit seed 43 reset-free AP,47.535,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.43.AP_ncr.decay_floor,True
+c,trained_decay_limit seed 44 reset-free AP,47.632,"gen1_3seed_l11_stability_vs_floor (Table S3, S4)",per_seed.44.AP_ncr.decay_floor,True
+d,L=5 seed 42 reset-free AP,7.374,gen1_3seed_detach_control_470 (Table S4),per_seed.42.AP_ncr.L05_lfo,True
+d,L=5 seed 43 reset-free AP,5.173,gen1_3seed_detach_control_470 (Table S4),per_seed.43.AP_ncr.L05_lfo,True
+d,L=5 seed 44 reset-free AP,8.101,gen1_3seed_detach_control_470 (Table S4),per_seed.44.AP_ncr.L05_lfo,True
+d,L=84 truncated to 5 steps seed 42 reset-free AP,36.346,gen1_3seed_detach_control_470 (Table S4),per_seed.42.AP_ncr.L84_detach5_lfo,True
+d,L=84 truncated to 5 steps seed 43 reset-free AP,35.268,gen1_3seed_detach_control_470 (Table S4),per_seed.43.AP_ncr.L84_detach5_lfo,True
+d,L=84 truncated to 5 steps seed 44 reset-free AP,35.593,gen1_3seed_detach_control_470 (Table S4),per_seed.44.AP_ncr.L84_detach5_lfo,True
+d,L=84 full backpropagation seed 42 reset-free AP,38.227,gen1_3seed_detach_control_470 (Table S4),per_seed.42.AP_ncr.L84_lfo,True
+d,L=84 full backpropagation seed 43 reset-free AP,37.901,gen1_3seed_detach_control_470 (Table S4),per_seed.43.AP_ncr.L84_lfo,True
+d,L=84 full backpropagation seed 44 reset-free AP,37.967,gen1_3seed_detach_control_470 (Table S4),per_seed.44.AP_ncr.L84_lfo,True
+d,forward_context_share_pct seed 42,93.9,gen1_3seed_detach_control_470 (Table S4),per_seed.42.forward_share_pct,True
+d,forward_context_share_pct seed 43,92.0,gen1_3seed_detach_control_470 (Table S4),per_seed.43.forward_share_pct,True
+d,forward_context_share_pct seed 44,92.1,gen1_3seed_detach_control_470 (Table S4),per_seed.44.forward_share_pct,True
+c,"Zero-retraining decay cap (0.5 s, released S5-ViT-S) reset-free AP",47.191,"gen1_s5vit_s_released_470 (Table 1, S1)",fixed_weight_decay_cap_0p5s,False
+d,Strict-LHP L05 mean AP (0/720 unstable),12.084,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L05.mean,True
+d,Strict-LHP L05 sd AP,0.329,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L05.sd,True
+d,Strict-LHP L84det5 mean AP (0/720 unstable),37.339,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84det5.mean,True
+d,Strict-LHP L84det5 sd AP,0.200,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84det5.sd,True
+d,Strict-LHP L84full mean AP (0/720 unstable),38.483,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84full.mean,True
+d,Strict-LHP L84full sd AP,0.043,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.AP_ncr.L84full.sd,True
+d,Strict-LHP forward_context_gain mean AP,25.255,"lane2_lhp_forward_context.json (Table S3, S4)",summary.aligned_50ms.all.forward_mean,True
+d,Strict-LHP gradient_span_gain mean AP,1.145,"lane2_lhp_forward_context.json (Table S3, S4)",summary.aligned_50ms.all.gradient_mean,True
+d,Strict-LHP forward_context_share_pct,95.7,lane2_lhp_forward_context.json (Table S4),summary.aligned_50ms.all.forward_share_of_mean_pct,True
+d,Strict-LHP L05 seed 42 reset-free AP,11.919,lane2_lhp_forward_context.json (Table S4),per_seed.42.aligned_50ms.all.AP_ncr.L05,True
+d,Strict-LHP L84det5 seed 42 reset-free AP,37.546,lane2_lhp_forward_context.json (Table S4),per_seed.42.aligned_50ms.all.AP_ncr.L84det5,True
+d,Strict-LHP L84full seed 42 reset-free AP,38.533,lane2_lhp_forward_context.json (Table S4),per_seed.42.aligned_50ms.all.AP_ncr.L84full,True
+d,Strict-LHP L05 seed 43 reset-free AP,11.870,lane2_lhp_forward_context.json (Table S4),per_seed.43.aligned_50ms.all.AP_ncr.L05,True
+d,Strict-LHP L84det5 seed 43 reset-free AP,37.148,lane2_lhp_forward_context.json (Table S4),per_seed.43.aligned_50ms.all.AP_ncr.L84det5,True
+d,Strict-LHP L84full seed 43 reset-free AP,38.455,lane2_lhp_forward_context.json (Table S4),per_seed.43.aligned_50ms.all.AP_ncr.L84full,True
+d,Strict-LHP L05 seed 44 reset-free AP,12.462,lane2_lhp_forward_context.json (Table S4),per_seed.44.aligned_50ms.all.AP_ncr.L05,True
+d,Strict-LHP L84det5 seed 44 reset-free AP,37.322,lane2_lhp_forward_context.json (Table S4),per_seed.44.aligned_50ms.all.AP_ncr.L84det5,True
+d,Strict-LHP L84full seed 44 reset-free AP,38.462,lane2_lhp_forward_context.json (Table S4),per_seed.44.aligned_50ms.all.AP_ncr.L84full,True
+e,Held-out LHP L10_lhp tau=0.1 tau/T=0.2000,1.0252,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p1.AP_465_normalized,True
+e,Held-out LHP L10_lhp tau=0.25 tau/T=0.5000,1.1007,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p25.AP_465_normalized,True
+e,Held-out LHP L10_lhp tau=0.5 tau/T=1.0000,1.1382,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau0p5.AP_465_normalized,True
+e,Held-out LHP L10_lhp tau=1.0 tau/T=2.0000,1.1366,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau1.AP_465_normalized,True
+e,Held-out LHP L10_lhp tau=2.0 tau/T=4.0000,1.0713,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau2.AP_465_normalized,True
+e,Held-out LHP L10_lhp tau=4.0 tau/T=8.0000,0.9497,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau4.AP_465_normalized,True
+e,Held-out LHP L10_lhp tau=8.0 tau/T=16.0000,0.7528,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau8.AP_465_normalized,True
+e,Held-out LHP L10_lhp tau=16.0 tau/T=32.0000,0.4352,lane3_multiduration_heldout.json (Table S4),models.L10_lhp.arms.L10_lhp_tau16.AP_465_normalized,True
+e,Held-out LHP L21_lhp tau=0.1 tau/T=0.0952,0.9173,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p1.AP_465_normalized,True
+e,Held-out LHP L21_lhp tau=0.25 tau/T=0.2381,0.9896,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p25.AP_465_normalized,True
+e,Held-out LHP L21_lhp tau=0.5 tau/T=0.4762,1.0252,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p5.AP_465_normalized,True
+e,Held-out LHP L21_lhp tau=0.525 tau/T=0.5000,1.0264,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau0p525.AP_465_normalized,True
+e,Held-out LHP L21_lhp tau=1.0 tau/T=0.9524,1.0256,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau1.AP_465_normalized,True
+e,Held-out LHP L21_lhp tau=2.0 tau/T=1.9048,0.9737,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau2.AP_465_normalized,True
+e,Held-out LHP L21_lhp tau=4.0 tau/T=3.8095,0.8754,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau4.AP_465_normalized,True
+e,Held-out LHP L21_lhp tau=8.0 tau/T=7.6190,0.6937,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau8.AP_465_normalized,True
+e,Held-out LHP L21_lhp tau=16.0 tau/T=15.2381,0.4117,lane3_multiduration_heldout.json (Table S4),models.L21_lhp.arms.L21_lhp_tau16.AP_465_normalized,True
+e,Held-out LHP L60_lhp tau=0.1 tau/T=0.0333,0.8714,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p1.AP_465_normalized,True
+e,Held-out LHP L60_lhp tau=0.25 tau/T=0.0833,0.9625,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p25.AP_465_normalized,True
+e,Held-out LHP L60_lhp tau=0.5 tau/T=0.1667,1.0117,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau0p5.AP_465_normalized,True
+e,Held-out LHP L60_lhp tau=1.0 tau/T=0.3333,1.0346,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau1.AP_465_normalized,True
+e,Held-out LHP L60_lhp tau=1.5 tau/T=0.5000,1.0297,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau1p5.AP_465_normalized,True
+e,Held-out LHP L60_lhp tau=2.0 tau/T=0.6667,1.0170,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau2.AP_465_normalized,True
+e,Held-out LHP L60_lhp tau=4.0 tau/T=1.3333,0.9730,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau4.AP_465_normalized,True
+e,Held-out LHP L60_lhp tau=8.0 tau/T=2.6667,0.8269,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau8.AP_465_normalized,True
+e,Held-out LHP L60_lhp tau=16.0 tau/T=5.3333,0.5644,lane3_multiduration_heldout.json (Table S4),models.L60_lhp.arms.L60_lhp_tau16.AP_465_normalized,True
+e,exponential fit to uniform window: optimal tau/T,0.795905,Methods projection,relative squared L2 error 0.185471; 0.252355 at tau/T=0.5,True

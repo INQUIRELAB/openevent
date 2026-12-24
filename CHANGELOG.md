@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.3
+
+Added hour-scale continuous driving verification (up to 85.4 minutes on Gen1 and 13.2 minutes on 1 Mpx), validation-tuned periodic reset sweeps, a real-time 30.5-minute 25 W Jetson outdoor drive receipt, per-table source-data CSVs (820 of 820 printed table numbers verified), and the closed-form memory-law verifier aligned with the final manuscript (*OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*). The core Rust workspace and Python `event-vision-sdk` package remain at `1.0.0`.
+
+- Added `paper_repro/verification/verify_memory_law.py` verifying the closed-form single-mode accumulation envelope, wall-clock uncertainty identity and frequency-dependent reset-penalty law of Supplementary Note 5.
+- Added `paper_repro/figure_data/fig3b_gain_ratio_envelope.csv`, `figS4_chained_85min_values.csv`, `figS4d_tuned_resets_values.csv`, `chained_85min_and_tuned_resets_summary.json`, `jetson_30min_outdoor_summary.json`, and 16 per-table source-data CSVs under `paper_repro/figure_data/tables/`, plus relabelled `tables_primary_values.csv` and updated `assets/fig3_cause_default.png`.
+- Expanded `paper_repro/check_sources.py` to 15 offline headline checks covering the 85.4-minute continuous chains, 3-way gap controls, Gen1 validation-tuned reset sweep, and 30.5-minute 25 W Jetson outdoor drive.
+
 ## 1.1.2
 
 Aligned off-grid S5-ViT input coupling in the Python SDK with Supplementary Note 5, updated README figures with the final publication panels, and cleaned figure source-data panel labels (*OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*). The core Rust workspace and Python `event-vision-sdk` package remain at `1.0.0`.

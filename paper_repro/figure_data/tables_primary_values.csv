@@ -1,0 +1,183 @@
+table,model,memory_rule,schedule,metric,value,ci95,source,field
+Table 1; Table S1A,Gen1 S5-ViT-S (released),Periodic resets (every 21 windows),50ms,AP_470,46.5510,,b1_factorial_470_s5.json,arms.s5_released_c21.aligned_50ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (released),Periodic resets (every 21 windows),50ms,AP_465,46.7110,,b1_factorial_470_s5.json,arms.s5_released_c21.aligned_50ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (released),Periodic resets (every 21 windows),150ms,AP_470,35.6020,,b1_factorial_470_s5.json,arms.s5_released_c21.rate_150ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (released),Periodic resets (every 21 windows),150ms,AP_465,35.8700,,b1_factorial_470_s5.json,arms.s5_released_c21.rate_150ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (released),Periodic resets (every 21 windows),4x_sparse,AP_470,37.4400,,b1_factorial_470_s5.json,arms.s5_released_c21.overload_4x_fullgap.AP_470
+Table S1A (465),Gen1 S5-ViT-S (released),Periodic resets (every 21 windows),4x_sparse,AP_465,37.7130,,b1_factorial_470_s5.json,arms.s5_released_c21.overload_4x_fullgap.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (released),Reset-free,50ms,AP_470,14.6510,,b1_factorial_470_s5.json,arms.s5_rel_A0_bilinear_ncr.aligned_50ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (released),Reset-free,50ms,AP_465,14.7240,,b1_factorial_470_s5.json,arms.s5_rel_A0_bilinear_ncr.aligned_50ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (released),Reset-free,150ms,AP_470,10.8390,,b1_factorial_470_s5.json,arms.s5_rel_A0_bilinear_ncr.rate_150ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (released),Reset-free,150ms,AP_465,10.9130,,b1_factorial_470_s5.json,arms.s5_rel_A0_bilinear_ncr.rate_150ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (released),Reset-free,4x_sparse,AP_470,11.1390,,b1_factorial_470_s5.json,arms.s5_rel_A0_bilinear_ncr.overload_4x_fullgap.AP_470
+Table S1A (465),Gen1 S5-ViT-S (released),Reset-free,4x_sparse,AP_465,11.2180,,b1_factorial_470_s5.json,arms.s5_rel_A0_bilinear_ncr.overload_4x_fullgap.AP_465
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (released),"Clamping (unstable modes only), earlier factorial replay, reset-free",50ms,AP_470,20.5920,,b1_factorial_470_s5.json,arms.s5_rel_A2_affine_only_ncr.aligned_50ms.AP_470
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (released),"Clamping (unstable modes only), earlier factorial replay, reset-free",50ms,AP_465,20.7180,,b1_factorial_470_s5.json,arms.s5_rel_A2_affine_only_ncr.aligned_50ms.AP_465
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (released),"Clamping (unstable modes only), earlier factorial replay, reset-free",150ms,AP_470,15.8740,,b1_factorial_470_s5.json,arms.s5_rel_A2_affine_only_ncr.rate_150ms.AP_470
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (released),"Clamping (unstable modes only), earlier factorial replay, reset-free",150ms,AP_465,15.9970,,b1_factorial_470_s5.json,arms.s5_rel_A2_affine_only_ncr.rate_150ms.AP_465
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (released),"Clamping (unstable modes only), earlier factorial replay, reset-free",4x_sparse,AP_470,16.3490,,b1_factorial_470_s5.json,arms.s5_rel_A2_affine_only_ncr.overload_4x_fullgap.AP_470
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (released),"Clamping (unstable modes only), earlier factorial replay, reset-free",4x_sparse,AP_465,16.4810,,b1_factorial_470_s5.json,arms.s5_rel_A2_affine_only_ncr.overload_4x_fullgap.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Continuous decay limit (0.475 s), reset-free",50ms,AP_470,46.9070,,b1_factorial_470_s5.json,arms.s5_rel_A1_rho090_bilinear_ncr.aligned_50ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (released),"Continuous decay limit (0.475 s), reset-free",50ms,AP_465,47.0580,,b1_factorial_470_s5.json,arms.s5_rel_A1_rho090_bilinear_ncr.aligned_50ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Continuous decay limit (0.475 s), reset-free",150ms,AP_470,37.1010,,b1_factorial_470_s5.json,arms.s5_rel_A1_rho090_bilinear_ncr.rate_150ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (released),"Continuous decay limit (0.475 s), reset-free",150ms,AP_465,37.3790,,b1_factorial_470_s5.json,arms.s5_rel_A1_rho090_bilinear_ncr.rate_150ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Continuous decay limit (0.475 s), reset-free",4x_sparse,AP_470,38.5330,,b1_factorial_470_s5.json,arms.s5_rel_A1_rho090_bilinear_ncr.overload_4x_fullgap.AP_470
+Table S1A (465),Gen1 S5-ViT-S (released),"Continuous decay limit (0.475 s), reset-free",4x_sparse,AP_465,38.7890,,b1_factorial_470_s5.json,arms.s5_rel_A1_rho090_bilinear_ncr.overload_4x_fullgap.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),Periodic resets (every 21 windows),50ms,AP_470,48.1250,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_c21.aligned_50ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (fine-tuned 50ms),Periodic resets (every 21 windows),50ms,AP_465,48.2550,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_c21.aligned_50ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),Periodic resets (every 21 windows),150ms,AP_470,38.0100,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_c21.rate_150ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (fine-tuned 50ms),Periodic resets (every 21 windows),150ms,AP_465,38.2660,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_c21.rate_150ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),Periodic resets (every 21 windows),4x_sparse,AP_470,39.8580,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_c21.overload_4x_fullgap.AP_470
+Table S1A (465),Gen1 S5-ViT-S (fine-tuned 50ms),Periodic resets (every 21 windows),4x_sparse,AP_465,40.1130,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_c21.overload_4x_fullgap.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),Reset-free,50ms,AP_470,15.5390,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_ncr.aligned_50ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (fine-tuned 50ms),Reset-free,50ms,AP_465,15.6130,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_ncr.aligned_50ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),Reset-free,150ms,AP_470,11.3650,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_ncr.rate_150ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (fine-tuned 50ms),Reset-free,150ms,AP_465,11.4410,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_ncr.rate_150ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),Reset-free,4x_sparse,AP_470,11.8310,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_ncr.overload_4x_fullgap.AP_470
+Table S1A (465),Gen1 S5-ViT-S (fine-tuned 50ms),Reset-free,4x_sparse,AP_465,11.9070,,b1_factorial_470_s5.json,arms.s5_fixed50_v3_6k_ncr.overload_4x_fullgap.AP_465
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (fine-tuned 50ms),"Clamping (unstable modes only), earlier factorial replay, reset-free",50ms,AP_470,21.0270,,b1_factorial_470_s5.json,arms.s5_f50_A2_affine_only_ncr.aligned_50ms.AP_470
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (fine-tuned 50ms),"Clamping (unstable modes only), earlier factorial replay, reset-free",50ms,AP_465,21.1480,,b1_factorial_470_s5.json,arms.s5_f50_A2_affine_only_ncr.aligned_50ms.AP_465
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (fine-tuned 50ms),"Clamping (unstable modes only), earlier factorial replay, reset-free",150ms,AP_470,16.0730,,b1_factorial_470_s5.json,arms.s5_f50_A2_affine_only_ncr.rate_150ms.AP_470
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (fine-tuned 50ms),"Clamping (unstable modes only), earlier factorial replay, reset-free",150ms,AP_465,16.1800,,b1_factorial_470_s5.json,arms.s5_f50_A2_affine_only_ncr.rate_150ms.AP_465
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (fine-tuned 50ms),"Clamping (unstable modes only), earlier factorial replay, reset-free",4x_sparse,AP_470,16.5110,,b1_factorial_470_s5.json,arms.s5_f50_A2_affine_only_ncr.overload_4x_fullgap.AP_470
+Earlier replay (printed cells are in table1_memory_rules.csv and tableS1A_s5vits_gen1.csv),Gen1 S5-ViT-S (fine-tuned 50ms),"Clamping (unstable modes only), earlier factorial replay, reset-free",4x_sparse,AP_465,16.6300,,b1_factorial_470_s5.json,arms.s5_f50_A2_affine_only_ncr.overload_4x_fullgap.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (0.475 s), reset-free",50ms,AP_470,48.5120,,b1_factorial_470_s5.json,arms.s5_f50_A1_rho090_bilinear_ncr.aligned_50ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (0.475 s), reset-free",50ms,AP_465,48.6240,,b1_factorial_470_s5.json,arms.s5_f50_A1_rho090_bilinear_ncr.aligned_50ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (0.475 s), reset-free",150ms,AP_470,39.4560,,b1_factorial_470_s5.json,arms.s5_f50_A1_rho090_bilinear_ncr.rate_150ms.AP_470
+Table S1A (465),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (0.475 s), reset-free",150ms,AP_465,39.6920,,b1_factorial_470_s5.json,arms.s5_f50_A1_rho090_bilinear_ncr.rate_150ms.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (0.475 s), reset-free",4x_sparse,AP_470,40.8890,,b1_factorial_470_s5.json,arms.s5_f50_A1_rho090_bilinear_ncr.overload_4x_fullgap.AP_470
+Table S1A (465),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (0.475 s), reset-free",4x_sparse,AP_465,41.0960,,b1_factorial_470_s5.json,arms.s5_f50_A1_rho090_bilinear_ncr.overload_4x_fullgap.AP_465
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.5 s), reset-free",50ms,AP_470,47.1890,,score_gen1_rel_s_470.json,ap.rel_s_fixed_rad_0p5.aligned_50ms.AP_470
+Table 2; Table S3,Gen1 S5-ViT-S (released),Decay cap (0.5 s) minus periodic resets,50ms,delta_AP_470,0.6250,"[0.463, 0.746]",score_gen1_rel_s_470.json,paired_capture_bootstrap.rel_s_fixed_rad_0p5_minus_rel_s_c21.aligned_50ms.470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.5 s), reset-free",150ms,AP_470,37.4790,,score_gen1_rel_s_470.json,ap.rel_s_fixed_rad_0p5.rate_150ms.AP_470
+Table 2; Table S3,Gen1 S5-ViT-S (released),Decay cap (0.5 s) minus periodic resets,150ms,delta_AP_470,1.8880,"[1.279, 2.248]",score_gen1_rel_s_470.json,paired_capture_bootstrap.rel_s_fixed_rad_0p5_minus_rel_s_c21.rate_150ms.470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.5 s), reset-free",4x_sparse,AP_470,38.6770,,score_gen1_rel_s_470.json,ap.rel_s_fixed_rad_0p5.overload_4x_fullgap.AP_470
+Table 2; Table S3,Gen1 S5-ViT-S (released),Decay cap (0.5 s) minus periodic resets,4x_sparse,delta_AP_470,1.2360,"[0.761, 1.493]",score_gen1_rel_s_470.json,paired_capture_bootstrap.rel_s_fixed_rad_0p5_minus_rel_s_c21.overload_4x_fullgap.470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Clamping (eps=1e-4), reset-free",50ms,AP_470,20.5920,,gen1_memory_horizon_470.json,arms.c1rel_rhp_only.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Clamping (eps=1e-4), reset-free",150ms,AP_470,15.8030,,gen1_memory_horizon_470.json,arms.c1rel_rhp_only.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Clamping (eps=1e-4), reset-free",4x_sparse,AP_470,16.2450,,gen1_memory_horizon_470.json,arms.c1rel_rhp_only.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Continuous decay limit, stable modes only",50ms,AP_470,19.1720,,gen1_memory_horizon_470.json,arms.c1rel_stable_only_rho090.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Clamping (eps=1e-4), reset-free",50ms,AP_470,21.0290,,gen1_memory_horizon_470.json,arms.c1f50_rhp_only.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Clamping (eps=1e-4), reset-free",150ms,AP_470,15.9510,,gen1_memory_horizon_470.json,arms.c1f50_rhp_only.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Clamping (eps=1e-4), reset-free",4x_sparse,AP_470,16.5740,,gen1_memory_horizon_470.json,arms.c1f50_rhp_only.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit, stable modes only",50ms,AP_470,20.1780,,gen1_memory_horizon_470.json,arms.c1f50_stable_only_rho090.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),Periodic resets (every 21 windows),50ms,AP_470,47.7150,,exp_g2_s5vit_b_gen1_470.json,arms.b_chunked_c21.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),Periodic resets (every 21 windows),150ms,AP_470,38.3930,,exp_g2_s5vit_b_gen1_470.json,arms.b_chunked_c21.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),Periodic resets (every 21 windows),4x_sparse,AP_470,39.9660,,exp_g2_s5vit_b_gen1_470.json,arms.b_chunked_c21.overload_4x_fullgap.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),Reset-free,50ms,AP_470,21.9080,,exp_g2_s5vit_b_gen1_470.json,arms.b_raw_noreset.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),Reset-free,150ms,AP_470,16.9900,,exp_g2_s5vit_b_gen1_470.json,arms.b_raw_noreset.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),Reset-free,4x_sparse,AP_470,17.5930,,exp_g2_s5vit_b_gen1_470.json,arms.b_raw_noreset.overload_4x_fullgap.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),"Clamping (unstable modes only), reset-free",50ms,AP_470,29.9350,,exp_g2_s5vit_b_gen1_470.json,arms.b_unstable_clamped_only.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),"Clamping (unstable modes only), reset-free",150ms,AP_470,24.5560,,exp_g2_s5vit_b_gen1_470.json,arms.b_unstable_clamped_only.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),"Clamping (unstable modes only), reset-free",4x_sparse,AP_470,25.2740,,exp_g2_s5vit_b_gen1_470.json,arms.b_unstable_clamped_only.overload_4x_fullgap.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),"Continuous decay limit (0.475 s), reset-free",50ms,AP_470,48.1790,,exp_g2_s5vit_b_gen1_470.json,arms.b_continuous_floor_0p4746.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),"Continuous decay limit (0.475 s), reset-free",150ms,AP_470,39.3930,,exp_g2_s5vit_b_gen1_470.json,arms.b_continuous_floor_0p4746.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),"Continuous decay limit (0.475 s), reset-free",4x_sparse,AP_470,40.7650,,exp_g2_s5vit_b_gen1_470.json,arms.b_continuous_floor_0p4746.overload_4x_fullgap.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),"Decay cap (0.5 s), reset-free",50ms,AP_470,48.3380,,exp_g2_s5vit_b_gen1_470.json,arms.b_discrete_radial_0p5.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),"Decay cap (0.5 s), reset-free",150ms,AP_470,39.8260,,exp_g2_s5vit_b_gen1_470.json,arms.b_discrete_radial_0p5.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S5-ViT-B (released),"Decay cap (0.5 s), reset-free",4x_sparse,AP_470,41.0450,,exp_g2_s5vit_b_gen1_470.json,arms.b_discrete_radial_0p5.overload_4x_fullgap.AP_470
+Table 1; Table S1B,Gen1 S4D (L=5),Periodic resets (every 21 windows),50ms,AP_470,47.0050,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L05_chunked_c21.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=5),Periodic resets (every 21 windows),150ms,AP_470,35.8400,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L05_chunked_c21.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=5),Periodic resets (every 21 windows),4x_sparse,AP_470,37.6130,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L05_chunked_c21.overload_4x_fullgap.AP_470
+Table 1; Table S1B,Gen1 S4D (L=5),Reset-free,50ms,AP_470,17.6590,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L05_raw_reset_free.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=5),Reset-free,150ms,AP_470,13.2550,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L05_raw_reset_free.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=5),Reset-free,4x_sparse,AP_470,13.6790,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L05_raw_reset_free.overload_4x_fullgap.AP_470
+Table 1; Table S1B,Gen1 S4D (L=5),"Decay cap (0.5 s), reset-free",50ms,AP_470,47.6500,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L05_radial_0p5.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=5),"Decay cap (0.5 s), reset-free",150ms,AP_470,38.0520,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L05_radial_0p5.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=5),"Decay cap (0.5 s), reset-free",4x_sparse,AP_470,39.1770,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L05_radial_0p5.overload_4x_fullgap.AP_470
+Table 1; Table S1B,Gen1 S4D (L=21),Periodic resets (every 21 windows),50ms,AP_470,47.0110,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L21_chunked_c21.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=21),Periodic resets (every 21 windows),150ms,AP_470,36.2710,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L21_chunked_c21.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=21),Periodic resets (every 21 windows),4x_sparse,AP_470,38.0340,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L21_chunked_c21.overload_4x_fullgap.AP_470
+Table 1; Table S1B,Gen1 S4D (L=21),Reset-free,50ms,AP_470,19.9840,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L21_raw_reset_free.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=21),Reset-free,150ms,AP_470,14.9260,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L21_raw_reset_free.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=21),Reset-free,4x_sparse,AP_470,15.4010,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L21_raw_reset_free.overload_4x_fullgap.AP_470
+Table 1; Table S1B,Gen1 S4D (L=21),"Decay cap (0.5 s), reset-free",50ms,AP_470,47.6760,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L21_radial_0p5.aligned_50ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=21),"Decay cap (0.5 s), reset-free",150ms,AP_470,38.0690,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L21_radial_0p5.rate_150ms.AP_470
+Table 1; Table S1B,Gen1 S4D (L=21),"Decay cap (0.5 s), reset-free",4x_sparse,AP_470,39.2780,,exp_g3_structurally_stable_s4d_gen1.json,arms.s4d_L21_radial_0p5.overload_4x_fullgap.AP_470
+Table 1; Table S2,"RVT-S, released",Reset-free,50ms,AP_470,46.4990,,gen1_rvt_noreset_470.json,arms.c1rvt_rel_noreset.aligned_50ms.AP_470
+Table 1; Table S2,"RVT-S, released",Reset every 21 windows,50ms,AP_470,43.2260,,gen1_rvt_noreset_470.json,arms.c1rvt_rel_reset21.aligned_50ms.AP_470
+Table S2,"RVT-S, released",Reset every 21 minus reset-free,50ms,delta_AP_470,-3.2730,"[-3.951, -2.646]",gen1_rvt_noreset_470.json,paired_capture_bootstrap.c1rvt_rel_reset21_minus_c1rvt_rel_noreset.aligned_50ms.470
+Table 1; Table S2,"RVT-S, released",Reset-free,150ms,AP_470,39.8730,,gen1_rvt_noreset_470.json,arms.c1rvt_rel_noreset.rate_150ms.AP_470
+Table 1; Table S2,"RVT-S, released",Reset every 21 windows,150ms,AP_470,37.8410,,gen1_rvt_noreset_470.json,arms.c1rvt_rel_reset21.rate_150ms.AP_470
+Table S2,"RVT-S, released",Reset every 21 minus reset-free,150ms,delta_AP_470,-2.0320,"[-2.682, -1.522]",gen1_rvt_noreset_470.json,paired_capture_bootstrap.c1rvt_rel_reset21_minus_c1rvt_rel_noreset.rate_150ms.470
+Table 1; Table S2,"RVT-S, released",Reset-free,4x_sparse,AP_470,40.8290,,gen1_rvt_noreset_470.json,arms.c1rvt_rel_noreset.overload_4x_fullgap.AP_470
+Table 1; Table S2,"RVT-S, released",Reset every 21 windows,4x_sparse,AP_470,38.5590,,gen1_rvt_noreset_470.json,arms.c1rvt_rel_reset21.overload_4x_fullgap.AP_470
+Table S2,"RVT-S, released",Reset every 21 minus reset-free,4x_sparse,delta_AP_470,-2.2700,"[-2.957, -1.822]",gen1_rvt_noreset_470.json,paired_capture_bootstrap.c1rvt_rel_reset21_minus_c1rvt_rel_noreset.overload_4x_fullgap.470
+Table 1; Table S2,"RVT-S, 50ms fine-tune",Reset-free,50ms,AP_470,46.5820,,gen1_rvt_noreset_470.json,arms.c1rvt_f50_noreset.aligned_50ms.AP_470
+Table 1; Table S2,"RVT-S, 50ms fine-tune",Reset every 21 windows,50ms,AP_470,43.3670,,gen1_rvt_noreset_470.json,arms.c1rvt_f50_reset21.aligned_50ms.AP_470
+Table S2,"RVT-S, 50ms fine-tune",Reset every 21 minus reset-free,50ms,delta_AP_470,-3.2150,"[-3.908, -2.639]",gen1_rvt_noreset_470.json,paired_capture_bootstrap.c1rvt_f50_reset21_minus_c1rvt_f50_noreset.aligned_50ms.470
+Table 1; Table S2,"RVT-S, 50ms fine-tune",Reset-free,150ms,AP_470,39.8730,,gen1_rvt_noreset_470.json,arms.c1rvt_f50_noreset.rate_150ms.AP_470
+Table 1; Table S2,"RVT-S, 50ms fine-tune",Reset every 21 windows,150ms,AP_470,37.9070,,gen1_rvt_noreset_470.json,arms.c1rvt_f50_reset21.rate_150ms.AP_470
+Table S2,"RVT-S, 50ms fine-tune",Reset every 21 minus reset-free,150ms,delta_AP_470,-1.9660,"[-2.589, -1.471]",gen1_rvt_noreset_470.json,paired_capture_bootstrap.c1rvt_f50_reset21_minus_c1rvt_f50_noreset.rate_150ms.470
+Table 1; Table S2,"RVT-S, 50ms fine-tune",Reset-free,4x_sparse,AP_470,40.8180,,gen1_rvt_noreset_470.json,arms.c1rvt_f50_noreset.overload_4x_fullgap.AP_470
+Table 1; Table S2,"RVT-S, 50ms fine-tune",Reset every 21 windows,4x_sparse,AP_470,38.5890,,gen1_rvt_noreset_470.json,arms.c1rvt_f50_reset21.overload_4x_fullgap.AP_470
+Table S2,"RVT-S, 50ms fine-tune",Reset every 21 minus reset-free,4x_sparse,delta_AP_470,-2.2290,"[-2.964, -1.743]",gen1_rvt_noreset_470.json,paired_capture_bootstrap.c1rvt_f50_reset21_minus_c1rvt_f50_noreset.overload_4x_fullgap.470
+Table 1; Table S2,"RVT-S, irregular-schedule fine-tune",Reset-free,50ms,AP_470,46.5430,,gen1_rvt_noreset_470.json,arms.c1rvt_any_noreset.aligned_50ms.AP_470
+Table 1; Table S2,"RVT-S, irregular-schedule fine-tune",Reset every 21 windows,50ms,AP_470,43.2510,,gen1_rvt_noreset_470.json,arms.c1rvt_any_reset21.aligned_50ms.AP_470
+Table S2,"RVT-S, irregular-schedule fine-tune",Reset every 21 minus reset-free,50ms,delta_AP_470,-3.2920,"[-3.935, -2.708]",gen1_rvt_noreset_470.json,paired_capture_bootstrap.c1rvt_any_reset21_minus_c1rvt_any_noreset.aligned_50ms.470
+Table 1; Table S2,"RVT-S, irregular-schedule fine-tune",Reset-free,150ms,AP_470,40.7870,,gen1_rvt_noreset_470.json,arms.c1rvt_any_noreset.rate_150ms.AP_470
+Table 1; Table S2,"RVT-S, irregular-schedule fine-tune",Reset every 21 windows,150ms,AP_470,38.8090,,gen1_rvt_noreset_470.json,arms.c1rvt_any_reset21.rate_150ms.AP_470
+Table S2,"RVT-S, irregular-schedule fine-tune",Reset every 21 minus reset-free,150ms,delta_AP_470,-1.9780,"[-2.585, -1.571]",gen1_rvt_noreset_470.json,paired_capture_bootstrap.c1rvt_any_reset21_minus_c1rvt_any_noreset.rate_150ms.470
+Table 1; Table S2,"RVT-S, irregular-schedule fine-tune",Reset-free,4x_sparse,AP_470,41.5050,,gen1_rvt_noreset_470.json,arms.c1rvt_any_noreset.overload_4x_fullgap.AP_470
+Table 1; Table S2,"RVT-S, irregular-schedule fine-tune",Reset every 21 windows,4x_sparse,AP_470,39.2970,,gen1_rvt_noreset_470.json,arms.c1rvt_any_reset21.overload_4x_fullgap.AP_470
+Table S2,"RVT-S, irregular-schedule fine-tune",Reset every 21 minus reset-free,4x_sparse,delta_AP_470,-2.2080,"[-2.832, -1.766]",gen1_rvt_noreset_470.json,paired_capture_bootstrap.c1rvt_any_reset21_minus_c1rvt_any_noreset.overload_4x_fullgap.470
+Table S3,Gen1 S5-ViT-S (fine-tuned),Fine-tuned S5-ViT-S continuous limit (0.475 s) minus reset-free,50ms,delta_AP_470,32.9730,"[27.139, 36.065]",b1_factorial_470_s5.json,paired_capture_bootstrap.s5_f50_A1_rho090_bilinear_ncr_minus_s5_fixed50_v3_6k_ncr.aligned_50ms.470
+Table S3,Gen1 S5-ViT-S (fine-tuned),Fine-tuned S5-ViT-S continuous limit (0.475 s) minus reset-free,150ms,delta_AP_470,28.0910,"[23.838, 31.102]",b1_factorial_470_s5.json,paired_capture_bootstrap.s5_f50_A1_rho090_bilinear_ncr_minus_s5_fixed50_v3_6k_ncr.rate_150ms.470
+Table S3,Gen1 S5-ViT-S (fine-tuned),Fine-tuned S5-ViT-S continuous limit (0.475 s) minus reset-free,4x_sparse,delta_AP_470,29.0580,"[24.547, 32.181]",b1_factorial_470_s5.json,paired_capture_bootstrap.s5_f50_A1_rho090_bilinear_ncr_minus_s5_fixed50_v3_6k_ncr.overload_4x_fullgap.470
+Earlier replay (printed Table S3 cells are in tableS3_paired_contrasts.csv),Gen1 S5-ViT-S (fine-tuned),"Fine-tuned S5-ViT-S continuous decay limit (0.475 s, affine form) minus periodic resets",50ms,delta_AP_470,0.3870,"[0.222, 0.515]",b1_factorial_470_s5.json,paired_capture_bootstrap.s5_f50_A3_rho090_affine_ncr_minus_s5_fixed50_v3_6k_c21.aligned_50ms.470
+Earlier replay (printed Table S3 cells are in tableS3_paired_contrasts.csv),Gen1 S5-ViT-S (fine-tuned),"Fine-tuned S5-ViT-S continuous decay limit (0.475 s, affine form) minus periodic resets",150ms,delta_AP_470,1.8360,"[1.294, 2.25]",b1_factorial_470_s5.json,paired_capture_bootstrap.s5_f50_A3_rho090_affine_ncr_minus_s5_fixed50_v3_6k_c21.rate_150ms.470
+Earlier replay (printed Table S3 cells are in tableS3_paired_contrasts.csv),Gen1 S5-ViT-S (fine-tuned),"Fine-tuned S5-ViT-S continuous decay limit (0.475 s, affine form) minus periodic resets",4x_sparse,delta_AP_470,1.1440,"[0.781, 1.43]",b1_factorial_470_s5.json,paired_capture_bootstrap.s5_f50_A3_rho090_affine_ncr_minus_s5_fixed50_v3_6k_c21.overload_4x_fullgap.470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (0.1 s), reset-free",50ms,AP_470,45.9720,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_0p1.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (0.1 s), reset-free",150ms,AP_470,38.5130,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_0p1.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (0.1 s), reset-free",4x_sparse,AP_470,39.6660,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_0p1.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (0.125 s), reset-free",50ms,AP_470,46.5140,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_0p125.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (0.125 s), reset-free",150ms,AP_470,38.8190,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_0p125.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (0.125 s), reset-free",4x_sparse,AP_470,39.8930,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_0p125.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (0.5 s), reset-free",50ms,AP_470,48.7680,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_0p5.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (0.5 s), reset-free",150ms,AP_470,39.8020,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_0p5.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (0.5 s), reset-free",4x_sparse,AP_470,41.0000,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_0p5.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (2.0 s), reset-free",50ms,AP_470,47.2240,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_2p0.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (2.0 s), reset-free",150ms,AP_470,37.3740,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_2p0.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (2.0 s), reset-free",4x_sparse,AP_470,38.6700,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_2p0.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (8.0 s), reset-free",50ms,AP_470,39.7490,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_8p0.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (8.0 s), reset-free",150ms,AP_470,31.2990,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_8p0.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (8.0 s), reset-free",4x_sparse,AP_470,32.3110,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_8p0.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (16.0 s), reset-free",50ms,AP_470,34.0640,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_16p0.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (16.0 s), reset-free",150ms,AP_470,27.0150,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_16p0.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (fine-tuned 50ms),"Decay cap (16.0 s), reset-free",4x_sparse,AP_470,27.8970,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.f50_rad_16p0.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.1 s), reset-free",50ms,AP_470,44.3490,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_0p1.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.1 s), reset-free",150ms,AP_470,36.2370,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_0p1.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.1 s), reset-free",4x_sparse,AP_470,37.3600,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_0p1.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.125 s), reset-free",50ms,AP_470,44.8980,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_0p125.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.125 s), reset-free",150ms,AP_470,36.5700,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_0p125.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.125 s), reset-free",4x_sparse,AP_470,37.6580,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_0p125.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.5 s), reset-free",50ms,AP_470,47.1910,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_0p5.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.5 s), reset-free",150ms,AP_470,37.4770,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_0p5.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (0.5 s), reset-free",4x_sparse,AP_470,38.6740,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_0p5.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (2.0 s), reset-free",50ms,AP_470,45.3870,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_2p0.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (2.0 s), reset-free",150ms,AP_470,35.2760,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_2p0.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (2.0 s), reset-free",4x_sparse,AP_470,36.4230,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_2p0.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (8.0 s), reset-free",50ms,AP_470,38.0200,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_8p0.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (8.0 s), reset-free",150ms,AP_470,29.8100,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_8p0.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (8.0 s), reset-free",4x_sparse,AP_470,30.7230,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_8p0.overload_4x_fullgap.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (16.0 s), reset-free",50ms,AP_470,32.6040,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_16p0.aligned_50ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (16.0 s), reset-free",150ms,AP_470,25.8300,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_16p0.rate_150ms.AP_470
+Table 1; Table S1A,Gen1 S5-ViT-S (released),"Decay cap (16.0 s), reset-free",4x_sparse,AP_470,26.5760,,exp_m3_matched_domain_spread_and_optima.json,gen1_new_radial_cells.rel_rad_16p0.overload_4x_fullgap.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (0.25 s), reset-free",50ms,AP_470,47.6370,,gen1_memory_horizon_470.json,arms.c1f50_tau0p25.aligned_50ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (0.25 s), reset-free",150ms,AP_470,39.3050,,gen1_memory_horizon_470.json,arms.c1f50_tau0p25.rate_150ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (0.25 s), reset-free",4x_sparse,AP_470,40.5970,,gen1_memory_horizon_470.json,arms.c1f50_tau0p25.overload_4x_fullgap.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (1.05 s), reset-free",50ms,AP_470,48.4460,,gen1_memory_horizon_470.json,arms.c1f50_tau1p05.aligned_50ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (1.05 s), reset-free",150ms,AP_470,38.6320,,gen1_memory_horizon_470.json,arms.c1f50_tau1p05.rate_150ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (1.05 s), reset-free",4x_sparse,AP_470,40.2080,,gen1_memory_horizon_470.json,arms.c1f50_tau1p05.overload_4x_fullgap.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (4.0 s), reset-free",50ms,AP_470,44.0760,,gen1_memory_horizon_470.json,arms.c1f50_tau4.aligned_50ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (4.0 s), reset-free",150ms,AP_470,34.1260,,gen1_memory_horizon_470.json,arms.c1f50_tau4.rate_150ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (fine-tuned 50ms),"Continuous decay limit (4.0 s), reset-free",4x_sparse,AP_470,35.4000,,gen1_memory_horizon_470.json,arms.c1f50_tau4.overload_4x_fullgap.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (released),"Continuous decay limit (0.25 s), reset-free",50ms,AP_470,46.0400,,gen1_memory_horizon_470.json,arms.c1rel_tau0p25.aligned_50ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (released),"Continuous decay limit (0.25 s), reset-free",150ms,AP_470,36.9930,,gen1_memory_horizon_470.json,arms.c1rel_tau0p25.rate_150ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (released),"Continuous decay limit (0.25 s), reset-free",4x_sparse,AP_470,38.2430,,gen1_memory_horizon_470.json,arms.c1rel_tau0p25.overload_4x_fullgap.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (released),"Continuous decay limit (1.05 s), reset-free",50ms,AP_470,46.7250,,gen1_memory_horizon_470.json,arms.c1rel_tau1p05.aligned_50ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (released),"Continuous decay limit (1.05 s), reset-free",150ms,AP_470,36.3200,,gen1_memory_horizon_470.json,arms.c1rel_tau1p05.rate_150ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (released),"Continuous decay limit (1.05 s), reset-free",4x_sparse,AP_470,37.6990,,gen1_memory_horizon_470.json,arms.c1rel_tau1p05.overload_4x_fullgap.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (released),"Continuous decay limit (4.0 s), reset-free",50ms,AP_470,42.1650,,gen1_memory_horizon_470.json,arms.c1rel_tau4.aligned_50ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (released),"Continuous decay limit (4.0 s), reset-free",150ms,AP_470,32.4010,,gen1_memory_horizon_470.json,arms.c1rel_tau4.rate_150ms.AP_470
+Supplementary Note 1 (not a printed Table 1 or S1 cell),Gen1 S5-ViT-S (released),"Continuous decay limit (4.0 s), reset-free",4x_sparse,AP_470,33.5430,,gen1_memory_horizon_470.json,arms.c1rel_tau4.overload_4x_fullgap.AP_470

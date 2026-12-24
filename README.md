@@ -182,6 +182,8 @@ COCO AP on official test splits (and clean validation splits where marked). Dete
 | eTraM roadside S5-ViT-S `L=10` / `L=21` (`n=30`, up to 181 s) | 25.20 / 23.92 | 0.48 / 0.62 | **25.73 / 24.75** (`T/2` cap) |
 | Gen1 gated ConvLSTM controls: RVT-S / SMamba (`n=470`) | 43.23 / 48.07 | **46.50 / 51.58** | No cap needed (resets hurt by 3.27 / 3.51 AP) |
 | 25 W Jetson Orin Nano Super, S5-ViT-S, 20 Gen1 captures (1x / 4x / 12x) | 46.87 / 46.47 / 37.89 | 17.13 / 7.10 / 19.79 | **47.80 / 47.99 / 38.55** (compiled 0.5 s cap, 100% on time at 1x) |
+| Gen1 85.4-min continuous chains (`n=465` cuts): S5-S / S5-B / Mamba-2 | 46.64 / 48.05 / 43.23 | 0.59 / 1.78 / 0.83 | **47.32 / 48.60 / 44.81** (beats val-tuned `K*=42` by +0.44 AP) |
+| 25 W Jetson Orin Nano Super, 30.5-min outdoor drive (`36,580` win, 1.48 B ev) | 41.10 | 1.15 (NaN at 135.4 s) | **41.85** (0/36,580 misses, 8.30 W solo, 6.63 ms p50) |
 
 <table>
 <tr>
@@ -216,10 +218,11 @@ ATIS (N-MNIST `.bin`) · NumPy `.npy` · NumPy archive `.npz` · AEDAT 2.0 DAVIS
 
 ## Reproduce the Paper
 
-The paper is *OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*. [`paper_repro/`](paper_repro/) holds 41 verified source-data files (39 files in `figure_data/` covering Figs. 1 to 6 and Supplementary Figs. S1 to S3, plus the official Gen1 `n=470` and 1 Mpx `n=120` test split lists in `splits/`), standalone runnable operators, the `git apply`-verified upstream S5-ViT carry patch and self-test, the SSLA-Det state-carry hook points patch, the offline preregistration verifier, the causal Availability AP selector, and the single-arm streaming decoder benchmark:
+The paper is *OpenEvent: continuous-time event-camera vision from raw sensor bytes to real-time deployment*. [`paper_repro/`](paper_repro/) holds the complete verified source-data bundle (covering Figs. 1 to 6, Supplementary Figs. S1 to S4, Tables 1, 2, S1 to S4, S8 to S10, S18 and S19, plus the official Gen1 `n=470` and 1 Mpx `n=120` test split lists in `splits/`), standalone runnable operators, the `git apply`-verified upstream S5-ViT carry patch and self-test, the SSLA-Det state-carry hook points patch, the offline preregistration verifier, the causal Availability AP selector, and the single-arm streaming decoder benchmark:
 
 ```sh
 python -B paper_repro/check_sources.py
+python -B paper_repro/verification/verify_memory_law.py
 python -B paper_repro/operators/discrete_radial_cap.py
 python -B paper_repro/operators/mamba2_selective_cap.py
 python -B paper_repro/operators/silence_lifetime_probe.py

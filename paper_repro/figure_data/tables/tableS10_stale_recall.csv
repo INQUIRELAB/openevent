@@ -1,0 +1,50 @@
+table,panel,row,row_label,column,col,number,printed,value,basis,transform,receipt,receipt_sha256,field
+tableS10_stale_recall,,1,Periodic resets,<0.1 s,1,0,93.32,93.32,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rel_chunk/<0.1s
+tableS10_stale_recall,,1,Periodic resets,0.1--0.5 s,2,0,58.15,58.15,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rel_chunk/0.1-0.5s
+tableS10_stale_recall,,1,Periodic resets,0.5--1 s,3,0,45.76,45.76,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rel_chunk/0.5-1.0s
+tableS10_stale_recall,,1,Periodic resets,1--5 s,4,0,41.78,41.78,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rel_chunk/1.0-5.0s
+tableS10_stale_recall,,1,Periodic resets,>5 s,5,0,31.29,31.29,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rel_chunk/>5.0s
+tableS10_stale_recall,,1,Periodic resets,>=1 s,6,0,39.51,39.51,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rel_chunk/>1.0s_combined
+tableS10_stale_recall,,1,Periodic resets,All,7,0,92.14,92.14,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rel_chunk/overall
+tableS10_stale_recall,,2,Rolling 500 ms,<0.1 s,1,0,93.97,93.97,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rolling_500ms/<0.1s
+tableS10_stale_recall,,2,Rolling 500 ms,0.1--0.5 s,2,0,61.68,61.68,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rolling_500ms/0.1-0.5s
+tableS10_stale_recall,,2,Rolling 500 ms,0.5--1 s,3,0,50.44,50.44,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rolling_500ms/0.5-1.0s
+tableS10_stale_recall,,2,Rolling 500 ms,1--5 s,4,0,38.63,38.63,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rolling_500ms/1.0-5.0s
+tableS10_stale_recall,,2,Rolling 500 ms,>5 s,5,0,31.70,31.7,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rolling_500ms/>5.0s
+tableS10_stale_recall,,2,Rolling 500 ms,>=1 s,6,0,37.13,37.13,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rolling_500ms/>1.0s_combined
+tableS10_stale_recall,,2,Rolling 500 ms,All,7,0,92.84,92.84,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rolling_500ms/overall
+tableS10_stale_recall,,3,"Decay cap, 0.25 s",<0.1 s,1,0,93.34,93.34,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p25_ncr/<0.1s
+tableS10_stale_recall,,3,"Decay cap, 0.25 s",0.1--0.5 s,2,0,59.01,59.01,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p25_ncr/0.1-0.5s
+tableS10_stale_recall,,3,"Decay cap, 0.25 s",0.5--1 s,3,0,48.54,48.54,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p25_ncr/0.5-1.0s
+tableS10_stale_recall,,3,"Decay cap, 0.25 s",1--5 s,4,0,39.36,39.36,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p25_ncr/1.0-5.0s
+tableS10_stale_recall,,3,"Decay cap, 0.25 s",>5 s,5,0,32.52,32.52,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p25_ncr/>5.0s
+tableS10_stale_recall,,3,"Decay cap, 0.25 s",>=1 s,6,0,37.88,37.88,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p25_ncr/>1.0s_combined
+tableS10_stale_recall,,3,"Decay cap, 0.25 s",All,7,0,92.18,92.18,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p25_ncr/overall
+tableS10_stale_recall,,4,"Decay cap, 0.5 s",<0.1 s,1,0,93.41,93.41,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p5_ncr/<0.1s
+tableS10_stale_recall,,4,"Decay cap, 0.5 s",0.1--0.5 s,2,0,59.55,59.55,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p5_ncr/0.1-0.5s
+tableS10_stale_recall,,4,"Decay cap, 0.5 s",0.5--1 s,3,0,47.52,47.52,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p5_ncr/0.5-1.0s
+tableS10_stale_recall,,4,"Decay cap, 0.5 s",1--5 s,4,0,36.37,36.37,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p5_ncr/1.0-5.0s
+tableS10_stale_recall,,4,"Decay cap, 0.5 s",>5 s,5,0,32.52,32.52,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p5_ncr/>5.0s
+tableS10_stale_recall,,4,"Decay cap, 0.5 s",>=1 s,6,0,35.54,35.54,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p5_ncr/>1.0s_combined
+tableS10_stale_recall,,4,"Decay cap, 0.5 s",All,7,0,92.23,92.23,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/rad_tau0p5_ncr/overall
+tableS10_stale_recall,,5,Stateless,<0.1 s,1,0,89.39,89.39,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/stateless_s5/<0.1s
+tableS10_stale_recall,,5,Stateless,0.1--0.5 s,2,0,45.33,45.33,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/stateless_s5/0.1-0.5s
+tableS10_stale_recall,,5,Stateless,0.5--1 s,3,0,40.94,40.94,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/stateless_s5/0.5-1.0s
+tableS10_stale_recall,,5,Stateless,1--5 s,4,0,31.08,31.08,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/stateless_s5/1.0-5.0s
+tableS10_stale_recall,,5,Stateless,>5 s,5,0,24.13,24.13,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/stateless_s5/>5.0s
+tableS10_stale_recall,,5,Stateless,>=1 s,6,0,29.58,29.58,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/stateless_s5/>1.0s_combined
+tableS10_stale_recall,,5,Stateless,All,7,0,88.02,88.02,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/stateless_s5/overall
+tableS10_stale_recall,,6,Fixed margin (0.10),<0.1 s,1,0,51.68,51.68,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/dc_excl_0p10_ncr/<0.1s
+tableS10_stale_recall,,6,Fixed margin (0.10),0.1--0.5 s,2,0,23.77,23.77,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/dc_excl_0p10_ncr/0.1-0.5s
+tableS10_stale_recall,,6,Fixed margin (0.10),0.5--1 s,3,0,19.96,19.96,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/dc_excl_0p10_ncr/0.5-1.0s
+tableS10_stale_recall,,6,Fixed margin (0.10),1--5 s,4,0,15.93,15.93,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/dc_excl_0p10_ncr/1.0-5.0s
+tableS10_stale_recall,,6,Fixed margin (0.10),>5 s,5,0,11.04,11.04,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/dc_excl_0p10_ncr/>5.0s
+tableS10_stale_recall,,6,Fixed margin (0.10),>=1 s,6,0,14.88,14.88,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/dc_excl_0p10_ncr/>1.0s_combined
+tableS10_stale_recall,,6,Fixed margin (0.10),All,7,0,50.81,50.81,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,recall_pct_by_arm/dc_excl_0p10_ncr/overall
+tableS10_stale_recall,,7,Boxes,<0.1 s,1,0,319563,319563,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,bin_counts/<0.1s
+tableS10_stale_recall,,7,Boxes,0.1--0.5 s,2,0,5548,5548,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,bin_counts/0.1-0.5s
+tableS10_stale_recall,,7,Boxes,0.5--1 s,3,0,1473,1473,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,bin_counts/0.5-1.0s
+tableS10_stale_recall,,7,Boxes,1--5 s,4,0,1776,1776,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,bin_counts/1.0-5.0s
+tableS10_stale_recall,,7,Boxes,>5 s,5,0,489,489,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,bin_counts/>5.0s
+tableS10_stale_recall,,7,Boxes,>=1 s,6,0,2265,2265,measured,sum,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,bin_counts/1.0-5.0s ; bin_counts/>5.0s
+tableS10_stale_recall,,7,Boxes,All,7,0,328849,328849,measured,id,silence_age_1mpx_s.json,8fd61dc438fbb3d56bdda4816841f54b20442adbb4f0325d2be522a4632e903f,total_gt_boxes

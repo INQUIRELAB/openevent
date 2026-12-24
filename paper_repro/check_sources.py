@@ -154,6 +154,42 @@ chk(
     and near(m2_rec["mean_view_recall_cap_0p5s_pct"], 78.31, 0.02),
 )
 
+ch = js("figure_data/chained_85min_and_tuned_resets_summary.json")
+g85 = ch["gen1_85min_chains"]
+chk(
+    "Fig. S4 85.4-min continuous chains (S5-S/B, Mamba-2, RVT-S + 3-way gap invariance)",
+    near(g85["s5vit_s_gen1"]["arms"]["s5s_cap0p5"]["AP_all"], 47.32)
+    and near(g85["s5vit_s_gen1"]["arms"]["s5s_per42"]["AP_all"], 46.88)
+    and near(g85["s5vit_s_gen1"]["arms"]["s5s_resetfree"]["AP_all"], 0.59)
+    and near(g85["s5vit_b_gen1"]["arms"]["s5b_cap0p5"]["AP_all"], 48.60)
+    and near(g85["mamba2_gen1"]["arms"]["m2_cap0p5"]["AP_all"], 44.81)
+    and near(g85["rvt_s_gen1"]["arms"]["rvts_resetfree"]["AP_all"], 47.00)
+    and abs(
+        g85["s5vit_s_gap_empty_windows"]["arms"]["s5s_cap0p5"]["duration_bins"]["60-86min"]["AP"]
+        - g85["s5vit_s_gap_unchanged_carry"]["arms"]["s5s_cap0p5"]["duration_bins"]["60-86min"]["AP"]
+    ) <= 0.05,
+)
+
+tr = ch["tuned_reset_sweeps"]["gen1_test470_s5vit_s_aligned50"]
+chk(
+    "Fig. S4d Gen1 test470 tuned resets (0.5 s cap 47.18 vs K*=42 46.71, +0.47)",
+    near(tr["arms"]["cap0p5"]["AP_all"], 47.18)
+    and near(tr["arms"]["per42"]["AP_all"], 46.71)
+    and near(tr["paired_contrasts"]["cap0p5 - per42"]["delta_AP"], 0.47, 0.01),
+)
+
+j30 = js("figure_data/jetson_30min_outdoor_summary.json")
+j30_a = j30["scoring"]["modes"]["available"]["arms"]
+chk(
+    "Table S19 25 W Jetson 30.5-min outdoor drive (36,580 win, 0 misses, 41.85 vs 41.10 vs 1.15)",
+    j30["windows"] == 36580
+    and j30["all_arms_misses"] == 0
+    and near(j30_a["cap_0p5s"]["AP"], 41.85)
+    and near(j30_a["periodic_reset"]["AP"], 41.10)
+    and near(j30_a["reset_free"]["AP"], 1.15)
+    and near(j30["solo_5min_arms"]["solo_cap_0p5s"]["board_W_mean"], 8.30, 0.02),
+)
+
 print(f"Summary: {len(lines)} checksums, {sum(checks)}/{len(checks)} headline checks")
 print("PASS" if bad == 0 else f"FAILED ({bad})")
 sys.exit(1 if bad else 0)

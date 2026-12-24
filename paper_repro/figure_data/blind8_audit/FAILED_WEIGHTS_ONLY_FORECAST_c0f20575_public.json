@@ -1,0 +1,79 @@
+{
+  "description": "Summary of the earlier failed weights-only lifetime forecast (local paths redacted).",
+  "original_seal_sha256": "c0f2057509059f13a73e3f713a99ec1490a53e1e3922d9f909eb7b8ccf12c885",
+  "note": "Predicted no collapse across all tested bounded/gated models (matching 0 observed) but severely underestimated empirical silence lifetimes.",
+  "rows": [
+    {
+      "id": "hmnet-b1-tbptt-gen1",
+      "dataset": "gen1",
+      "dt_sec": 0.005,
+      "tau_origin_weights_only_s": 0.019983174788603484,
+      "tau_emp_silence_s": 0.3876254690891677,
+      "tau_emp_censored": false,
+      "ratio_emp_over_origin": 19.4
+    },
+    {
+      "id": "hmnet-l1-gen1",
+      "dataset": "gen1",
+      "dt_sec": 0.005,
+      "tau_origin_weights_only_s": 0.01980109653783,
+      "tau_emp_silence_s": 0.09946409298983593,
+      "tau_emp_censored": false,
+      "ratio_emp_over_origin": 5.02
+    },
+    {
+      "id": "smamba-1mpx",
+      "dataset": "1mpx",
+      "dt_sec": 0.05,
+      "tau_origin_weights_only_s": 0.054779469108773765,
+      "tau_emp_silence_s": 60.0,
+      "tau_emp_censored": true,
+      "ratio_emp_over_origin": 1095.3
+    },
+    {
+      "id": "sate-gen1",
+      "dataset": "gen1",
+      "dt_sec": 0.05,
+      "tau_origin_weights_only_s": 0.053401973994692806,
+      "tau_emp_silence_s": 4.853452321743008,
+      "tau_emp_censored": false,
+      "ratio_emp_over_origin": 90.89
+    },
+    {
+      "id": "sate-1mpx",
+      "dataset": "1mpx",
+      "dt_sec": 0.05,
+      "tau_origin_weights_only_s": 0.054777863262978746,
+      "tau_emp_silence_s": 60.0,
+      "tau_emp_censored": true,
+      "ratio_emp_over_origin": 1095.33
+    },
+    {
+      "id": "leod-rvt-b-gen1x0.01_ss-final",
+      "dataset": "gen1",
+      "dt_sec": 0.05,
+      "tau_origin_weights_only_s": 0.0620394021448317,
+      "tau_emp_silence_s": 16.40618009091217,
+      "tau_emp_censored": false,
+      "ratio_emp_over_origin": 264.45
+    },
+    {
+      "id": "leod-rvt-s-gen4x0.01_seq-final",
+      "dataset": "1mpx",
+      "dt_sec": 0.05,
+      "tau_origin_weights_only_s": 0.053991681566457395,
+      "tau_emp_silence_s": 0.08991682593243917,
+      "tau_emp_censored": false,
+      "ratio_emp_over_origin": 1.67
+    },
+    {
+      "id": "leod-rvt-s-gen1x0.10_seq-final",
+      "dataset": "gen1",
+      "dt_sec": 0.05,
+      "tau_origin_weights_only_s": 0.06445209792729974,
+      "tau_emp_silence_s": 55.78990028515795,
+      "tau_emp_censored": false,
+      "ratio_emp_over_origin": 865.6
+    }
+  ]
+}
